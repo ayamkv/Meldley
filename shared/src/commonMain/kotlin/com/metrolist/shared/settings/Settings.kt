@@ -163,6 +163,8 @@ import com.metrolist.shared.constants.LyricsShowOriginalLyricsKey
 import com.metrolist.shared.constants.LyricsYoutubeCaptionsEnabledKey
 import com.metrolist.shared.constants.MatugenThemeKey
 import com.metrolist.shared.constants.MetroEasterEggUnlockedKey
+import com.metrolist.shared.constants.MeldSpotifyAccountKey
+import com.metrolist.shared.constants.MeldSpotifyHashesKey
 import com.metrolist.shared.constants.MinimumSongDurationSecondsKey
 import com.metrolist.shared.constants.MonochromePlayerControlsKey
 import com.metrolist.shared.constants.MultilineSongTitlesKey
@@ -382,6 +384,8 @@ class Settings(
     var accountChannelHandle by preference("")
     var accountThumbnail by preference("")
     var spotifySession by preference("")
+    var meldSpotifyAccount by preference(MeldSpotifyAccountKey, "")
+    var meldSpotifyHashes by preference(MeldSpotifyHashesKey, "")
 
     private var storedAppLanguage by preference(AppLanguageKey, "SYSTEM")
     var appLanguage: String
@@ -1517,6 +1521,8 @@ class Settings(
                     "lastFmSessionExpired",
                     "aiSlopBlocklistCache",
                     "aiSlopBlocklistUpdatedAt",
+                    MeldSpotifyAccountKey,
+                    MeldSpotifyHashesKey,
                     SpeedDialArtworkRefreshTimesKey,
                     "customDownloadPath",
                     DownloadQueueJsonKey,
