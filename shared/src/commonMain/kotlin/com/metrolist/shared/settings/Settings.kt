@@ -163,6 +163,7 @@ import com.metrolist.shared.constants.LyricsShowOriginalLyricsKey
 import com.metrolist.shared.constants.LyricsYoutubeCaptionsEnabledKey
 import com.metrolist.shared.constants.MatugenThemeKey
 import com.metrolist.shared.constants.MetroEasterEggUnlockedKey
+import com.metrolist.shared.constants.MeldEasterEggUnlockedKey
 import com.metrolist.shared.constants.MeldSpotifyAccountKey
 import com.metrolist.shared.constants.MeldSpotifyHashesKey
 import com.metrolist.shared.constants.MeldSpotifyLikesAccountKey
@@ -397,6 +398,7 @@ class Settings(
     var meldSpotifyLikesAccount by preference(MeldSpotifyLikesAccountKey, "")
     var meldSpotifyLikesFingerprint by preference(MeldSpotifyLikesFingerprintKey, "")
     var meldSpotifyLikesSyncedAt by preference(MeldSpotifyLikesSyncedAtKey, 0L)
+    var meldEasterEggUnlocked by preference(MeldEasterEggUnlockedKey, false)
 
     private var storedAppLanguage by preference(AppLanguageKey, "SYSTEM")
     var appLanguage: String
@@ -1567,6 +1569,7 @@ class Settings(
                     "lastUpdateCheckTime",
                     DevtoolsUnlockedKey,
                     MetroEasterEggUnlockedKey,
+                    MeldEasterEggUnlockedKey,
                     DevtoolsPlaybackClientKey,
                     DevtoolsBenchmarkClientsKey,
                     DesktopRenderBackendKey,
