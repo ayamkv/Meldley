@@ -2364,7 +2364,7 @@
     <string name="lyrics_progressive_blur">Flou progressif des paroles</string>
     <string name="lyrics_progressive_blur_description">Les lignes deviennent de plus en plus floues vers les bords, tandis que la ligne active reste nette</string>
     <string name="desktop_minimize_to_tray">Réduire vers la barre d'état</string>
-    <string name="desktop_minimize_to_tray_desc">Lorsque vous fermez la fenêtre, Metrolist se réduit dans la zone de notification</string>
+    <string name="desktop_minimize_to_tray_desc">Lorsque vous fermez la fenêtre, Meld se réduit dans la zone de notification</string>
     <string name="no_other_devices_nearby">Aucun appareil à proximité</string>
     <string name="album_order_original">Par défaut</string>
     <string name="settings_cast_title">Cast</string>
@@ -2576,8 +2576,8 @@
     <string name="ai_setup_daily_hint">Réessayez demain ou ajoutez des crédits dans OpenRouter pour augmenter votre limite quotidienne. Changer de modèle ne permet pas de contourner cette limite.</string>
     <string name="ai_setup_minute_hint">Réessayez une fois la limite de requêtes par minute d'OpenRouter réinitialisée. Changer de modèle ne permet pas de contourner cette limite.</string>
     <string name="ai_setup_verify_description">Le bouton « Valider » envoie un court extrait au modèle gratuit sélectionné. La traduction ne s'active que si le test réussit.</string>
-    <string name="account_keyring_required">Metrolist a besoin d'accéder au trousseau système pour restaurer votre compte. Veuillez déverrouiller le trousseau. Metrolist réessaiera automatiquement.</string>
-    <string name="account_linux_keyring_required">Metrolist requiert un trousseau de clés système pour restaurer votre compte. Installez libsecret-tools ou le paquet de votre distribution contenant secret-tool, puis assurez-vous que le trousseau est actif et déverrouillé. Metrolist réessaiera automatiquement.</string>
+    <string name="account_keyring_required">Meld a besoin d'accéder au trousseau système pour restaurer votre compte. Veuillez déverrouiller le trousseau. Meld réessaiera automatiquement.</string>
+    <string name="account_linux_keyring_required">Meld requiert un trousseau de clés système pour restaurer votre compte. Installez libsecret-tools ou le paquet de votre distribution contenant secret-tool, puis assurez-vous que le trousseau est actif et déverrouillé. Meld réessaiera automatiquement.</string>
     <string name="blocked_songs">Titres masqués</string>
     <string name="blocked_songs_desc">Restaurez les titres que vous avez bloqués ou marqués « Je n'aime pas »</string>
     <string name="blocked_songs_empty">Aucun titre bloqué</string>
