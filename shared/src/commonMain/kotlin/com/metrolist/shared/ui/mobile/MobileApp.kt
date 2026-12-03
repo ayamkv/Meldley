@@ -113,6 +113,9 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.currentStateAsState
 import coil3.SingletonImageLoader
 import coil3.compose.LocalPlatformContext
+import com.meld.spotify.playback.MeldMobilePlayer
+import com.meld.spotify.ui.SpotifyMobileRoutes
+import com.meld.spotify.ui.SpotifyMobileScreen
 import com.metrolist.innertubex.utils.YouTubeUrlParser
 import com.metrolist.shared.api.artwork.AnimatedArtworkService
 import com.metrolist.shared.auth.YouTubeSessionState
@@ -445,6 +448,7 @@ fun MobileApp(
     val lyricsRepository = remember { KoinPlatform.getKoin().get<LyricsRepository>() }
     val platformContext = LocalPlatformContext.current
     val playerSession = remember(playbackController, scope) { PlaybackControllerPlayerSession(playbackController, scope) }
+    MeldMobilePlayer(playbackController, playerSession) // Meld: the Spotify feeder plays through this player.
     val playerViewModel =
         remember(playerSession, lyricsRepository, scope) {
             PlayerViewModel(
@@ -1913,6 +1917,16 @@ fun MobileApp(
                                     onShare = { scope.launch { clipboard.setText(it) } },
                                     onSongMenu = { menuItem = MobileMenuSelection(it) },
                                     onChannelClick = { open(MobileRoute.Artist(it, "")) },
+                                    modifier = Modifier.fillMaxSize().padding(routePadding),
+                                )
+                            }
+
+                            // Meld: the Spotify screens.
+                            is MobileRoute.Meld -> {
+                                SpotifyMobileScreen(
+                                    screen = route.screen,
+                                    onBack = ::back,
+                                    bottomContentPadding = playerContentPadding,
                                     modifier = Modifier.fillMaxSize().padding(routePadding),
                                 )
                             }
