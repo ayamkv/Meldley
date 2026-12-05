@@ -568,7 +568,6 @@
     <string name="theme_palette_fruit_salad">Ovocný šalát</string>
     <string name="theme_palette_monochrome">Monochromatická</string>
     <string name="theme_palette_neutral">Neutrálna</string>
-    <string name="app_icon_static">Statický</string>
     <string name="mysterious_fourth_tab_description">Karty Domov, Hľadať a Knižnica sú skryté. Ak ich chcete znova zobraziť, otvorte ponuku účtu a potom Nastavenia.</string>
     <string name="backup_sensitive_title">Záloha s citlivými údajmi</string>
     <string name="scrobble_max_delay_description">Maximálny počet sekúnd pred vynúteným zaznamenaním prehratia</string>

@@ -317,8 +317,6 @@
     <string name="theme_palette_fruit_salad">Phalon ka salad (Fruit Salad)</string>
     <string name="theme_palette_monochrome">Ek rang (Monochrome)</string>
     <string name="theme_palette_neutral">Neutral</string>
-    <string name="app_icon_original">Mool (Original)</string>
-    <string name="app_icon_static">Sthir (Static)</string>
     <string name="app_font_choose">Font ki file chunein</string>
     <string name="app_font_picker_desc">TTF ya OTF file chunein. Meld ise app ki private storage mein copy karta hai.</string>
     <string name="app_font_system">System ka default</string>
