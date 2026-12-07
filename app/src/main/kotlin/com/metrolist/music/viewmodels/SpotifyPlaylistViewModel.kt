@@ -10,6 +10,8 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.metrolist.music.db.MusicDatabase
+import com.metrolist.music.db.entities.Song
+import com.metrolist.music.playback.LocalTrackMatcher
 import com.metrolist.music.playback.SpotifyYouTubeMapper
 import com.metrolist.spotify.Spotify
 import com.metrolist.spotify.models.SpotifyPlaylist
@@ -22,7 +24,12 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import timber.log.Timber
 import javax.inject.Inject
@@ -44,6 +51,24 @@ constructor(
 
     private val _tracks = MutableStateFlow<List<SpotifyTrack>>(emptyList())
     val tracks = _tracks.asStateFlow()
+
+    val localMatches: StateFlow<Map<String, Song>> =
+        combine(_tracks, database.localSongsByNameAsc()) { tracks, localSongs ->
+            val localTracks = tracks.filter { it.isLocal }
+            if (localTracks.isEmpty() || localSongs.isEmpty()) {
+                emptyMap()
+            } else {
+                buildMap {
+                    for (track in localTracks) {
+                        LocalTrackMatcher.findBestMatch(track, localSongs)?.let { match ->
+                            put(track.id, match.item)
+                        }
+                    }
+                }
+            }
+        }
+            .flowOn(Dispatchers.Default)
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyMap())
 
     /** Raw playlist items including uid, needed for mutations */
     private val _playlistItems = MutableStateFlow<List<SpotifyPlaylistTrack>>(emptyList())
@@ -96,7 +121,7 @@ constructor(
 
         Spotify.playlistTracks(playlistId, limit = PAGE_SIZE, offset = 0).onSuccess { paging ->
             val firstItems = paging.items
-                .filter { it.track != null && !it.isLocal }
+                .filter { it.track != null }
 
             // Emit first page immediately so the UI shows content fast
             _playlistItems.value = firstItems
@@ -121,7 +146,7 @@ constructor(
                 var failed = false
                 for (result in results) {
                     result.onSuccess { page ->
-                        allItems.addAll(page.items.filter { it.track != null && !it.isLocal })
+                        allItems.addAll(page.items.filter { it.track != null })
                     }.onFailure { e ->
                         Timber.e(e, "Failed to load playlist tracks page")
                         failed = true

@@ -182,6 +182,16 @@ object SpotifyMapper {
     /** Threshold above which we consider a match good enough to skip remaining candidates. */
     fun earlyExitThreshold(): Double = EARLY_EXIT_THRESHOLD
 
+    internal fun stringSimilarity(a: String, b: String): Double {
+        val normA = cachedNormalize(a)
+        val normB = cachedNormalize(b)
+        if (normA.isEmpty() && normB.isEmpty()) return 0.0
+        return bigramSimilarity(normA, cachedBigrams(normA), normB, cachedBigrams(normB))
+    }
+
+    internal fun durationSimilarity(spotifyDurationMs: Int, candidateDurationSec: Int?): Double =
+        durationScore(spotifyDurationMs, candidateDurationSec)
+
     private fun durationScore(spotifyDurationMs: Int, candidateDurationSec: Int?): Double {
         if (candidateDurationSec == null || spotifyDurationMs <= 0) return 0.5
         val diff = kotlin.math.abs(spotifyDurationMs / 1000 - candidateDurationSec)

@@ -43,6 +43,8 @@ import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonArray
 import kotlinx.serialization.json.putJsonObject
 import kotlinx.serialization.json.jsonArray
+import java.net.URLDecoder
+import java.nio.charset.StandardCharsets
 import kotlinx.serialization.json.jsonObject
 
 /**
@@ -386,6 +388,9 @@ object Spotify {
             ?: trackData.str("uri")
             ?: trackData.str("_uri")
             ?: ""
+        if (trackData.str("__typename") == "LocalTrack" || uri.startsWith("spotify:local:")) {
+            return parseGqlLocalTrack(trackData, uriOverride = uri.ifEmpty { null })
+        }
         val trackId = uri.substringAfterLast(":")
 
         val artists =
@@ -413,6 +418,98 @@ object Spotify {
             album = album,
             durationMs = parseGqlTrackDurationMs(trackData),
             uri = uri.ifEmpty { null },
+        )
+    }
+
+    internal data class LocalUriParts(
+        val artist: String = "",
+        val album: String = "",
+        val title: String = "",
+        val durationSec: Int = 0,
+    )
+
+    internal fun parseSpotifyLocalUri(uri: String): LocalUriParts {
+        if (!uri.startsWith("spotify:local:")) return LocalUriParts()
+        val parts = uri.removePrefix("spotify:local:").split(":")
+        if (parts.size < 3) return LocalUriParts()
+
+        fun decode(raw: String): String =
+            runCatching { URLDecoder.decode(raw, StandardCharsets.UTF_8.name()) }.getOrDefault(raw)
+
+        val artist = decode(parts[0])
+        val album = decode(parts[1])
+        val title = decode(parts[2])
+        val durationSec = parts.getOrNull(3)?.toIntOrNull()?.coerceAtLeast(0) ?: 0
+        return LocalUriParts(
+            artist = artist,
+            album = album,
+            title = title,
+            durationSec = durationSec,
+        )
+    }
+
+    internal fun parseGqlLocalTrack(
+        trackData: JsonObject,
+        uriOverride: String? = null,
+    ): SpotifyTrack {
+        val uri = uriOverride
+            ?: trackData.str("uri")
+            ?: trackData.str("_uri")
+            ?: ""
+        val uriParts = parseSpotifyLocalUri(uri)
+
+        val name = trackData.str("name")?.takeIf { it.isNotBlank() } ?: uriParts.title
+        val artistName = trackData.str("artistName")?.takeIf { it.isNotBlank() } ?: uriParts.artist
+        val albumName = trackData.str("albumName")?.takeIf { it.isNotBlank() } ?: uriParts.album
+        val durationMs =
+            trackData.obj("localTrackDuration")?.int("totalMilliseconds")?.takeIf { it > 0 }
+                ?: parseGqlTrackDurationMs(trackData).takeIf { it > 0 }
+                ?: (uriParts.durationSec * 1000)
+
+        val artists =
+            if (artistName.isNotBlank()) {
+                listOf(SpotifySimpleArtist(id = "", name = artistName))
+            } else {
+                emptyList()
+            }
+        val album =
+            if (albumName.isNotBlank()) {
+                SpotifySimpleAlbum(id = "", name = albumName)
+            } else {
+                null
+            }
+        val trackId = uri.ifEmpty { "spotify:local:$artistName:$albumName:$name:${durationMs / 1000}" }
+
+        return SpotifyTrack(
+            id = trackId,
+            name = name,
+            artists = artists,
+            album = album,
+            durationMs = durationMs,
+            uri = uri.ifEmpty { null },
+            isLocal = true,
+        )
+    }
+
+    internal fun parseGqlPlaylistItem(elem: JsonObject): SpotifyPlaylistTrack? {
+        val itemWrapper = elem.obj("itemV2") ?: return null
+        val itemData = itemWrapper.obj("data") ?: return null
+        val wrapperUri = itemWrapper.str("_uri") ?: itemWrapper.str("uri")
+        val uid = elem.str("uid") ?: itemWrapper.str("uid")
+        val dataUri = itemData.str("uri") ?: itemData.str("_uri")
+        val isLocal =
+            itemWrapper.str("__typename") == "LocalTrackResponseWrapper" ||
+                itemData.str("__typename") == "LocalTrack" ||
+                (wrapperUri ?: dataUri ?: "").startsWith("spotify:local:")
+        val track = if (isLocal) {
+            parseGqlLocalTrack(itemData, uriOverride = wrapperUri)
+        } else {
+            parseGqlTrack(itemData, uriOverride = wrapperUri)
+        }
+        return SpotifyPlaylistTrack(
+            track = track,
+            isLocal = isLocal,
+            uid = uid,
         )
     }
 
@@ -826,14 +923,7 @@ object Spotify {
 
             val tracks =
                 content.arr("items")?.mapNotNull { elem ->
-                    val itemWrapper = elem.jsonObject.obj("itemV2") ?: return@mapNotNull null
-                    val itemData = itemWrapper.obj("data") ?: return@mapNotNull null
-                    val wrapperUri = itemWrapper.str("_uri") ?: itemWrapper.str("uri")
-                    val uid = elem.jsonObject.str("uid") ?: itemWrapper.str("uid")
-                    SpotifyPlaylistTrack(
-                        track = parseGqlTrack(itemData, uriOverride = wrapperUri),
-                        uid = uid,
-                    )
+                    parseGqlPlaylistItem(elem.jsonObject)
                 } ?: emptyList()
 
             SpotifyPaging(
