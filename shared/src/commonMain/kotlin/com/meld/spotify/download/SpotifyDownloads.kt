@@ -52,7 +52,7 @@ class SpotifyDownloads(
         tracks: List<SpotifyTrack>,
         onProgress: (done: Int, total: Int) -> Unit = { _, _ -> },
     ): SpotifyDownloadResult {
-        val found = resolver.resolveList(tracks, onProgress)
+        val found = resolver.resolveList(tracks.filterNot { it.isLocal }, onProgress)
         val queued = if (found.songs.isEmpty()) 0 else downloads.queue(found.songs)
         return SpotifyDownloadResult(queued = queued, found = found.songs.size, notFound = found.notFound, unreachable = found.unreachable)
     }

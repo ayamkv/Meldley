@@ -56,6 +56,7 @@ data class SpotifyTrack(
     val explicit: Boolean,
     val isrc: String? = null,
     val playable: Boolean? = null,
+    val isLocal: Boolean = false,
 )
 
 /**

@@ -274,7 +274,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.meld.app"
+        applicationId = "com.meldley.app"
         minSdk = 24
         targetSdk = 37
         versionCode = 39

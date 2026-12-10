@@ -54,8 +54,11 @@ import com.meld.db.LocalSongDao
 import com.meld.local.LocalCoverFiles
 import com.meld.local.LocalCovers
 import com.meld.local.LocalFiles
+import com.meld.local.LocalFilesState
 import com.meld.local.LocalFilesStore
+import com.meld.local.LocalTrack
 import com.meld.local.SpotifyPlaylistLocalSongs
+import com.meld.local.toSong
 import com.meld.spotify.playback.SpotifyQueueTarget
 import com.meld.spotify.playback.SpotifyTrackResolver
 import com.meld.spotify.playback.SpotifyVersionPicker
@@ -137,6 +140,8 @@ fun meldModule(
         }
         single {
             val backup = get<ManualMatchBackup>()
+            val filesStore = get<LocalFilesStore>()
+            val filesSource = localFiles?.invoke(this)
             SpotifyTrackResolver(
                 dao = get(),
                 search = { step ->
@@ -152,6 +157,12 @@ fun meldModule(
                 scope = CoroutineScope(SupervisorJob() + Dispatchers.Default),
                 now = { Clock.System.now().toEpochMilliseconds() },
                 onManualChange = backup::changed,
+                localSongs = {
+                    when (val state = filesStore.state.value) {
+                        is LocalFilesState.Loaded -> state.songs
+                        else -> runCatching { filesSource?.tracks()?.map(LocalTrack::toSong).orEmpty() }.getOrDefault(emptyList())
+                    }
+                },
             )
         }
         // The songs the pre-KMP app left under a Spotify name; each platform starts it once the library is open.
