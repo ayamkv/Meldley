@@ -268,7 +268,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.meld.app"
+        applicationId = "com.meldley.app"
         minSdk = 24
         targetSdk = 37
         versionCode = 38
@@ -309,7 +309,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             ndk.debugSymbolLevel = "FULL"
-            manifestPlaceholders["appLabel"] = "Meld"
+            manifestPlaceholders["appLabel"] = "Meldley"
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
@@ -332,7 +332,7 @@ android {
         }
         debug {
             applicationIdSuffix = ".debug"
-            manifestPlaceholders["appLabel"] = "Meld Debug"
+            manifestPlaceholders["appLabel"] = "Meldley Debug"
         }
     }
 

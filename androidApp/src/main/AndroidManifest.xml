@@ -139,12 +139,12 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <intent-filter>
-                <action android:name="com.meld.app.action.SEARCH" />
+                <action android:name="com.meldley.app.action.SEARCH" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
 
             <intent-filter>
-                <action android:name="com.meld.app.action.LIBRARY" />
+                <action android:name="com.meldley.app.action.LIBRARY" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
 
@@ -777,7 +777,7 @@
             android:theme="@android:style/Theme.NoDisplay"
             android:process=":crash">
             <intent-filter>
-                <action android:name="com.meld.app.action.CRASH_LOGS" />
+                <action android:name="com.meldley.app.action.CRASH_LOGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

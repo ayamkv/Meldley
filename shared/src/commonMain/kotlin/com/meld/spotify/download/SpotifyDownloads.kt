@@ -54,7 +54,7 @@ class SpotifyDownloads(
         tracks: List<SpotifyTrack>,
         onProgress: (done: Int, total: Int) -> Unit = { _, _ -> },
     ): SpotifyDownloadResult {
-        val wanted = tracks.distinctBy { it.id }
+        val wanted = tracks.filterNot { it.isLocal }.distinctBy { it.id }
         val songs = LinkedHashMap<String, SongItem>()
         var notFound = 0
         var unreachable = 0

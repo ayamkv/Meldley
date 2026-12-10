@@ -256,11 +256,11 @@ data class AboutCommunityLink(
 val aboutCommunityLinks: List<AboutCommunityLink> =
     listOf(
         AboutCommunityLink(AboutCommunityLinkKind.DISCORD, "https://discord.gg/bmjByBU6c8"),
-        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/FrancescoGrazioso/Meld"),
+        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/ayamkv/Meldley"),
     )
 
 val aboutLicenseLink: AboutCommunityLink =
-    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/FrancescoGrazioso/Meld/blob/main/LICENSE")
+    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/ayamkv/Meldley/blob/main/LICENSE")
 
 data class AboutScreenText(
     val title: String,

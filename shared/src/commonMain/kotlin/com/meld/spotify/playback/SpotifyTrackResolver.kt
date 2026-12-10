@@ -5,6 +5,7 @@ import com.meld.db.SpotifyMatchEntity
 import com.meld.spotify.SpotifyAlbum
 import com.meld.spotify.SpotifyArtist
 import com.meld.spotify.SpotifyTrack
+import com.meld.spotify.match.LocalTrackMatcher
 import com.meld.spotify.match.MatchConfidence
 import com.meld.spotify.match.MatchQuery
 import com.meld.spotify.match.ScoredCandidate
@@ -66,6 +67,8 @@ class SpotifyTrackResolver(
     maxConcurrentSearches: Int = 3,
     // Told after the user made or dropped a choice of their own.
     private val onManualChange: suspend () -> Unit = {},
+    // Device audio files used to resolve `spotify:local:` playlist entries without touching YouTube.
+    private val localSongs: (suspend () -> List<SongItem>)? = null,
 ) {
     private class Flight(
         val work: Deferred<SpotifyResolution>,
@@ -86,11 +89,42 @@ class SpotifyTrackResolver(
                     .getAll(tracks.map { it.id })
                     .filter { it.isManualOverride || it.matcherVersion == TrackMatcher.VERSION }
                     .associateBy { it.spotifyId }
-            val songs = loadSongs(rows.values.mapNotNull { it.youtubeId })
+            val remoteTracks = tracks.filterNot { it.isLocal }
+            val remoteIds =
+                remoteTracks.mapNotNull { rows[it.id]?.youtubeId } +
+                    tracks.filter { it.isLocal }.mapNotNull { rows[it.id]?.takeIf { r -> r.isManualOverride }?.youtubeId }
+            val songs = loadSongs(remoteIds)
+            val deviceSongs =
+                if (tracks.any { it.isLocal }) {
+                    try {
+                        localSongs?.invoke().orEmpty()
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (_: Exception) {
+                        emptyList()
+                    }
+                } else {
+                    emptyList()
+                }
+            val deviceSongsById = deviceSongs.associateBy { it.id }
             tracks
                 .map { track ->
-                    val stored = rows[track.id]?.let { fromStored(it, songs) }
-                    async { stored ?: searchShared(track) }
+                    if (track.isLocal) {
+                        val manualRow = rows[track.id]?.takeIf { it.isManualOverride }
+                        val manualSong = manualRow?.youtubeId?.let { deviceSongsById[it] ?: songs[it] }
+                        val resolved =
+                            when {
+                                manualSong != null -> SpotifyResolution.Matched(manualSong, lowConfidence = false)
+                                else ->
+                                    LocalTrackMatcher.match(track, deviceSongs)?.let {
+                                        SpotifyResolution.Matched(it.song, it.lowConfidence)
+                                    } ?: SpotifyResolution.NoMatch
+                            }
+                        async { resolved }
+                    } else {
+                        val stored = rows[track.id]?.let { fromStored(it, songs) }
+                        async { stored ?: searchShared(track) }
+                    }
                 }.awaitAll()
         }
 

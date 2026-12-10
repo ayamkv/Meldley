@@ -179,6 +179,57 @@ internal fun parseTrack(
     )
 }
 
+internal data class LocalUriParts(
+    val artist: String = "",
+    val album: String = "",
+    val title: String = "",
+    val durationMs: Long = 0L,
+)
+
+internal fun parseSpotifyLocalUri(uri: String): LocalUriParts {
+    if (!uri.startsWith("spotify:local:")) return LocalUriParts()
+    val parts = uri.removePrefix("spotify:local:").split(":")
+    if (parts.size < 3) return LocalUriParts()
+
+    fun decode(raw: String): String =
+        runCatching { raw.replace('+', ' ').decodeURLPart() }.getOrDefault(raw)
+
+    val artist = decode(parts[0])
+    val album = decode(parts[1])
+    val title = decode(parts[2])
+    val durationMs = (parts.getOrNull(3)?.toLongOrNull()?.coerceAtLeast(0L) ?: 0L) * 1000L
+    return LocalUriParts(artist = artist, album = album, title = title, durationMs = durationMs)
+}
+
+internal fun parseLocalTrack(
+    data: JsonObject,
+    uri: String? = data.str("uri") ?: data.str("_uri"),
+): SpotifyTrack? {
+    val resolvedUri = uri ?: data.str("uri") ?: data.str("_uri") ?: return null
+    if (!resolvedUri.startsWith("spotify:local:") && data.str("__typename") != "LocalTrack") return null
+    val uriParts = parseSpotifyLocalUri(resolvedUri)
+    val name = data.str("name")?.takeIf(String::isNotBlank) ?: uriParts.title.takeIf(String::isNotBlank) ?: return null
+    val artistName = data.str("artistName")?.takeIf(String::isNotBlank) ?: uriParts.artist
+    val albumName = data.str("albumName")?.takeIf(String::isNotBlank) ?: uriParts.album
+    val durationMs =
+        data.obj("localTrackDuration")?.long("totalMilliseconds")?.takeIf { it > 0 }
+            ?: data.obj("duration")?.long("totalMilliseconds")?.takeIf { it > 0 }
+            ?: data.obj("trackDuration")?.long("totalMilliseconds")?.takeIf { it > 0 }
+            ?: data.long("durationMs")?.takeIf { it > 0 }
+            ?: uriParts.durationMs
+    return SpotifyTrack(
+        id = resolvedUri,
+        uri = resolvedUri,
+        name = name,
+        artists = if (artistName.isNotBlank()) listOf(SpotifyArtist(id = "", uri = "", name = artistName)) else emptyList(),
+        album = if (albumName.isNotBlank()) SpotifyAlbum(id = "", uri = "", name = albumName) else null,
+        durationMs = durationMs,
+        explicit = false,
+        playable = true,
+        isLocal = true,
+    )
+}
+
 private fun parseTrackItem(
     entry: JsonObject,
     wrapperKey: String,
@@ -186,11 +237,15 @@ private fun parseTrackItem(
     val wrapper = entry.obj(wrapperKey)
     val data = wrapper?.obj("data")
     val uri = wrapper?.str("_uri") ?: wrapper?.str("uri") ?: data?.str("uri")
+    val isLocal =
+        wrapper?.str("__typename") == "LocalTrackResponseWrapper" ||
+            data?.str("__typename") == "LocalTrack" ||
+            uri?.startsWith("spotify:local:") == true
     return SpotifyTrackItem(
         uid = entry.str("uid") ?: wrapper?.str("uid"),
         uri = uri,
         addedAt = entry.obj("addedAt")?.str("isoString"),
-        track = data?.let { parseTrack(it, uri) },
+        track = data?.let { if (isLocal) parseLocalTrack(it, uri) else parseTrack(it, uri) },
     )
 }
 

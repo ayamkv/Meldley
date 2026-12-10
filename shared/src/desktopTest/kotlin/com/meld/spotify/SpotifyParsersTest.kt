@@ -89,9 +89,18 @@ class SpotifyParsersTest {
         assertEquals(7, page.tracks.total)
         assertNull(page.tracks.nextOffset)
         assertEquals(listOf("u1", "u2", "u3", "u4", "u6", "u7"), page.tracks.items.map { it.uid })
-        assertEquals(listOf("t1", "t2", null, null, null, null), page.tracks.items.map { it.track?.id })
+        assertEquals(
+            listOf("t1", "t2", null, "spotify:local:Artist:Album:Title:200", null, null),
+            page.tracks.items.map { it.track?.id },
+        )
         assertEquals("spotify:episode:e1", page.tracks.items[2].uri)
         assertEquals("spotify:local:Artist:Album:Title:200", page.tracks.items[3].uri)
+        val local = assertNotNull(page.tracks.items[3].track)
+        assertTrue(local.isLocal)
+        assertEquals("A local file", local.name)
+        assertEquals(listOf("Artist"), local.artists.map { it.name })
+        assertEquals("Album", local.album?.name)
+        assertEquals(200_000, local.durationMs)
 
         val first = assertNotNull(page.tracks.items[0].track)
         assertEquals("spotify:track:t1", first.uri)
