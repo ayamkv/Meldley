@@ -87,9 +87,10 @@ object LocalTrackMatcher {
             val titleScore = similarity(normSpotifyTitle, candTitle)
             if (titleScore < NO_ARTIST_TITLE_MIN) continue
 
+            val candDurationSec = song.duration
             val durationScore =
-                if (track.durationMs > 0 && song.duration != null && song.duration!! > 0) {
-                    val deltaMs = abs(track.durationMs - song.duration!! * 1000L)
+                if (track.durationMs > 0 && candDurationSec != null && candDurationSec > 0) {
+                    val deltaMs = abs(track.durationMs - candDurationSec * 1000L)
                     exp(-(deltaMs / DURATION_SCALE_MS) * (deltaMs / DURATION_SCALE_MS))
                 } else {
                     0.5
