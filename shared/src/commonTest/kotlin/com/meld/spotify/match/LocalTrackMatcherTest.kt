@@ -43,6 +43,7 @@ class LocalTrackMatcherTest {
     ) = SongItem(
         id = id,
         title = title,
+        thumbnail = null,
         artists = listOfNotNull(artist?.let { ArtistTiny(id = null, name = it) }),
         album = album?.let { AlbumTiny(id = null, name = it) },
         duration = durationSec,
