@@ -46,8 +46,8 @@ object LocalTrackMatcher {
                         artists = song.artists.map { it.name },
                         album = song.album?.name,
                         durationMs = song.duration?.takeIf { it > 0 }?.let { it * 1000L },
-                        isVideo = false,
                         explicit = null,
+                        kind = CandidateKind.SONG,
                     )
                 val split =
                     if (song.artists.isEmpty() && cleaned.contains(" - ")) {
