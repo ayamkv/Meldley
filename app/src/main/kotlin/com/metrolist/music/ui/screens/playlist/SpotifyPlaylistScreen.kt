@@ -62,6 +62,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -98,6 +99,7 @@ import com.metrolist.music.utils.rememberPreference
 import com.metrolist.music.LocalDatabase
 import com.metrolist.music.constants.SwipeToRemoveSongKey
 import com.metrolist.music.extensions.move
+import com.metrolist.music.playback.SpotifyMetadataRegistry
 import com.metrolist.music.playback.SpotifyYouTubeMapper
 import com.metrolist.music.viewmodels.SpotifyPlaylistViewModel
 import com.metrolist.spotify.SpotifyMapper
@@ -129,6 +131,7 @@ fun SpotifyPlaylistScreen(
 
     val playlist by viewModel.playlist.collectAsState()
     val tracks by viewModel.tracks.collectAsState()
+    val localMatches by viewModel.localMatches.collectAsState()
     val isLoading by viewModel.isLoading.collectAsState()
     val isRefreshing by viewModel.isRefreshing.collectAsState()
     val error by viewModel.error.collectAsState()
@@ -137,9 +140,10 @@ fun SpotifyPlaylistScreen(
     val mediaMetadata by playerConnection.mediaMetadata.collectAsState()
     val isPlaying by playerConnection.isPlaying.collectAsState()
     val currentSpotifyId by produceState<String?>(initialValue = null, mediaMetadata?.id) {
-        val ytId = mediaMetadata?.id
-        value = if (ytId != null) {
-            withContext(Dispatchers.IO) { database.getSpotifyMatchByYouTubeId(ytId)?.spotifyId }
+        val mediaId = mediaMetadata?.id
+        value = if (mediaId != null) {
+            SpotifyMetadataRegistry.get(mediaId)?.id
+                ?: withContext(Dispatchers.IO) { database.getSpotifyMatchByYouTubeId(mediaId)?.spotifyId }
         } else {
             null
         }
@@ -430,7 +434,10 @@ fun SpotifyPlaylistScreen(
                     key = item.uid ?: "item_${track.id}_$index",
                 ) {
                     val currentTrack by rememberUpdatedState(track)
-                    val thumbnailUrl = SpotifyMapper.getTrackThumbnail(track)
+                    val matchedLocal = if (track.isLocal) localMatches[track.id] else null
+                    val isUnmatchedLocal = track.isLocal && matchedLocal == null
+                    val thumbnailUrl = matchedLocal?.song?.thumbnailUrl ?: SpotifyMapper.getTrackThumbnail(track)
+                    val localBadge = stringResource(R.string.spotify_local_badge)
                     val originalIndex = if (isSearching) {
                         mutableItems.indexOfFirst { it.uid == item.uid }.coerceAtLeast(0)
                     } else {
@@ -473,7 +480,8 @@ fun SpotifyPlaylistScreen(
                         ListItem(
                             title = track.name,
                             subtitle = joinByBullet(
-                                track.artists.joinToString { it.name },
+                                track.artists.joinToString { it.name }.ifBlank { null },
+                                if (track.isLocal) localBadge else null,
                                 makeTimeString((track.durationMs).toLong()),
                             ),
                             isActive = isActive,
@@ -502,8 +510,18 @@ fun SpotifyPlaylistScreen(
                             },
                             modifier = Modifier
                                 .fillMaxWidth()
+                                .alpha(if (isUnmatchedLocal) 0.55f else 1f)
                                 .combinedClickable(
                                     onClick = {
+                                        if (isUnmatchedLocal) {
+                                            coroutineScope.launch {
+                                                snackbarHostState.showSnackbar(
+                                                    message = context.getString(R.string.spotify_local_not_found),
+                                                    duration = SnackbarDuration.Short,
+                                                )
+                                            }
+                                            return@combinedClickable
+                                        }
                                         playerConnection.playQueue(
                                             SpotifyPlaylistQueue(
                                                 playlistId = viewModel.playlistId,
@@ -666,6 +684,7 @@ fun SpotifyPlaylistScreen(
                                         var resolved = 0
                                         var skipped = 0
                                         tracks.forEach { track ->
+                                            if (track.isLocal) return@forEach
                                             val metadata = mapper.mapToYouTube(track)
                                             if (metadata == null) {
                                                 skipped++

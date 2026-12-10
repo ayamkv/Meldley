@@ -30,7 +30,7 @@ class SpotifyPlaylistQueue(
     override suspend fun fetchPage(offset: Int, limit: Int): PageResult {
         val result = Spotify.playlistTracks(playlistId, limit = limit, offset = offset).getOrThrow()
         return PageResult(
-            tracks = result.items.mapNotNull { it.track?.takeIf { t -> !t.isLocal } },
+            tracks = result.items.mapNotNull { it.track },
             total = result.total,
             rawCount = result.items.size,
         )

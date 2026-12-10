@@ -17,6 +17,7 @@ import com.metrolist.spotify.Spotify
 import com.metrolist.spotify.SpotifyMapper
 import com.metrolist.spotify.models.SpotifyTrack
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import timber.log.Timber
 
@@ -44,6 +45,8 @@ class SpotifyYouTubeMapper(
      * Resolution order: in-memory cache → Room DB → YouTube search.
      */
     suspend fun mapToYouTube(track: SpotifyTrack): MediaMetadata? = withContext(Dispatchers.IO) {
+        if (track.isLocal) return@withContext null
+
         // 1. In-memory LRU cache (zero I/O)
         memoryCache[track.id]?.let { mem ->
             Timber.d("Spotify match memory hit: ${track.name} -> ${mem.youtubeId}")
@@ -129,6 +132,9 @@ class SpotifyYouTubeMapper(
      * Returns null if no match was found (track will be skipped).
      */
     suspend fun resolveToMediaItem(track: SpotifyTrack): androidx.media3.common.MediaItem? {
+        if (track.isLocal) {
+            return resolveLocalToMediaItem(track)
+        }
         Timber.d("SpotifyMapper: resolving '${track.name}' by ${track.artists.firstOrNull()?.name}")
         val metadata = mapToYouTube(track)
         if (metadata == null) {
@@ -139,6 +145,24 @@ class SpotifyYouTubeMapper(
         SpotifyMetadataRegistry.register(metadata.id, track)
         return metadata.toMediaItem()
     }
+
+    private suspend fun resolveLocalToMediaItem(track: SpotifyTrack): androidx.media3.common.MediaItem? =
+        withContext(Dispatchers.IO) {
+            val localSongs = database.localSongsByNameAsc().first()
+            val matched = LocalTrackMatcher.findBestMatch(track, localSongs)
+            if (matched == null) {
+                Timber.w(
+                    "SpotifyMapper: no local file match for '${track.name}' by ${track.artists.firstOrNull()?.name}",
+                )
+                return@withContext null
+            }
+            Timber.d(
+                "SpotifyMapper: matched local track '${track.name}' -> ${matched.item.song.id} " +
+                    "(score=${"%.2f".format(matched.score)})",
+            )
+            SpotifyMetadataRegistry.register(matched.item.song.id, track)
+            matched.item.toMediaItem()
+        }
 
     private fun findBestMatch(
         spotifyTrack: SpotifyTrack,
