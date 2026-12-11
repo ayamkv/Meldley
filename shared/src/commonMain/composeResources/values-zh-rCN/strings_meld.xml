@@ -148,4 +148,24 @@
     <string name="meld_local_cover_change">更换封面</string>
     <string name="meld_local_cover_change_description">为这首歌曲选择一张图片</string>
     <string name="meld_local_cover_remove">移除自定义封面</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">音乐文件夹</string>
+    <string name="meld_drive_client_id">OAuth 客户端 ID</string>
+    <string name="meld_drive_client_secret">OAuth 客户端密钥</string>
+    <string name="meld_drive_connect">登录</string>
+    <string name="meld_drive_connecting">正在登录…</string>
+    <string name="meld_drive_connected">已连接</string>
+    <string name="meld_drive_connected_as">已登录为 %1$s</string>
+    <string name="meld_drive_disconnect">断开连接</string>
+    <string name="meld_drive_disconnect_confirm">断开 Google Drive 并清除已索引的文件？</string>
+    <string name="meld_drive_folders">音乐文件夹</string>
+    <string name="meld_drive_choose_folders">选择文件夹</string>
+    <string name="meld_drive_folders_selected">已选择 %1$d 个</string>
+    <string name="meld_drive_sync_now">立即同步</string>
+    <string name="meld_drive_syncing">正在同步…</string>
+    <string name="meld_drive_indexed_count">已索引 %1$d 首曲目</string>
+    <string name="meld_drive_no_folders">未找到文件夹</string>
+    <string name="meld_drive_folder_up">上一级</string>
+    <string name="meld_drive_done">完成</string>
 </resources>

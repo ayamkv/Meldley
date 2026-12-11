@@ -69,6 +69,8 @@ class SpotifyTrackResolver(
     private val onManualChange: suspend () -> Unit = {},
     // Device audio files used to resolve `spotify:local:` playlist entries without touching YouTube.
     private val localSongs: (suspend () -> List<SongItem>)? = null,
+    // Indexed Google Drive audio files used when a `spotify:local:` track is not found on device.
+    private val driveSongs: (suspend () -> List<SongItem>)? = null,
 ) {
     private class Flight(
         val work: Deferred<SpotifyResolution>,
@@ -94,8 +96,9 @@ class SpotifyTrackResolver(
                 remoteTracks.mapNotNull { rows[it.id]?.youtubeId } +
                     tracks.filter { it.isLocal }.mapNotNull { rows[it.id]?.takeIf { r -> r.isManualOverride }?.youtubeId }
             val songs = loadSongs(remoteIds)
+            val hasLocal = tracks.any { it.isLocal }
             val deviceSongs =
-                if (tracks.any { it.isLocal }) {
+                if (hasLocal) {
                     try {
                         localSongs?.invoke().orEmpty()
                     } catch (e: CancellationException) {
@@ -106,19 +109,32 @@ class SpotifyTrackResolver(
                 } else {
                     emptyList()
                 }
+            val indexedDriveSongs =
+                if (hasLocal) {
+                    try {
+                        driveSongs?.invoke().orEmpty()
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (_: Exception) {
+                        emptyList()
+                    }
+                } else {
+                    emptyList()
+                }
             val deviceSongsById = deviceSongs.associateBy { it.id }
+            val driveSongsById = indexedDriveSongs.associateBy { it.id }
             tracks
                 .map { track ->
                     if (track.isLocal) {
                         val manualRow = rows[track.id]?.takeIf { it.isManualOverride }
-                        val manualSong = manualRow?.youtubeId?.let { deviceSongsById[it] ?: songs[it] }
+                        val manualSong = manualRow?.youtubeId?.let { deviceSongsById[it] ?: driveSongsById[it] ?: songs[it] }
                         val resolved =
                             when {
                                 manualSong != null -> SpotifyResolution.Matched(manualSong, lowConfidence = false)
                                 else ->
-                                    LocalTrackMatcher.match(track, deviceSongs)?.let {
-                                        SpotifyResolution.Matched(it.song, it.lowConfidence)
-                                    } ?: SpotifyResolution.NoMatch
+                                    (LocalTrackMatcher.match(track, deviceSongs) ?: LocalTrackMatcher.match(track, indexedDriveSongs))
+                                        ?.let { SpotifyResolution.Matched(it.song, it.lowConfidence) }
+                                        ?: SpotifyResolution.NoMatch
                             }
                         async { resolved }
                     } else {

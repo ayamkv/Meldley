@@ -66,6 +66,28 @@ class MeldDatabaseMigrationTest {
                     assertEquals("file:///cover", local.cover("local_7")?.artwork)
                     local.clearCover("local_7")
                     assertEquals(null, local.cover("local_7"))
+
+                    val drive = database.driveTrackDao()
+                    val driveTrack =
+                        DriveTrackEntity(
+                            fileId = "drv1",
+                            name = "04 - 24 Jam Di Fatmawati.flac",
+                            title = "24 Jam Di Fatmawati",
+                            artist = "Rekah",
+                            album = "Kiamat",
+                            folderPath = "Music/Rekah/Kiamat",
+                            mimeType = "audio/flac",
+                            sizeBytes = 42_000_000L,
+                            durationSeconds = 435L,
+                            modifiedTime = "2026-12-02T09:18:19Z",
+                            indexedAt = 10L,
+                        )
+                    drive.upsertAll(listOf(driveTrack))
+                    assertEquals(listOf(driveTrack), drive.all())
+                    assertEquals(driveTrack, drive.get("drv1"))
+                    assertEquals(1, drive.countFlow().first())
+                    drive.clearAll()
+                    assertEquals(emptyList(), drive.all())
                 } finally {
                     database.close()
                 }
