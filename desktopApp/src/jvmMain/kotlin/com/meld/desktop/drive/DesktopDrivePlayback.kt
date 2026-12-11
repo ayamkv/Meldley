@@ -7,6 +7,7 @@ import com.metrolist.shared.youtube.playback.PlaybackResource
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.koin.mp.KoinPlatform
+import kotlin.time.Instant
 
 internal fun desktopDriveResource(videoId: String): PlaybackResource? {
     val fileId = driveFileId(videoId) ?: return null
@@ -17,7 +18,7 @@ internal fun desktopDriveResource(videoId: String): PlaybackResource? {
         url = DriveApi.mediaUrl(fileId),
         headers = mapOf("Authorization" to "Bearer ${token.accessToken}"),
         loudnessDb = null,
-        expiresAt = token.expiresAtMs,
+        expiresAt = Instant.fromEpochMilliseconds(token.expiresAtMs),
         clientName = "gdrive",
         profileId = "gdrive",
     )
