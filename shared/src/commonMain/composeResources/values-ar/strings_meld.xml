@@ -173,4 +173,24 @@
     <string name="meld_local_cover_change">تغيير الغلاف</string>
     <string name="meld_local_cover_change_description">اختر صورة لهذه الأغنية</string>
     <string name="meld_local_cover_remove">إزالة الغلاف المخصص</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">مجلدات الموسيقى</string>
+    <string name="meld_drive_client_id">معرف عميل OAuth</string>
+    <string name="meld_drive_client_secret">سر عميل OAuth</string>
+    <string name="meld_drive_connect">تسجيل الدخول</string>
+    <string name="meld_drive_connecting">جارٍ تسجيل الدخول…</string>
+    <string name="meld_drive_connected">متصل</string>
+    <string name="meld_drive_connected_as">متصل باسم %1$s</string>
+    <string name="meld_drive_disconnect">قطع الاتصال</string>
+    <string name="meld_drive_disconnect_confirm">قطع اتصال Google Drive ومسح الملفات المفهرسة؟</string>
+    <string name="meld_drive_folders">مجلدات الموسيقى</string>
+    <string name="meld_drive_choose_folders">اختيار المجلدات</string>
+    <string name="meld_drive_folders_selected">تم تحديد %1$d</string>
+    <string name="meld_drive_sync_now">مزامنة الآن</string>
+    <string name="meld_drive_syncing">جارٍ المزامنة…</string>
+    <string name="meld_drive_indexed_count">تمت فهرسة %1$d مسار</string>
+    <string name="meld_drive_no_folders">لم يتم العثور على مجلدات</string>
+    <string name="meld_drive_folder_up">للأعلى</string>
+    <string name="meld_drive_done">تم</string>
 </resources>

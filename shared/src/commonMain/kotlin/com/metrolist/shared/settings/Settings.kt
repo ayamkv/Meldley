@@ -160,6 +160,14 @@ import com.metrolist.shared.constants.LyricsShareImageStyleKey
 import com.metrolist.shared.constants.LyricsShowOriginalLyricsKey
 import com.metrolist.shared.constants.LyricsYoutubeCaptionsEnabledKey
 import com.metrolist.shared.constants.MatugenThemeKey
+import com.metrolist.shared.constants.MeldDriveAccessTokenKey
+import com.metrolist.shared.constants.MeldDriveAccountEmailKey
+import com.metrolist.shared.constants.MeldDriveClientIdKey
+import com.metrolist.shared.constants.MeldDriveClientSecretKey
+import com.metrolist.shared.constants.MeldDriveLastSyncedAtKey
+import com.metrolist.shared.constants.MeldDriveRefreshTokenKey
+import com.metrolist.shared.constants.MeldDriveSelectedFoldersKey
+import com.metrolist.shared.constants.MeldDriveTokenExpiresAtKey
 import com.metrolist.shared.constants.MeldEasterEggUnlockedKey
 import com.metrolist.shared.constants.MeldSpotifyAccountKey
 import com.metrolist.shared.constants.MeldSpotifyHashesKey
@@ -422,6 +430,16 @@ class Settings(
 
     // The Spotify lists kept downloaded, one "TYPE:id" per line.
     var meldSpotifyKeptDownloads by preference("")
+
+    // Google Drive audio source (BYO OAuth desktop credentials + selected folders).
+    var meldDriveClientId by preference(MeldDriveClientIdKey, "")
+    var meldDriveClientSecret by preference(MeldDriveClientSecretKey, "")
+    var meldDriveAccessToken by preference(MeldDriveAccessTokenKey, "")
+    var meldDriveRefreshToken by preference(MeldDriveRefreshTokenKey, "")
+    var meldDriveTokenExpiresAt by preference(MeldDriveTokenExpiresAtKey, 0L)
+    var meldDriveAccountEmail by preference(MeldDriveAccountEmailKey, "")
+    var meldDriveSelectedFolders by preference(MeldDriveSelectedFoldersKey, "[]")
+    var meldDriveLastSyncedAt by preference(MeldDriveLastSyncedAtKey, 0L)
 
     private var storedAppLanguage by preference(AppLanguageKey, "SYSTEM")
     var appLanguage: String

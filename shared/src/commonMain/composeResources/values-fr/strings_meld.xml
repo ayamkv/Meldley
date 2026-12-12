@@ -158,4 +158,24 @@
     <string name="meld_local_cover_change">Changer la pochette</string>
     <string name="meld_local_cover_change_description">Choisissez une image pour ce titre</string>
     <string name="meld_local_cover_remove">Retirer la pochette personnalisée</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">Dossiers musicaux</string>
+    <string name="meld_drive_client_id">ID client OAuth</string>
+    <string name="meld_drive_client_secret">Secret client OAuth</string>
+    <string name="meld_drive_connect">Se connecter</string>
+    <string name="meld_drive_connecting">Connexion…</string>
+    <string name="meld_drive_connected">Connecté</string>
+    <string name="meld_drive_connected_as">Connecté en tant que %1$s</string>
+    <string name="meld_drive_disconnect">Déconnecter</string>
+    <string name="meld_drive_disconnect_confirm">Déconnecter Google Drive et effacer les fichiers indexés ?</string>
+    <string name="meld_drive_folders">Dossiers musicaux</string>
+    <string name="meld_drive_choose_folders">Choisir des dossiers</string>
+    <string name="meld_drive_folders_selected">%1$d sélectionnés</string>
+    <string name="meld_drive_sync_now">Synchroniser</string>
+    <string name="meld_drive_syncing">Synchronisation…</string>
+    <string name="meld_drive_indexed_count">%1$d pistes indexées</string>
+    <string name="meld_drive_no_folders">Aucun dossier trouvé</string>
+    <string name="meld_drive_folder_up">Parent</string>
+    <string name="meld_drive_done">Terminé</string>
 </resources>
