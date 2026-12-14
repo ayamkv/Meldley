@@ -164,4 +164,24 @@
     <string name="meld_home_order_empty">मुख्य पेज के लोड होने के बाद पंक्तियां यहां दिखती हैं।</string>
     <string name="meld_auto_order">Spotify फ़ोल्डर का क्रम</string>
     <string name="meld_auto_order_description">पसंद किए गए गाने और अपनी प्लेलिस्ट को खींचकर उस क्रम में रखें जिसमें कार उन्हें दिखाए। नई प्लेलिस्ट सबसे नीचे जाती हैं।</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">संगीत फ़ोल्डर</string>
+    <string name="meld_drive_client_id">OAuth क्लाइंट ID</string>
+    <string name="meld_drive_client_secret">OAuth क्लाइंट सीक्रेट</string>
+    <string name="meld_drive_connect">साइन इन करें</string>
+    <string name="meld_drive_connecting">साइन इन हो रहा है…</string>
+    <string name="meld_drive_connected">कनेक्टेड</string>
+    <string name="meld_drive_connected_as">%1$s के रूप में कनेक्टेड</string>
+    <string name="meld_drive_disconnect">डिस्कनेक्ट करें</string>
+    <string name="meld_drive_disconnect_confirm">Google Drive डिस्कनेक्ट करें और इंडेक्स की गई फ़ाइलें साफ़ करें?</string>
+    <string name="meld_drive_folders">संगीत फ़ोल्डर</string>
+    <string name="meld_drive_choose_folders">फ़ोल्डर चुनें</string>
+    <string name="meld_drive_folders_selected">%1$d चयनित</string>
+    <string name="meld_drive_sync_now">अभी सिंक करें</string>
+    <string name="meld_drive_syncing">सिंक हो रहा है…</string>
+    <string name="meld_drive_indexed_count">%1$d ट्रैक इंडेक्स किए गए</string>
+    <string name="meld_drive_no_folders">कोई फ़ोल्डर नहीं मिला</string>
+    <string name="meld_drive_folder_up">ऊपर</string>
+    <string name="meld_drive_done">हो गया</string>
 </resources>

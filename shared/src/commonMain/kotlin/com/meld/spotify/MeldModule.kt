@@ -50,7 +50,12 @@ import com.meld.spotify.playback.SpotifyPlayback
 import com.meld.spotify.library.queueSourceContent
 import com.meld.spotify.playback.SpotifyQueueMemory
 import com.meld.spotify.playback.SpotifyQueuePlayback
+import com.meld.db.DriveTrackDao
 import com.meld.db.LocalSongDao
+import com.meld.drive.DriveApi
+import com.meld.drive.DriveAuth
+import com.meld.drive.DriveLibraryStore
+import com.meld.drive.DriveTokenStorage
 import com.meld.local.LocalCoverFiles
 import com.meld.local.LocalCovers
 import com.meld.local.LocalFiles
@@ -110,6 +115,63 @@ fun meldModule(
         if (signInWindow != null) single { signInWindow }
         if (addToPlaylist != null) single { HostAddToPlaylist(addToPlaylist) }
         single<LocalSongDao> { get<MeldDatabase>().localSongDao() }
+        single<DriveTrackDao> { get<MeldDatabase>().driveTrackDao() }
+        single { DriveApi(http = createHttpClient()) }
+        single {
+            val settings = Settings.shared
+            DriveAuth(
+                http = createHttpClient(),
+                api = get(),
+                storage =
+                    object : DriveTokenStorage {
+                        override var clientId: String
+                            get() = settings.meldDriveClientId
+                            set(value) {
+                                settings.meldDriveClientId = value
+                            }
+                        override var clientSecret: String
+                            get() = settings.meldDriveClientSecret
+                            set(value) {
+                                settings.meldDriveClientSecret = value
+                            }
+                        override var accessToken: String
+                            get() = settings.meldDriveAccessToken
+                            set(value) {
+                                settings.meldDriveAccessToken = value
+                            }
+                        override var refreshToken: String
+                            get() = settings.meldDriveRefreshToken
+                            set(value) {
+                                settings.meldDriveRefreshToken = value
+                            }
+                        override var expiresAtMs: Long
+                            get() = settings.meldDriveTokenExpiresAt
+                            set(value) {
+                                settings.meldDriveTokenExpiresAt = value
+                            }
+                        override var accountEmail: String
+                            get() = settings.meldDriveAccountEmail
+                            set(value) {
+                                settings.meldDriveAccountEmail = value
+                            }
+                    },
+                now = { Clock.System.now().toEpochMilliseconds() },
+            )
+        }
+        single {
+            val settings = Settings.shared
+            DriveLibraryStore(
+                auth = get(),
+                api = get(),
+                dao = get(),
+                scope = CoroutineScope(SupervisorJob() + Dispatchers.Default),
+                loadSelectedFolders = { settings.meldDriveSelectedFolders },
+                saveSelectedFolders = { settings.meldDriveSelectedFolders = it },
+                loadLastSyncedAt = { settings.meldDriveLastSyncedAt },
+                saveLastSyncedAt = { settings.meldDriveLastSyncedAt = it },
+                now = { Clock.System.now().toEpochMilliseconds() },
+            )
+        }
         single { LocalCovers(get(), localCoverFiles?.invoke(this), CoroutineScope(SupervisorJob() + Dispatchers.Default)) }
         single { SpotifyPlaylistLocalSongs(get(), get()) }
         single { LocalFilesStore(localFiles?.invoke(this), get(), CoroutineScope(SupervisorJob() + Dispatchers.Default)) }
@@ -163,6 +225,7 @@ fun meldModule(
                         else -> runCatching { filesSource?.tracks()?.map(LocalTrack::toSong).orEmpty() }.getOrDefault(emptyList())
                     }
                 },
+                driveSongs = { get<DriveLibraryStore>().songs() },
             )
         }
         // The songs the pre-KMP app left under a Spotify name; each platform starts it once the library is open.

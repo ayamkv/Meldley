@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.metrolist.shared.api.ScrobbleApiException
 import com.metrolist.shared.api.ScrobbleFailureDisposition
+import com.meld.drive.ui.googleDrivePage
 import com.meld.spotify.ui.spotifyPage
 import com.metrolist.shared.api.lastfm.LastFM
 import com.metrolist.shared.api.lastfm.LastFmLoginFailure
@@ -780,6 +781,7 @@ private fun buildIntegrationsRegistry(
     }
 
     val spotifyPage = builder.spotifyPage(host.onSpotifySignIn)
+    val googleDrivePage = builder.googleDrivePage()
     host.deviceConnect?.let { builder.deviceConnectPage(it) }
     if (host.listenTogetherManager != null || host.onOpenListenTogether != null) {
         builder.customPage(
@@ -829,6 +831,7 @@ private fun buildIntegrationsRegistry(
         stringResource(Res.string.integrations),
         *listOfNotNull(
             spotifyPage,
+            googleDrivePage,
             SettingsPageId.DISCORD,
             SettingsPageId.SCROBBLING,
             SettingsPageId.DEVICE_CONNECT.takeIf { host.deviceConnect != null },

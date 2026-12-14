@@ -25,8 +25,9 @@ const val MELD_DATABASE_NAME = "meld.db"
         QobuzMatchEntity::class,
         SpotifyPlaylistLocalSongEntity::class,
         LocalSongCoverEntity::class,
+        DriveTrackEntity::class,
     ],
-    version = 6,
+    version = 7,
     exportSchema = true,
 )
 @ColumnTypeConverters(MeldConverters::class)
@@ -39,6 +40,8 @@ abstract class MeldDatabase : RoomDatabase() {
     abstract fun qobuzMatchDao(): QobuzMatchDao
 
     abstract fun localSongDao(): LocalSongDao
+
+    abstract fun driveTrackDao(): DriveTrackDao
 }
 
 @Suppress("KotlinNoActualForExpect")
@@ -105,6 +108,25 @@ val MELD_MIGRATION_5_6 =
         }
     }
 
+val MELD_MIGRATION_6_7 =
+    object : Migration(6, 7) {
+        override suspend fun migrate(connection: SQLiteConnection) {
+            connection.execSQL(
+                "CREATE TABLE IF NOT EXISTS `drive_track` (`fileId` TEXT NOT NULL, `name` TEXT NOT NULL, " +
+                    "`title` TEXT NOT NULL, `artist` TEXT, `album` TEXT, `folderPath` TEXT NOT NULL, " +
+                    "`mimeType` TEXT NOT NULL, `sizeBytes` INTEGER NOT NULL, `durationSeconds` INTEGER, " +
+                    "`modifiedTime` TEXT, `indexedAt` INTEGER NOT NULL, PRIMARY KEY(`fileId`))",
+            )
+        }
+    }
+
 /** The database every platform opens: the platform's builder plus Meld's migrations. */
 fun buildMeldDatabase(context: Any? = null): MeldDatabase =
-    getMeldDatabaseBuilder(context).addMigrations(MELD_MIGRATION_1_2, MELD_MIGRATION_2_3, MELD_MIGRATION_3_4, MELD_MIGRATION_4_5, MELD_MIGRATION_5_6).build()
+    getMeldDatabaseBuilder(context).addMigrations(
+        MELD_MIGRATION_1_2,
+        MELD_MIGRATION_2_3,
+        MELD_MIGRATION_3_4,
+        MELD_MIGRATION_4_5,
+        MELD_MIGRATION_5_6,
+        MELD_MIGRATION_6_7,
+    ).build()

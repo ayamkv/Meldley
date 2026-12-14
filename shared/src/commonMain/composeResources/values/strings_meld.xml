@@ -191,4 +191,24 @@
     <string name="meld_auto_order">Order of the Spotify folder</string>
     <!-- Translators: Description of the setting, and of the list, where the user orders the lists of the Spotify folder shown in Android Auto. -->
     <string name="meld_auto_order_description">Drag Liked Songs and your playlists into the order the car shows them in. New playlists go to the bottom.</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">Music folders</string>
+    <string name="meld_drive_client_id">OAuth Client ID</string>
+    <string name="meld_drive_client_secret">OAuth Client Secret</string>
+    <string name="meld_drive_connect">Sign in</string>
+    <string name="meld_drive_connecting">Signing in…</string>
+    <string name="meld_drive_connected">Connected</string>
+    <string name="meld_drive_connected_as">Connected as %1$s</string>
+    <string name="meld_drive_disconnect">Disconnect</string>
+    <string name="meld_drive_disconnect_confirm">Disconnect Google Drive and clear indexed files?</string>
+    <string name="meld_drive_folders">Music folders</string>
+    <string name="meld_drive_choose_folders">Choose folders</string>
+    <string name="meld_drive_folders_selected">%1$d selected</string>
+    <string name="meld_drive_sync_now">Sync now</string>
+    <string name="meld_drive_syncing">Syncing…</string>
+    <string name="meld_drive_indexed_count">%1$d tracks indexed</string>
+    <string name="meld_drive_no_folders">No folders found</string>
+    <string name="meld_drive_folder_up">Up</string>
+    <string name="meld_drive_done">Done</string>
 </resources>
