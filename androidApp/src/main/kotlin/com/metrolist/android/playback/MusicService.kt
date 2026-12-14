@@ -58,6 +58,7 @@ import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.metrolist.android.App
 import com.metrolist.android.MainActivity
+import com.meld.android.drive.driveFileResource
 import com.meld.android.local.localFileResource
 import com.meld.spotify.library.SpotifyInAuto
 import com.metrolist.android.R
@@ -3325,6 +3326,7 @@ class MusicService :
             val connected = PlaybackNetworkStateStore.current.connected
             // Meld: a song file of the device is played from where it is.
             localFileResource(song)?.let { return@withContext PlaybackFetchResult(resource = it) }
+            driveFileResource(song)?.let { return@withContext PlaybackFetchResult(resource = it) }
             // Video mode stays on across songs, but a plain song has no video of its own, so its saved file wins.
             val skipSavedAudio = wantVideo && connected && (song.isVideoSong || song.isPodcast)
             cachedAudioResource(skipSavedAudio) { audioCacheManager.getCachedPlaybackResource(song) }

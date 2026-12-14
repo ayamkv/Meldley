@@ -158,4 +158,24 @@
     <string name="meld_local_cover_change">Cambia copertina</string>
     <string name="meld_local_cover_change_description">Scegli un'immagine per questo brano</string>
     <string name="meld_local_cover_remove">Rimuovi la copertina personalizzata</string>
+    <!-- Meldley: Google Drive -->
+    <string name="meld_drive_title">Google Drive</string>
+    <string name="meld_drive_overview">Cartelle musicali</string>
+    <string name="meld_drive_client_id">ID client OAuth</string>
+    <string name="meld_drive_client_secret">Segreto client OAuth</string>
+    <string name="meld_drive_connect">Accedi</string>
+    <string name="meld_drive_connecting">Accesso…</string>
+    <string name="meld_drive_connected">Connesso</string>
+    <string name="meld_drive_connected_as">Connesso come %1$s</string>
+    <string name="meld_drive_disconnect">Disconnetti</string>
+    <string name="meld_drive_disconnect_confirm">Disconnettere Google Drive e cancellare i file indicizzati?</string>
+    <string name="meld_drive_folders">Cartelle musicali</string>
+    <string name="meld_drive_choose_folders">Scegli cartelle</string>
+    <string name="meld_drive_folders_selected">%1$d selezionate</string>
+    <string name="meld_drive_sync_now">Sincronizza ora</string>
+    <string name="meld_drive_syncing">Sincronizzazione…</string>
+    <string name="meld_drive_indexed_count">%1$d brani indicizzati</string>
+    <string name="meld_drive_no_folders">Nessuna cartella trovata</string>
+    <string name="meld_drive_folder_up">Su</string>
+    <string name="meld_drive_done">Fine</string>
 </resources>
