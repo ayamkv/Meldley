@@ -240,7 +240,7 @@ fun AboutScreen(
             )
 
             CollaboratorsList(
-                contributors = listOf(AboutContributors.meld),
+                contributors = listOf(AboutContributors.meldley, AboutContributors.meld),
                 text = text,
                 title = appName.ifBlank { stringResource(Res.string.app_name) },
                 avatarSize = 64.dp,
