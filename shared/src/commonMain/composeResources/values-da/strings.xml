@@ -396,7 +396,7 @@
     <string name="close">Luk</string>
     <string name="display_density">Skærmtæthed</string>
     <string name="updates_installing_description">Downloader og installerer opdateringen</string>
-    <string name="updates_channel_description">Notifikationer om nye versioner af Metrolist</string>
+    <string name="updates_channel_description">Notifikationer om nye versioner af Meld</string>
     <string name="playlist_imports_title">Import af afspilningslister</string>
     <string name="import_error_details_summary">Kunne ikke indlæse eller matche %1$d numre:</string>
     <string name="search_placeholder">Søg efter musik…</string>
@@ -593,7 +593,7 @@
     <string name="add_anyway">Tilføj alligevel</string>
     <string name="play_next_desc">Føj øverst i din kø</string>
     <string name="lyrics_provider_better_lyrics_description">Ordsynkroniseret TTML med sangroller, korstemmer og translitterationer, når de er tilgængelige</string>
-    <string name="restoring_backup">Gendanner din sikkerhedskopi…\nMetrolist genstarter automatisk.</string>
+    <string name="restoring_backup">Gendanner din sikkerhedskopi…\nMeld genstarter automatisk.</string>
     <string name="settings_library_grid_columns">Kolonner i bibliotekets gitter</string>
     <string name="spotify_import_alert_title">Spotify-import</string>
     <string name="ai_provider">Udbyder</string>
@@ -698,7 +698,7 @@
     <string name="filter_library">Bibliotek</string>
     <string name="updates_notification_text">Tryk for at downloade og installere opdateringen</string>
     <string name="see_all">Se alle</string>
-    <string name="discord_button2_text_default">Besøg Metrolist</string>
+    <string name="discord_button2_text_default">Besøg Meld</string>
     <string name="linear">Lineær</string>
     <string name="queue_select_hint">Vælg flere: Tryk på OK for at vælge numre. Tryk på Højre, eller hold OK nede for at åbne handlinger.</string>
     <string name="backup_restore_export_desc">Eksportér indstillinger, biblioteksdatabase, afspilningslister, sange, du synes om, og historik til en zip-fil</string>
@@ -719,7 +719,7 @@
     <string name="restore_hidden_item_title">Vis igen?</string>
     <string name="updates_notifications">Notifikationer om opdateringer</string>
     <string name="csv_first_row_header">Første række indeholder kolonneoverskrifter</string>
-    <string name="backup_picker_title">Gendan Metrolist-sikkerhedskopi</string>
+    <string name="backup_picker_title">Gendan Meld-sikkerhedskopi</string>
     <string name="cache_size_warning_message">Den nye cachegrænse er lavere end det aktuelle forbrug (%1$s). Appen kan fjerne nogle filer fra %2$s for at overholde den nye grænse. Vil du fortsætte?</string>
     <string name="downloading">Downloader</string>
     <string name="device_connect_device_type_desktop">Computer</string>
@@ -840,7 +840,7 @@
     <string name="device_connect_direct_address">IP-adresse og port</string>
     <string name="listen_together_how_it_works_bullets">• Opret et rum for at blive vært\n• Del rumkoden med dine venner\n• Gæster kan deltage med rumkoden\n• Kun værten kan styre afspilningen</string>
     <string name="density_very_compact">Meget kompakt (65 %)</string>
-    <string name="desktop_minimize_to_tray_desc">Når du lukker vinduet, minimeres Metrolist til meddelelsesområdet</string>
+    <string name="desktop_minimize_to_tray_desc">Når du lukker vinduet, minimeres Meld til meddelelsesområdet</string>
     <string name="learn_more">Læs mere</string>
     <string name="lastfm_login_session_invalid">Ugyldigt sessionssvar</string>
     <string name="slider_track_thickness">Skydertykkelse</string>
@@ -859,7 +859,7 @@
     <string name="menu_pause">Pause</string>
     <string name="updates_auto_check">Søg automatisk efter opdateringer</string>
     <string name="lastfm_invalid_credentials">Ugyldigt brugernavn eller adgangskode. Kontrollér dine Last.fm-loginoplysninger.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Venstreklik på ikonet i meddelelsesområdet for at åbne eller lukke Metrolist-vinduet</string>
+    <string name="desktop_tray_toggle_on_click_desc">Venstreklik på ikonet i meddelelsesområdet for at åbne eller lukke Meld-vinduet</string>
     <string name="update_downloading_manager">Downloader opdateringsprogram</string>
     <string name="liked_songs_subtitle">Dine favoritsange</string>
     <string name="choose_from_library">Vælg fra bibliotek</string>
@@ -890,7 +890,7 @@
     <string name="export_as_format">Eksportér som »%1$s«</string>
     <string name="statistics_share">Del lyttestatistik</string>
     <string name="recognition_no_match_message">Vi kunne ikke genkende denne sang.</string>
-    <string name="backup_restore_import_desc">Gendan en Metrolist-sikkerhedskopi. Appen genstarter, når gendannelsen er gennemført.</string>
+    <string name="backup_restore_import_desc">Gendan en Meld-sikkerhedskopi. Appen genstarter, når gendannelsen er gennemført.</string>
     <string name="settings_localization">Sprog og region</string>
     <string name="lyrics_text_size">Skriftstørrelse for sangtekster</string>
     <string name="device_connect_unshareable_queue">Køen indeholder lokale filer og kan ikke deles.</string>
@@ -910,7 +910,7 @@
     <string name="blocked_songs_empty">Ingen blokerede sange</string>
     <string name="music_video_type">Musikvideo</string>
     <string name="view_artist">Vis kunstner</string>
-    <string name="updates_version">Metrolist-version</string>
+    <string name="updates_version">Meld-version</string>
     <string name="close_fullscreen_player">Luk afspiller i fuld skærm</string>
     <string name="shortcut_previous_track">Forrige nummer</string>
     <string name="edit">Rediger</string>
@@ -955,7 +955,7 @@
     <string name="ai_translation_failed_key">AI-oversættelse mislykkedes: ugyldig eller udløbet nøgle</string>
     <string name="listen_together_log_kicked_from_room">Smidt ud af rummet</string>
     <string name="yeah">Ja!</string>
-    <string name="settings_updates_available_description">Der er en ny opdatering til Metrolist</string>
+    <string name="settings_updates_available_description">Der er en ny opdatering til Meld</string>
     <string name="appearance_slim_bottom_nav">Smal navigationslinje nederst</string>
     <string name="menu_increase_volume">Skru op</string>
     <string name="ai_translation_for_track">AI-oversættelse af dette nummer</string>
@@ -1074,7 +1074,7 @@
     <string name="big">Stor</string>
     <string name="codecs">Codecs</string>
     <string name="video_stats_mv_source">Musikvideokilde</string>
-    <string name="tap_to_play">Tryk for at åbne Metrolist</string>
+    <string name="tap_to_play">Tryk for at åbne Meld</string>
     <string name="music_video_quality_desc" tools:ignore="MissingTranslation">Standardopløsning for musikvideoer</string>
     <string name="audio_boost">Forforstærker</string>
     <string name="ai_setup_daily_hint">Prøv igen i morgen, eller tilføj kreditter på OpenRouter for at hæve din daglige grænse for gratis anmodninger. Et modelskift omgår ikke denne grænse.</string>
@@ -1088,7 +1088,7 @@
     <string name="statistics_date_range">%1$s til %2$s</string>
     <string name="import_default_imported_playlist_title">Importeret afspilningsliste</string>
     <string name="language_arabic">Arabisk</string>
-    <string name="restore_in_progress">Gendanner din sikkerhedskopi…\nMetrolist genstarter automatisk.</string>
+    <string name="restore_in_progress">Gendanner din sikkerhedskopi…\nMeld genstarter automatisk.</string>
     <string name="menu_select_all">Vælg alle</string>
     <string name="enable_landscape_scaling">Skalering i liggende format</string>
     <string name="listen_together_pending_suggestions">Forslag, der afventer godkendelse</string>
@@ -1164,7 +1164,7 @@
     <string name="unlock_queue">Lås køen op</string>
     <string name="add_to_top_of_queue">Føj øverst i din kø</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">Afspil videoer i miniafspilleren</string>
-    <string name="discord_continue_in_browser">Fortsæt med at logge ind på Discord i din browser. Vend tilbage til Metrolist, når du er færdig.</string>
+    <string name="discord_continue_in_browser">Fortsæt med at logge ind på Discord i din browser. Vend tilbage til Meld, når du er færdig.</string>
     <string name="device_connect_pair_code_message">Kontrollér, at koden er den samme på %1$s, og godkend derefter på begge enheder.</string>
     <string name="enable_song_cache_desc">Gem automatisk sange i cachen under afspilning</string>
     <string name="start">Start</string>
@@ -1238,7 +1238,7 @@
     <string name="page_load_failed_with_error">Kunne ikke indlæse siden: %1$s</string>
     <string name="discord_error_denied">Discord afviste godkendelsen.</string>
     <string name="song_already_in_playlist">%1$s findes allerede på denne afspilningsliste.</string>
-    <string name="tray_quit_metrolist">Afslut Metrolist</string>
+    <string name="tray_quit_metrolist">Afslut Meld</string>
     <string name="appearance_mini_player">Miniafspiller</string>
     <string name="artwork">Omslag</string>
     <string name="device_connect_pair_same_account_message">%1$s bruger samme konto. Vil du godkende denne enhed?</string>
@@ -1247,7 +1247,7 @@
     <string name="artist_monthly_audience">Månedlige lyttere</string>
     <string name="playback_error_unknown">Ukendt afspilningsfejl.</string>
     <string name="lyrics_romanization_larger_text_description">Vælg, om sangteksten eller romaniseringen skal vises størst, når begge vises.</string>
-    <string name="equalizer_usage_warning">Metrolist-teamet påtager sig intet ansvar for din brug af MetroEQ.</string>
+    <string name="equalizer_usage_warning">Meld-teamet påtager sig intet ansvar for din brug af MetroEQ.</string>
     <string name="copied">Kopieret til udklipsholderen</string>
     <string name="duplicate_song">Sangdublet</string>
     <string name="no_track_playing">Intet afspilles</string>
@@ -1261,7 +1261,7 @@
     <string name="settings_floating_search_description">Åbn søgning i et Spotlight-lignende pop op-vindue</string>
     <string name="could_not_add_to_playlist">Kunne ikke føje til %1$s: %2$s</string>
     <string name="home_unavailable">Hjem er ikke tilgængelig</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Højreklik på ikonet i meddelelsesområdet for at åbne eller lukke Metrolist-vinduet</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Højreklik på ikonet i meddelelsesområdet for at åbne eller lukke Meld-vinduet</string>
     <string name="blocked_artists_empty">Ingen blokerede kunstnere</string>
     <string name="mute">Slå lyden fra</string>
     <string name="device_connect_beta">Beta</string>
@@ -1269,7 +1269,7 @@
     <string name="appearance_misc">Diverse</string>
     <string name="listen_together_log_server_error">Serverfejl</string>
     <string name="clearing_signin_session">Rydder den uafsluttede loginsession…</string>
-    <string name="menu_about_metrolist">Om Metrolist</string>
+    <string name="menu_about_metrolist">Om Meld</string>
     <string name="retry">Prøv igen</string>
     <string name="song_cache_location_internal_desc">Skjult i appens lager</string>
     <string name="about_play_favorite_song">Vil du afspille deres yndlingssang?</string>
@@ -1365,7 +1365,7 @@
     <string name="import_paste_apple_music_link">Indsæt Apple Music-link</string>
     <string name="select_all">Vælg alle</string>
     <string name="restore_stage_reading_backup">Læser sikkerhedskopifilen</string>
-    <string name="discord_listen_to_metrolist">Lyt til Metrolist</string>
+    <string name="discord_listen_to_metrolist">Lyt til Meld</string>
     <string name="delete_all_recent_searches_question">Vil du slette alle seneste søgninger?</string>
     <string name="listen_together_custom_server_name">Brugerdefineret server</string>
     <string name="device_connect_offline">Offline</string>
@@ -1378,7 +1378,7 @@
     <string name="clear_recognition_history_question">Vil du rydde genkendelseshistorikken?</string>
     <string name="menu_paste">Sæt ind</string>
     <string name="stored_clear_cache_title">Vil du rydde alle cachelagrede sange?</string>
-    <string name="restore_database_incompatible">Denne sikkerhedskopi bruger databaseversion %1$d, men appen understøtter kun op til version %2$d. Opdater Metrolist, og prøv igen.</string>
+    <string name="restore_database_incompatible">Denne sikkerhedskopi bruger databaseversion %1$d, men appen understøtter kun op til version %2$d. Opdater Meld, og prøv igen.</string>
     <string name="download_paused">Sat på pause</string>
     <string name="move_to_bottom">Flyt nederst</string>
     <string name="menu_switch_account">Skift konto…</string>
@@ -1446,7 +1446,7 @@
     <string name="error_title">Fejl</string>
     <string name="lyrics_editor_save_error">Kunne ikke gemme din sangtekst. Prøv igen, før du forlader editoren.</string>
     <string name="no_provider_results_found">Ingen resultater fra udbydere</string>
-    <string name="updates_available_title">Metrolist %1$s er tilgængelig</string>
+    <string name="updates_available_title">Meld %1$s er tilgængelig</string>
     <string name="history_playlist_monthly">Månedens mest spillede sange</string>
     <string name="device_connect_default_device_description">Start afspilningen på denne parrede enhed, når den er tilsluttet. Vælg Ingen for at fjerne standardvalget.</string>
     <string name="import_deezer_selected_count">%1$d valgt</string>
@@ -1483,7 +1483,7 @@
     <string name="density_slightly_large">Lidt større (115 %)</string>
     <string name="ai_setup_browser_failed">Kunne ikke åbne browseren. Prøv igen.</string>
     <string name="ai_setup_verify_description">Når du vælger Færdig, sendes en kort prøve til den valgte gratis model. Oversættelse slås først til, når testen er gennemført uden fejl.</string>
-    <string name="account_keyring_required">Metrolist skal have adgang til systemets nøglering for at gendanne din konto. Lås nøgleringen op. Metrolist prøver automatisk igen.</string>
+    <string name="account_keyring_required">Meld skal have adgang til systemets nøglering for at gendanne din konto. Lås nøgleringen op. Meld prøver automatisk igen.</string>
     <string name="language_chinese">Kinesisk</string>
     <string name="ai_provider_group_custom">Brugerdefinerede slutpunkter</string>
     <string name="menu_repeat">Gentag</string>
@@ -1537,7 +1537,7 @@
     <string name="saved_to_library">Gemt i biblioteket</string>
     <string name="no_bio_title">Ingen biografi tilgængelig</string>
     <string name="app_font_downloading">Downloader %1$s…</string>
-    <string name="account_linux_keyring_required">Metrolist skal bruge en systemnøglering for at gendanne din konto. Installér libsecret-tools eller den pakke i din distribution, der indeholder secret-tool, og sørg for, at nøgleringen kører og er låst op. Metrolist prøver automatisk igen.</string>
+    <string name="account_linux_keyring_required">Meld skal bruge en systemnøglering for at gendanne din konto. Installér libsecret-tools eller den pakke i din distribution, der indeholder secret-tool, og sørg for, at nøgleringen kører og er låst op. Meld prøver automatisk igen.</string>
     <string name="widget_recognizer_name">Musikgenkender</string>
     <string name="device_connect_name_label">Enhedsnavn</string>
     <string name="compact_rounded">Kompakt og afrundet</string>
@@ -1549,7 +1549,7 @@
     <string name="listen_together_entry_subtitle">Lyt til musik med venner i realtid.</string>
     <string name="statistics_choose_dates">Vælg datoer</string>
     <string name="new_releases">Nye udgivelser</string>
-    <string name="updates_notification_title">Metrolist %1$s er klar</string>
+    <string name="updates_notification_title">Meld %1$s er klar</string>
     <string name="csv_mapping_title">Tilknyt CSV-kolonner</string>
     <string name="block_screenshots">Bloker skærmbilleder</string>
     <string name="reconnect">Genopret forbindelse</string>
@@ -1662,7 +1662,7 @@
     <string name="duplicates">Dubletter</string>
     <string name="credits_windows_developer">Windows-udvikler</string>
     <string name="make_available_offline">Gør tilgængelig til offlineafspilning</string>
-    <string name="settings_about_title">Om Metrolist</string>
+    <string name="settings_about_title">Om Meld</string>
     <string name="lyrics_curated_by">(indsendt af %1$s)</string>
     <string name="queue_move">Flyt</string>
     <string name="device_connect_available">Tilgængelig</string>
@@ -1676,9 +1676,9 @@
     <string name="most_viewed_videos">Mest sete musikvideoer</string>
     <string name="ai_setup_view_limits">Se aktuelle grænser</string>
     <string name="lyrics_romanization_syllable_description">Vis romanisering under hvert ord i ordsynkroniserede sangtekster (som i Apple Music)</string>
-    <string name="app_font_picker_desc">Vælg en TTF- eller OTF-fil. Metrolist kopierer den til appens private lager.</string>
+    <string name="app_font_picker_desc">Vælg en TTF- eller OTF-fil. Meld kopierer den til appens private lager.</string>
     <string name="listen_together_username_required">Brugernavn er påkrævet</string>
-    <string name="restore_replaces_data">Dette erstatter dine nuværende indstillinger, loginoplysninger, konti og biblioteksdata. Metrolist genstarter automatisk.</string>
+    <string name="restore_replaces_data">Dette erstatter dine nuværende indstillinger, loginoplysninger, konti og biblioteksdata. Meld genstarter automatisk.</string>
     <string name="settings_disable_wayland_fix_description">Slå automatisk registrering af skalering fra i Wayland-sessioner. Kræver genstart.</string>
     <string name="history_deleting_title">Sletter element fra historikken</string>
     <string name="auto_playlist_downloaded_title">Downloadet</string>
@@ -1766,7 +1766,7 @@
     <string name="listen_together_room_code">Rumkode</string>
     <string name="adjust_audio_equalizer">Juster lydens equalizer</string>
     <string name="statistics">Statistik</string>
-    <string name="updates_no_updates">Metrolist er opdateret</string>
+    <string name="updates_no_updates">Meld er opdateret</string>
     <string name="auto_load_more_desc">Føj automatisk lignende sange til radio- og mixkøer, når de nærmer sig slutningen</string>
     <string name="voice_search">Stemmesøgning</string>
     <string name="credits_license_name">Licens</string>
@@ -1805,7 +1805,7 @@
     <string name="settings_color_hex">Hex-farve</string>
     <string name="menu_shuffle_off">Fra</string>
     <string name="device_connect_account_unresolved">Kontoens identitet er ikke tilgængelig. Log ind igen på begge enheder, og vælg den samme YouTube-kanal.</string>
-    <string name="ai_setup_account_description">OpenRouter forbinder Metrolist med AI-modeller, der oversætter sangtekster.</string>
+    <string name="ai_setup_account_description">OpenRouter forbinder Meld med AI-modeller, der oversætter sangtekster.</string>
     <string name="menu_copy_link">Kopiér link</string>
     <string name="device_connect_pair_code_accessibility">Parringskode: %1$s</string>
     <string name="prompt_continue_playback">Spørg, før afspilningen fortsætter</string>
@@ -1899,7 +1899,7 @@
     <string name="playlist_name">Afspilningslistens navn</string>
     <string name="rename_playlist">Omdøb afspilningsliste</string>
     <string name="refresh_home">Opdater Hjem</string>
-    <string name="desktop_omarchy_unsupported">Metrolist kan ikke køre på Omarchy. Brug en anden Linux-distribution, Windows 10 eller nyere eller macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld kan ikke køre på Omarchy. Brug en anden Linux-distribution, Windows 10 eller nyere eller macOS.</string>
     <string name="ai_setup_rate_hint">Vent og prøv igen, eller vælg en anden gratis model. OpenRouter begrænser antallet af gratis anmodninger pr. minut og pr. dag. En kontogrænse kan stadig gælde, selvom du skifter model.</string>
     <string name="app_font_import_custom">Importér en TTF- eller OTF-fil</string>
     <string name="lyrics_romanization_display">Visning</string>
@@ -2005,7 +2005,7 @@
     <string name="ai_setup_response_hint">Modellen returnerede ikke en brugbar oversættelse. Prøv igen, eller vælg en anden gratis model.</string>
     <string name="prefer_word_synced_lyrics">Foretræk ordsynkroniserede sangtekster</string>
     <string name="app_version">Appversion</string>
-    <string name="updates_release_notes_title">Nyheder i Metrolist %1$s</string>
+    <string name="updates_release_notes_title">Nyheder i Meld %1$s</string>
     <string name="downloads_empty_hint">Sange, du gemmer for at lytte offline, vises her, mens de downloades.</string>
     <string name="discord_status_authorizing">Godkender…</string>
     <string name="playback_error_unknown_resolution">Ukendt fejl ved opslag af stream.</string>
@@ -2024,7 +2024,7 @@
     <string name="clear_collection_confirm">Ryd %1$s?</string>
     <string name="hide_from_home">Skjul på Hjem</string>
     <string name="language_korean">Koreansk</string>
-    <string name="side_menu_welcome">Velkommen til Metrolist</string>
+    <string name="side_menu_welcome">Velkommen til Meld</string>
     <string name="keep_listening">Lyt videre</string>
     <string name="appearance_floating_bottom_nav_description">Vis en svævende linje over systemets navigationsområde. Den har Hjem, Bibliotek og en separat søgeknap.</string>
     <string name="video_stats_video_codec">Videocodec</string>
@@ -2058,7 +2058,7 @@
     <string name="settings_privacy_security">Privatliv og sikkerhed</string>
     <string name="action_backup">Sikkerhedskopiér</string>
     <string name="lyrics_capability_line_syllable">Linje og stavelse</string>
-    <string name="updates_status_current">Opdateret til Metrolist %1$s</string>
+    <string name="updates_status_current">Opdateret til Meld %1$s</string>
     <string name="song_liked">Du synes godt om denne sang</string>
     <string name="suggest_track">Foreslå et nummer</string>
     <string name="uploading_action">Uploader</string>
@@ -2071,7 +2071,7 @@
     <string name="import_spotify_account_playlists">Vælg fra Spotify-biblioteket</string>
     <string name="continue_playback_message">Vil du fortsætte afspilningen af »%1$s«?</string>
     <string name="more_options">Flere valgmuligheder</string>
-    <string name="spotify_choose_playlists_supporting">Vælg de afspilningslister, du vil importere til Metrolist.</string>
+    <string name="spotify_choose_playlists_supporting">Vælg de afspilningslister, du vil importere til Meld.</string>
     <string name="media_details">Medieoplysninger</string>
     <string name="theme_palette_tonal_spot">Tonale nuancer</string>
     <string name="download_completion_summary">%1$d downloadet, %2$d mislykkedes</string>
@@ -2079,7 +2079,7 @@
     <string name="channel_switch_browse_hint">Åbn menuen ved profilbilledet på YouTube Music-siden, vælg din kanal, og vælg derefter %1$s.</string>
     <string name="music_video_quality_auto" tools:ignore="MissingTranslation">Automatisk</string>
     <string name="restore_hidden_item_message">Vil du vise “%1$s” igen?</string>
-    <string name="play_on_app">Afspil i Metrolist</string>
+    <string name="play_on_app">Afspil i Meld</string>
     <string name="queue_youtube_history_when_offline_desc">Appen gemmer lytterapporter på denne enhed og prøver igen, når forbindelsen er genoprettet, mens appen kører. Den registrerer ikke afspilninger, mens historikken er sat på pause.</string>
     <string name="download_cancel_all">Annuller alle</string>
     <string name="devtools_render_backend">Grafikmotor</string>
@@ -2159,7 +2159,7 @@
     <string name="removed_from_library">Fjernet fra biblioteket</string>
     <string name="top_playlist_subtitle">Baseret på din afspilningshistorik</string>
     <string name="listen_together_host_action">Vær vært</string>
-    <string name="restore_backup_desc">Importér en Metrolist-sikkerhedskopi fra Android eller computer, og genstart</string>
+    <string name="restore_backup_desc">Importér en Meld-sikkerhedskopi fra Android eller computer, og genstart</string>
     <string name="spotify_login_waiting">Venter på Spotify-login…</string>
     <string name="no_episode_description">Der er ingen beskrivelse af denne episode.</string>
     <string name="album_order_original">Albummets rækkefølge</string>
@@ -2224,7 +2224,7 @@
     <string name="duration">Varighed</string>
     <string name="action_login">Log ind</string>
     <string name="token_login_sensitive_warning_generic">Del IKKE dit token.</string>
-    <string name="credits_license_desc">Metrolist er udgivet under GPL-3.0</string>
+    <string name="credits_license_desc">Meld er udgivet under GPL-3.0</string>
     <string name="update_pending">Opdatering afventer</string>
     <string name="token_login_title">Logintoken</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2265,7 +2265,7 @@
     <string name="listen_together_disconnected">Forbindelse afbrudt</string>
     <string name="album_charts">Mest populære album</string>
     <string name="lyrics_text_color">Farve på sangtekst</string>
-    <string name="discord_error_connection_failed">Kunne ikke oprette forbindelse til Discord. Metrolist prøver automatisk igen.</string>
+    <string name="discord_error_connection_failed">Kunne ikke oprette forbindelse til Discord. Meld prøver automatisk igen.</string>
     <string name="lyrics_hide_status_bar_fullscreen_desc">Skjul medieknapper, når sangtekster vises i fuld skærm</string>
     <string name="hide_queue">Skjul kø</string>
     <string name="playlist_direction_descending">Retning: faldende</string>
@@ -2318,7 +2318,7 @@
     <string name="switch_youtube_channel">Skift YouTube-kanal</string>
     <string name="android_auto_pinned_playlists_count">Fastgjort: %1$d af %2$d</string>
     <string name="done">Færdig</string>
-    <string name="create_backup_dialog_title">Opret Metrolist-sikkerhedskopi</string>
+    <string name="create_backup_dialog_title">Opret Meld-sikkerhedskopi</string>
     <string name="menu_back">Tilbage</string>
     <string name="spotify_session_read_failed">Kunne ikke læse Spotify-sessionen.</string>
     <string name="unknown_artist">Ukendt kunstner</string>
@@ -2358,7 +2358,7 @@
     <string name="loudness_value">%1$s dB</string>
     <string name="clipboard_copy_failed">Kunne ikke kopiere til udklipsholderen</string>
     <string name="lyrics_search_online_query">%1$s %2$s sangtekst</string>
-    <string name="playlist_cover_local">Kun i Metrolist</string>
+    <string name="playlist_cover_local">Kun i Meld</string>
     <string name="playlist_cover_local_description">Skift omslaget på denne enhed uden at ændre det i YouTube Music.</string>
     <string name="playlist_cover_youtube">Synkroniser med YouTube Music</string>
     <string name="edit_playlist_cover_note">Synkronisering af en afspilningslistes omslag med YouTube Music kræver en Google-konto, der er bekræftet med et telefonnummer.</string>
@@ -2490,7 +2490,7 @@
     <string name="automatic_backup_daily">Dagligt</string>
     <string name="automatic_backup_weekly">Ugentligt</string>
     <string name="automatic_backup_monthly">Månedligt</string>
-    <string name="automatic_backup_location">Sikkerhedskopierne bliver på denne enhed. Mobilstyresystemer kan udskyde sikkerhedskopieringen. På computeren sker den, mens Metrolist er åben.</string>
+    <string name="automatic_backup_location">Sikkerhedskopierne bliver på denne enhed. Mobilstyresystemer kan udskyde sikkerhedskopieringen. På computeren sker den, mens Meld er åben.</string>
     <string name="automatic_backup_restore">Gendan en automatisk sikkerhedskopi</string>
     <string name="automatic_backup_restore_empty">Der er ingen tilgængelige automatiske sikkerhedskopier.</string>
     <string name="automatic_backup_restore_desc">Vælg en gemt automatisk sikkerhedskopi, du vil gendanne.</string>
@@ -2549,11 +2549,11 @@
     <string name="monochrome_player_controls_description">Brug hvide knapper i mørk tilstand og sorte knapper i lys tilstand i stedet for temafarver</string>
     <string name="player_actions_at_bottom">Afspillerhandlinger nederst</string>
     <string name="player_actions_at_bottom_description">Flyt knapperne til sammenfoldning, casting og video ned i bunden, så du kan nå dem med tommelfingeren</string>
-    <string name="updates_installing_prompt_description">Bekræft opdateringen, hvis systemet beder om det. Metrolist lukker kortvarigt, mens Android installerer opdateringen.</string>
+    <string name="updates_installing_prompt_description">Bekræft opdateringen, hvis systemet beder om det. Meld lukker kortvarigt, mens Android installerer opdateringen.</string>
     <string name="updates_install_prompt_notification_title">Opdatering klar til installation</string>
     <string name="updates_install_prompt_notification_text">Tryk for at bekræfte opdateringen i Android</string>
     <string name="updates_install_failed_title">Kunne ikke installere opdateringen</string>
-    <string name="updates_install_failed_notification_title">Opdatering af Metrolist mislykkedes</string>
+    <string name="updates_install_failed_notification_title">Opdatering af Meld mislykkedes</string>
     <string name="updates_install_failed_notification_text">Tryk for at se opdateringsoplysninger og prøve igen</string>
     <string name="updates_install_status_blocked">Systemet eller enhedens sikkerhedsindstillinger blokerede installationen.</string>
     <string name="updates_install_status_conflict">Den downloadede pakke er i konflikt med den installerede app.</string>
@@ -2702,7 +2702,7 @@
     <string name="account_logout_message">Du bliver logget ud af din YouTube Music-konto på denne enhed. Downloadet og lokalt indhold vil fortsat være tilgængeligt.</string>
     <string name="account_downloading_nightly_update">Downloader nightly-opdatering</string>
     <string name="account_nightly_update_available">Ny nightly-version tilgængelig</string>
-    <string name="webview_runtime_unavailable">Den indbyggede browser kunne ikke starte. Installér eller reparer Microsoft Edge WebView2 Runtime, og genstart derefter Metrolist.</string>
+    <string name="webview_runtime_unavailable">Den indbyggede browser kunne ikke starte. Installér eller reparer Microsoft Edge WebView2 Runtime, og genstart derefter Meld.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">Sprang %1$d Spotify-afspilningsliste over, fordi den ikke havde sange, der kunne importeres.</item>
         <item quantity="other">Sprang %1$d Spotify-afspilningslister over, fordi de ikke havde sange, der kunne importeres.</item>
@@ -2808,7 +2808,7 @@
     <string name="discord_preview_edit_hint">Tryk på en linje i forhåndsvisningen for at redigere den</string>
     <string name="discord_time_left">%1$s tilbage</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Du trykkede på Afspil.</string>
     <string name="wrapped_time_heading">Godt brugt tid</string>
@@ -2847,8 +2847,8 @@
     <string name="car_lights_enable">Aktivér lys i bilen</string>
     <string name="car_lights_enable_description">Send temafarver til lyset i bilen via Bluetooth</string>
     <string name="car_lights_auto_connect">Opret forbindelse automatisk</string>
-    <string name="car_lights_auto_connect_description">Opret forbindelse til gemte lys inden for rækkevidde, mens Metrolist kører</string>
-    <string name="car_lights_auto_connect_description_legacy">Opret forbindelse, mens Metrolist er åben eller afspiller musik. Android 10 og 11 begrænser søgninger i baggrunden.</string>
+    <string name="car_lights_auto_connect_description">Opret forbindelse til gemte lys inden for rækkevidde, mens Meld kører</string>
+    <string name="car_lights_auto_connect_description_legacy">Opret forbindelse, mens Meld er åben eller afspiller musik. Android 10 og 11 begrænser søgninger i baggrunden.</string>
     <string name="car_lights_zone_all">Lysfarve</string>
     <string name="car_lights_status">Status</string>
     <string name="car_lights_status_off">Ikke forbundet</string>
@@ -2883,5 +2883,5 @@
     <string name="car_lights_vivid_description">Øg mætningen af blege temafarver på lysdioderne</string>
     <string name="car_lights_send_now">Send farver nu</string>
     <string name="car_lights_send_now_description">Send de aktuelle temafarver igen</string>
-    <string name="linux_audio_legacy_fallback">Metrolist bruger PipeWire til lyd på Linux. PipeWire er ikke tilgængelig, så afspilningen bruger den ældre lydudgang. PulseAudio-brugere kan fortsætte med at lytte eller skifte til PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld bruger PipeWire til lyd på Linux. PipeWire er ikke tilgængelig, så afspilningen bruger den ældre lydudgang. PulseAudio-brugere kan fortsætte med at lytte eller skifte til PipeWire.</string>
 </resources>

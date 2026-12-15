@@ -2350,7 +2350,7 @@
     <string name="metroeq_custom_profile">Cấu hình tùy chỉnh</string>
     <string name="metroeq_peak_reduction">Bảo vệ đỉnh: %1$s dB</string>
     <string name="metroeq_preset_vocal">Giọng hát</string>
-    <string name="metroeq">Bộ chỉnh âm của Metrolist (MetroEQ)</string>
+    <string name="metroeq">Bộ chỉnh âm của Meld (MetroEQ)</string>
     <string name="metroeq_preset_rock">Rock</string>
     <string name="metroeq_save_as">Lưu thành</string>
     <string name="metroeq_preset_bass">Tăng âm trầm</string>
@@ -2545,7 +2545,7 @@
     <string name="automatic_backup_daily">Hàng ngày</string>
     <string name="automatic_backup_weekly">Hàng tuần</string>
     <string name="automatic_backup_monthly">Hàng tháng</string>
-    <string name="automatic_backup_location">Các bản sao lưu được lưu trên thiết bị này. Hệ điều hành di động có thể trì hoãn quá trình sao lưu. Trên máy tính, bản sao lưu sẽ chạy khi Metrolist đang mở.</string>
+    <string name="automatic_backup_location">Các bản sao lưu được lưu trên thiết bị này. Hệ điều hành di động có thể trì hoãn quá trình sao lưu. Trên máy tính, bản sao lưu sẽ chạy khi Meld đang mở.</string>
     <string name="automatic_backup_restore">Khôi phục bản sao lưu tự động</string>
     <string name="automatic_backup_restore_empty">Không có bản sao lưu tự động nào khả dụng.</string>
     <string name="automatic_backup_restore_desc">Chọn một bản sao lưu tự động đã lưu để khôi phục.</string>
@@ -2599,7 +2599,7 @@
     <string name="discord_presence_competing_in">Đang thi đấu trong</string>
     <string name="discord_preview_edit_hint">Chạm vào một dòng trên bản xem trước để chỉnh sửa</string>
     <string name="discord_time_left">Còn %1$s</string>
-    <string name="wrapped">Tổng kết cùng Metrolist</string>
+    <string name="wrapped">Tổng kết cùng Meld</string>
     <string name="wrapped_cover_heading">Bạn đã nhấn phát.</string>
     <string name="wrapped_time_heading">Khoảng thời gian đáng giá</string>
     <string name="wrapped_year">Tổng kết năm %1$s của bạn</string>
@@ -2646,7 +2646,7 @@
     <string name="slider_standard_buffered">Tiêu chuẩn có hiển thị bộ đệm</string>
     <string name="lyrics_always_show_background_lines">Luôn hiển thị giọng bè</string>
     <string name="lyrics_always_show_background_lines_description">Giữ hiển thị giọng bè ngay cả khi dòng lời chính không hoạt động</string>
-    <string name="webview_runtime_unavailable">Trình duyệt nhúng không thể khởi động. Hãy cài đặt hoặc sửa chữa Microsoft Edge WebView2 Runtime, sau đó khởi động lại Metrolist.</string>
+    <string name="webview_runtime_unavailable">Trình duyệt nhúng không thể khởi động. Hãy cài đặt hoặc sửa chữa Microsoft Edge WebView2 Runtime, sau đó khởi động lại Meld.</string>
     <string name="car_lights_title">Đèn xe</string>
     <string name="car_lights_enable">Bật đèn xe</string>
     <string name="car_lights_auto_connect">Tự động kết nối</string>
@@ -2681,7 +2681,7 @@
     <string name="car_lights_roles_section">Màu giao diện</string>
     <string name="car_lights_vivid">Màu rực rỡ</string>
     <string name="car_lights_send_now">Gửi màu ngay</string>
-    <string name="playlist_cover_local">Chỉ có trên Metrolist</string>
+    <string name="playlist_cover_local">Chỉ có trên Meld</string>
     <string name="playlist_cover_local_description">Thay đổi ảnh bìa trên thiết bị này mà không làm thay đổi trên YouTube Music.</string>
     <string name="playlist_cover_youtube">Đồng bộ với YouTube Music</string>
     <string name="app_icon_aurum_dark">Vàng Đen Huyền Bí</string>
@@ -2713,11 +2713,11 @@
     <string name="monochrome_player_controls_description">Dùng nút màu trắng ở chế độ tối và màu đen ở chế độ sáng thay vì màu chủ đề</string>
     <string name="player_actions_at_bottom">Thao tác trình phát ở phía dưới</string>
     <string name="player_actions_at_bottom_description">Chuyển nút thu gọn, truyền phát và video xuống phần điều khiển phía dưới, trong tầm với của ngón cái</string>
-    <string name="updates_installing_prompt_description">Hãy xác nhận hộp thoại cập nhật của hệ thống nếu hiện ra. Metrolist sẽ đóng trong giây lát trong khi Android áp dụng bản cập nhật.</string>
+    <string name="updates_installing_prompt_description">Hãy xác nhận hộp thoại cập nhật của hệ thống nếu hiện ra. Meld sẽ đóng trong giây lát trong khi Android áp dụng bản cập nhật.</string>
     <string name="updates_install_prompt_notification_title">Bản cập nhật sẵn sàng để cài đặt</string>
     <string name="updates_install_prompt_notification_text">Chạm để xác nhận hộp thoại cập nhật của Android</string>
     <string name="updates_install_failed_title">Không thể cài đặt bản cập nhật</string>
-    <string name="updates_install_failed_notification_title">Cập nhật Metrolist thất bại</string>
+    <string name="updates_install_failed_notification_title">Cập nhật Meld thất bại</string>
     <string name="updates_install_failed_notification_text">Chạm để xem chi tiết cập nhật và thử lại</string>
     <string name="updates_install_status_blocked">Việc cài đặt bị chặn bởi hệ thống hoặc cài đặt bảo mật của thiết bị.</string>
     <string name="updates_install_status_conflict">Gói đã tải xuống xung đột với ứng dụng đã cài đặt.</string>
@@ -2748,12 +2748,12 @@
     <string name="wrapped_biggest_day">Ngày nghe nhiều nhất của bạn</string>
     <string name="settings_car_lights_overview">Màu chủ đề cho Magic CarLight qua Bluetooth</string>
     <string name="car_lights_enable_description">Gửi màu chủ đề đến đèn ô tô của bạn qua Bluetooth</string>
-    <string name="car_lights_auto_connect_description">Kết nối với đèn đã lưu trong phạm vi khi Metrolist đang chạy</string>
-    <string name="car_lights_auto_connect_description_legacy">Kết nối khi Metrolist đang mở hoặc đang phát. Android 10 và 11 hạn chế quét nền.</string>
+    <string name="car_lights_auto_connect_description">Kết nối với đèn đã lưu trong phạm vi khi Meld đang chạy</string>
+    <string name="car_lights_auto_connect_description_legacy">Kết nối khi Meld đang mở hoặc đang phát. Android 10 và 11 hạn chế quét nền.</string>
     <string name="car_lights_location_off">Android 11 trở xuống yêu cầu Vị trí để quét Bluetooth</string>
     <string name="car_lights_vivid_description">Tăng độ bão hòa cho các màu chủ đề nhạt trên đèn LED</string>
     <string name="car_lights_send_now_description">Gửi lại các màu chủ đề hiện tại</string>
-    <string name="linux_audio_legacy_fallback">Metrolist dùng PipeWire cho âm thanh trên Linux. PipeWire không khả dụng nên việc phát nhạc đang dùng đầu ra âm thanh cũ. Người dùng PulseAudio có thể tiếp tục nghe hoặc chuyển sang PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld dùng PipeWire cho âm thanh trên Linux. PipeWire không khả dụng nên việc phát nhạc đang dùng đầu ra âm thanh cũ. Người dùng PulseAudio có thể tiếp tục nghe hoặc chuyển sang PipeWire.</string>
     <string name="download_cancel_all_confirmation">Hủy tất cả lượt tải xuống trong hàng đợi? Các tệp đã tải xong sẽ được giữ lại.</string>
     <string name="sleep_timer_stop_playback">Dừng phát</string>
     <string name="sleep_timer_mode_in">sau</string>

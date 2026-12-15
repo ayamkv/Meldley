@@ -305,7 +305,6 @@
     <string name="appearance_theme">Design</string>
     <string name="appearance_style">Stil</string>
     <string name="appearance_app_icon">App-Icon</string>
-    <string name="appearance_app_icon_credit">Alternative Symbole von Kayé (@thy_k) und Tenzor (@tenzor_kaelith)</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Generiertes Material-Farbschema verwenden</string>
     <string name="song_artwork_colors">Farben des Song-Covers</string>
@@ -2517,7 +2516,7 @@
     <string name="automatic_backup_daily">Täglich</string>
     <string name="automatic_backup_weekly">Wöchentlich</string>
     <string name="automatic_backup_monthly">Monatlich</string>
-    <string name="automatic_backup_location">Backups werden auf diesem Gerät gespeichert. Mobile Betriebssysteme können deren Ausführung verzögern. Desktop-Backups werden ausgeführt, solange Metrolist geöffnet ist.</string>
+    <string name="automatic_backup_location">Backups werden auf diesem Gerät gespeichert. Mobile Betriebssysteme können deren Ausführung verzögern. Desktop-Backups werden ausgeführt, solange Meld geöffnet ist.</string>
     <string name="automatic_backup_restore">Eine automatische Sicherung wiederherstellen</string>
     <string name="automatic_backup_restore_empty">Es stehen keine automatischen Sicherungen zur Verfügung.</string>
     <string name="automatic_backup_restore_desc">Wähle eine gespeicherte automatische Sicherung aus, die du wiederherstellen möchtest.</string>
@@ -2539,8 +2538,8 @@
     <string name="listen_together_custom_server_name">Benutzerdefinierter Server</string>
     <string name="listen_together_custom_server_maintainer">Benutzer</string>
     <string name="listen_together_edit_server">Server-Details bearbeiten</string>
-    <string name="account_keyring_required">Metrolist benötigt Zugriff auf deinen Systemschlüsselbund, um dein Konto wiederherzustellen. Entsperre den Schlüsselbund. Metrolist versucht es automatisch erneut.</string>
-    <string name="account_linux_keyring_required">Metrolist benötigt einen Systemschlüsselbund, um dein Konto wiederherzustellen. Installiere „libsecret-tools“ oder das Paket deiner Distribution, das „secret-tool“ bereitstellt. Stelle sicher, dass dein Schlüsselbund aktiv und entsperrt ist. Metrolist versucht es automatisch erneut.</string>
+    <string name="account_keyring_required">Meld benötigt Zugriff auf deinen Systemschlüsselbund, um dein Konto wiederherzustellen. Entsperre den Schlüsselbund. Meld versucht es automatisch erneut.</string>
+    <string name="account_linux_keyring_required">Meld benötigt einen Systemschlüsselbund, um dein Konto wiederherzustellen. Installiere „libsecret-tools“ oder das Paket deiner Distribution, das „secret-tool“ bereitstellt. Stelle sicher, dass dein Schlüsselbund aktiv und entsperrt ist. Meld versucht es automatisch erneut.</string>
     <string name="account_nightly_update_available">Neuer Nightly-Build verfügbar</string>
     <string name="spotify_import_create_new_local_playlist">Neue lokale Playlist erstellen</string>
     <string name="switch_to_audio">Zu Audio wechseln</string>
@@ -2552,15 +2551,15 @@
     <string name="lastfm_session_expired_description">Deine Last.fm-Anmeldung ist nicht mehr gültig. Deine Wiedergaben werden gespeichert und nach der Anmeldung übermittelt.</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
     <string name="desktop_minimize_to_tray">In den Infobereich minimieren</string>
-    <string name="desktop_minimize_to_tray_desc">Wenn du das Fenster schließt, wird Metrolist in den Infobereich minimiert.</string>
+    <string name="desktop_minimize_to_tray_desc">Wenn du das Fenster schließt, wird Meld in den Infobereich minimiert.</string>
     <string name="desktop_tray_toggle_on_click">Bei Klick auf das Symbol im Infobereich ein- oder ausblenden</string>
-    <string name="desktop_tray_toggle_on_click_desc">Ein Linksklick auf das Symbol im Infobereich öffnet oder schließt das Metrolist-Fenster</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Ein Rechtsklick auf das Symbol im Infobereich öffnet oder schließt das Metrolist-Fenster</string>
+    <string name="desktop_tray_toggle_on_click_desc">Ein Linksklick auf das Symbol im Infobereich öffnet oder schließt das Meld-Fenster</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Ein Rechtsklick auf das Symbol im Infobereich öffnet oder schließt das Meld-Fenster</string>
     <string name="account_downloading_nightly_update">Nightly-Build herunterladen</string>
     <string name="share_song_to_story">In Story teilen</string>
     <string name="widget_expressive_player">Ausdrucksstarker Player</string>
     <string name="tray_hide_miniplayer">Miniplayer ausblenden</string>
-    <string name="discord_continue_in_browser">Setze die Discord-Anmeldung im Browser fort. Kehre danach zu Metrolist zurück.</string>
+    <string name="discord_continue_in_browser">Setze die Discord-Anmeldung im Browser fort. Kehre danach zu Meld zurück.</string>
     <string name="discord_open_browser_again">Wieder öffnen</string>
     <string name="discord_browser_open_failed">Der Browser konnte nicht geöffnet werden. Versuche erneut, ihn zu öffnen.</string>
     <string name="channel_switch_recovery_hint">Deine YouTube-Kanäle konnten nicht geladen werden. Melde dich erneut an, um deine Sitzung zu aktualisieren, und wähle dann einen Kanal aus.</string>
@@ -2572,7 +2571,7 @@
     <string name="density_extra_large">Extra groß (150%)</string>
     <string name="application_failure_log_raw_description">Hier werden Wiedergabevorgänge und Anwendungsfehler protokolliert. UI-Ereignisse werden dabei nicht berücksichtigt.</string>
     <string name="application_failure_log_raw_empty">Es wurden noch keine Ereignisse erfasst.</string>
-    <string name="desktop_omarchy_unsupported">Metrolist läuft nicht unter Omarchy. Verwende eine andere Linux-Distribution, Windows 10 oder neuer oder macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld läuft nicht unter Omarchy. Verwende eine andere Linux-Distribution, Windows 10 oder neuer oder macOS.</string>
     <string name="learn_more">Mehr erfahren</string>
     <string name="youtube_sync_failed">Synchronisierung mit YouTube Music fehlgeschlagen. Prüfe deine Verbindung oder melde dich erneut an.</string>
     <string name="playlist_picker_library_order">Reihenfolge in der Mediathek</string>
@@ -2593,7 +2592,7 @@
     <string name="ai_setup_description">Erstelle ein OpenRouter-Konto, melde dich an und wähle ein kostenloses Modell aus.</string>
     <string name="ai_setup_step">Schritt %1$d von %2$d</string>
     <string name="ai_setup_account">Erstelle ein OpenRouter-Konto</string>
-    <string name="ai_setup_account_description">OpenRouter verbindet Metrolist mit KI-Modellen, die Liedtexte übersetzen.</string>
+    <string name="ai_setup_account_description">OpenRouter verbindet Meld mit KI-Modellen, die Liedtexte übersetzen.</string>
     <string name="ai_setup_create_account">Konto erstellen</string>
     <string name="ai_setup_view_limits">Aktuelle Limits prüfen</string>
     <string name="ai_setup_browser_failed">Der Browser konnte nicht geöffnet werden. Versuche es erneut.</string>
@@ -2658,7 +2657,7 @@
     <string name="hide_playlist_recommendations">Playlist-Empfehlungen ausblenden</string>
     <string name="hide_playlist_recommendations_desc">Empfohlene Songs unterhalb der Playlists ausblenden</string>
     <string name="lyrics_share_story_image">Story-Bild</string>
-    <string name="wrapped">Metrolist Jahresrückblick</string>
+    <string name="wrapped">Meld Jahresrückblick</string>
     <string name="dislikes">Dislikes (geschätzt durch Return YouTube Dislike)</string>
     <string name="legacy_recovery_export_success">Alte Mediathek exportiert</string>
     <string name="legacy_recovery_export_failed">Alte Mediathek konnte nicht exportiert werden</string>
@@ -2669,7 +2668,7 @@
     <string name="listenbrainz_server_url">Server-URL</string>
     <string name="listenbrainz_server_url_description">Für ListenBrainz leer lassen. Für einen kompatiblen Server, wie etwa Koito, gib dessen API-Adresse ein.</string>
     <string name="listenbrainz_invalid_server_url">Gib eine http- oder https-Adresse ein</string>
-    <string name="playlist_cover_local">Nur in Metrolist</string>
+    <string name="playlist_cover_local">Nur in Meld</string>
     <string name="playlist_cover_local_description">Ändere das Titelbild auf diesem Gerät, ohne YouTube Music zu verändern.</string>
     <string name="playlist_cover_youtube">Mit YouTube Music synchronisieren</string>
     <string name="car_lights_zone_all">Lichtfarbe</string>
@@ -2685,7 +2684,7 @@
     <string name="car_lights_zones_section">Zonen</string>
     <string name="car_lights_zone_central">Mittelkonsole</string>
     <string name="car_lights_zone_doors">Türen</string>
-    <string name="webview_runtime_unavailable">Der integrierte Browser konnte nicht gestartet werden. Installiere oder repariere Microsoft Edge WebView2 Runtime und starte Metrolist anschließend neu.</string>
+    <string name="webview_runtime_unavailable">Der integrierte Browser konnte nicht gestartet werden. Installiere oder repariere Microsoft Edge WebView2 Runtime und starte Meld anschließend neu.</string>
     <string name="metroeq_preset_loudness">Lautstärke</string>
     <string name="slider_standard_buffered">Standard mit Puffer</string>
     <string name="lyrics_active_line_above_artwork">Songtext über dem Cover</string>
@@ -2701,10 +2700,10 @@
     <string name="car_lights_searching">Wird gesucht…</string>
     <string name="car_lights_disconnect">Trennen</string>
     <string name="view_artists">Künstler anzeigen</string>
-    <string name="updates_installing_prompt_description">Bestätige die Update-Anfrage von Android, falls sie erscheint. Metrolist wird kurz geschlossen, während Android das Update installiert.</string>
+    <string name="updates_installing_prompt_description">Bestätige die Update-Anfrage von Android, falls sie erscheint. Meld wird kurz geschlossen, während Android das Update installiert.</string>
     <string name="updates_install_prompt_notification_text">Tippe hier, um die Update-Anfrage von Android zu bestätigen</string>
     <string name="updates_install_failed_title">Das Update konnte nicht installiert werden</string>
-    <string name="updates_install_failed_notification_title">Die Aktualisierung von Metrolist ist fehlgeschlagen</string>
+    <string name="updates_install_failed_notification_title">Die Aktualisierung von Meld ist fehlgeschlagen</string>
     <string name="updates_install_failed_notification_text">Tippe hier, um die Update-Details anzuzeigen und es erneut zu versuchen</string>
     <string name="updates_install_status_blocked">Die Installation wurde durch die Sicherheitseinstellungen des Systems oder Geräts blockiert.</string>
     <string name="updates_install_status_conflict">Das heruntergeladene Paket steht in Konflikt mit der derzeit installierten App.</string>
@@ -2753,8 +2752,8 @@
     <string name="settings_car_lights_overview">Magic CarLight-Designfarben über Bluetooth</string>
     <string name="car_lights_enable">Autolichter einschalten</string>
     <string name="car_lights_enable_description">Designfarben über Bluetooth an deine Autolichter senden</string>
-    <string name="car_lights_auto_connect_description">Verbindung zu gespeicherten Leuchten in Reichweite herstellen, während Metrolist läuft</string>
-    <string name="car_lights_auto_connect_description_legacy">Verbindung herstellen, während Metrolist geöffnet ist oder Musik abspielt. Android 10 und 11 schränken die Hintergrundsuche ein.</string>
+    <string name="car_lights_auto_connect_description">Verbindung zu gespeicherten Leuchten in Reichweite herstellen, während Meld läuft</string>
+    <string name="car_lights_auto_connect_description_legacy">Verbindung herstellen, während Meld geöffnet ist oder Musik abspielt. Android 10 und 11 schränken die Hintergrundsuche ein.</string>
     <string name="car_lights_search_description">Schalte die Lichter ein und halte dein Smartphone in ihre Nähe</string>
     <string name="car_lights_no_devices">Es wurden noch keine Autolichter gefunden</string>
     <string name="car_lights_forget">Gespeicherte Beleuchtungen vergessen</string>
@@ -2774,7 +2773,7 @@
     <string name="car_lights_vivid_description">Sättigung bei blassen Themenfarben auf LEDs erhöhen</string>
     <string name="car_lights_send_now">Farben jetzt senden</string>
     <string name="car_lights_send_now_description">Die aktuellen Designfarben erneut senden</string>
-    <string name="linux_audio_legacy_fallback">Metrolist nutzt PipeWire für die Audiowiedergabe unter Linux. Da PipeWire derzeit nicht verfügbar ist, erfolgt die Wiedergabe über den bisherigen Audioausgang. PulseAudio-Nutzer können weiterhin Musik hören oder zu PipeWire wechseln.</string>
+    <string name="linux_audio_legacy_fallback">Meld nutzt PipeWire für die Audiowiedergabe unter Linux. Da PipeWire derzeit nicht verfügbar ist, erfolgt die Wiedergabe über den bisherigen Audioausgang. PulseAudio-Nutzer können weiterhin Musik hören oder zu PipeWire wechseln.</string>
     <string name="history_sort_date_listened">Hördatum</string>
     <string name="android_auto_templates">Auf den Fahrer ausgerichtete Fahrzeugdisplays</string>
     <string name="android_auto_templates_desc">Zeige die Bereiche der Startseite und die Wiedergabe im Vollbild in Android Auto an. Deaktiviere diese Option für den Standard-Medienbrowser. Verbinde dein Smartphone erneut, um die Änderungen zu übernehmen.</string>

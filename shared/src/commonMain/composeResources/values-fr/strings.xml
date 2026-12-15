@@ -313,7 +313,6 @@
     <string name="appearance_theme">Thème</string>
     <string name="appearance_style">Style</string>
     <string name="appearance_app_icon">Icône de l'application</string>
-    <string name="appearance_app_icon_credit">Icônes alternatives par Kayé (@thy_k) et Tenzor (@tenzor_kaelith)</string>
     <string name="material_you_description">Utilise la palette de couleurs Material You</string>
     <string name="song_artwork_colors">Couleurs tirées des pochettes</string>
     <string name="song_artwork_colors_description">Utilise les couleurs de la pochette du titre en cours au lieu des couleurs par défaut</string>
@@ -2002,7 +2001,7 @@
     <string name="onboarding_continue_without_migration">Continuer avec une bibliothèque vide</string>
     <string name="onboarding_migration_recovery_description">Vous pouvez réessayer ou continuer avec une bibliothèque vide. Une copie de récupération de votre base de données d'origine va rester sur cet appareil. Vous pourrez restaurer une sauvegarde après la configuration.</string>
     <string name="onboarding_migration_failed">Impossible de préparer votre bibliothèque. Vos données d'origine ont été conservées.</string>
-    <string name="onboarding_library_migrated_description">Vos playlists, votre historique, vos titres favoris et les données de votre bibliothèque sont disponibles dans cette version de Metrolist.</string>
+    <string name="onboarding_library_migrated_description">Vos playlists, votre historique, vos titres favoris et les données de votre bibliothèque sont disponibles dans cette version de Meld.</string>
     <string name="onboarding_notifications_denied">Les notifications sont désactivées. Vous pouvez les activer plus tard dans les paramètres Android de l'application ou choisir Non pour continuer.</string>
     <string name="mini_player_video_prerequisite">Activez d'abord Lire les clips musicaux dans les paramètres de lecture</string>
     <string name="download_folder_access_failed">Impossible de conserver l'accès à ce dossier. Choisissez un dossier accessible en lecture et en écriture.</string>
@@ -2554,7 +2553,7 @@
     <string name="remove_from_recent_question">Supprimer des éléments récents ?</string>
     <string name="cast_playback_failed">Le périphérique de diffusion n'a pas pu effectuer cette opération.</string>
     <string name="desktop_tray_toggle_on_click">Afficher ou masquer la fenêtre en cliquant sur l'icône de la zone de notification</string>
-    <string name="desktop_tray_toggle_on_click_desc">Un clic gauche sur l'icône de la zone de notification affiche ou masque la fenêtre de Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc">Un clic gauche sur l'icône de la zone de notification affiche ou masque la fenêtre de Meld</string>
     <string name="import_error_no_library_matches">Aucune correspondance trouvée dans la bibliothèque musicale</string>
     <string name="playback_event_log_raw_empty">Aucun événement lié à la lecture n'a encore été enregistré. Lancez la lecture d'un titre pour recueillir des données de diagnostic.</string>
     <string name="ai_setup_credit_hint">Vérifiez le solde de votre compte et la limite de crédits associée à votre clé OpenRouter. Une clé OAuth peut avoir sa propre limite. Réessayez après avoir ajusté cette limite.</string>
@@ -2724,7 +2723,7 @@
     <string name="wrapped_soundtrack">Bande-son</string>
     <string name="wrapped_artist_mix">Votre mix d'artistes</string>
     <string name="login_webview2_unavailable">La fenêtre de connexion ne peut pas s'ouvrir, car Microsoft Edge WebView2 est absent ou bloqué sur cet ordinateur. Connectez-vous à l'aide d'un jeton.</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Un clic droit sur l'icône de la barre des menus affiche ou masque la fenêtre de Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Un clic droit sur l'icône de la barre des menus affiche ou masque la fenêtre de Meld</string>
     <string name="switch_to_video">Afficher la vidéo</string>
     <string name="classic_recommendations">Recommandations classiques</string>
     <string name="lyrics_active_line_above_artwork">Paroles au-dessus de la pochette</string>
@@ -2734,8 +2733,8 @@
     <string name="classic_recommendations_desc">La sélection rapide se base sur votre historique d'écoute. Les titres de votre file « À suivre » personnalisée sur YouTube sont lus dans l'ordre, comme dans Metrolist 13.</string>
     <string name="classic_recommendations_desc_desktop">Lit dans l'ordre les titres de votre file « À suivre » personnalisée sur YouTube, comme dans Metrolist 13</string>
     <string name="appearance_swipe_song_gesture_queue_description">Balayez un titre vers la gauche pour le retirer de la file d'attente, même si elle est verrouillée</string>
-    <string name="automatic_backup_location">Les sauvegardes sont stockées sur l'appareil. Elles peuvent être différées par les OS mobiles. Sur ordinateur les sauvegardes ont lieu quand Metrolist est ouvert.</string>
-    <string name="legacy_recovery_export_desc">Sauvegarde la bibliothèque qui n'a pas pu être importée depuis Metrolist 13. Restaurez cette sauvegarde pour réessayer l'importation.</string>
+    <string name="automatic_backup_location">Les sauvegardes sont stockées sur l'appareil. Elles peuvent être différées par les OS mobiles. Sur ordinateur les sauvegardes ont lieu quand Meld est ouvert.</string>
+    <string name="legacy_recovery_export_desc">Sauvegarde la bibliothèque qui n'a pas pu être importée depuis Meld 13. Restaurez cette sauvegarde pour réessayer l'importation.</string>
     <string name="fetched_lyrics">Paroles récupérées</string>
     <string name="clear_fetched_lyrics">Supprimer les paroles récupérées</string>
     <string name="clear_fetched_lyrics_confirm">Supprimer toutes les paroles récupérées auprès des fournisseurs ? Elles seront récupérées à nouveau à la prochaine lecture de chaque titre.</string>
@@ -2782,11 +2781,11 @@
     <string name="monochrome_player_controls_description">Utilise des boutons blancs en mode sombre et noirs en mode clair au lieu des couleurs du thème</string>
     <string name="player_actions_at_bottom">Actions du lecteur en bas</string>
     <string name="player_actions_at_bottom_description">Place les boutons de réduction, de diffusion et de vidéo dans les commandes du bas, à portée de pouce</string>
-    <string name="updates_installing_prompt_description">Si Android vous demande de confirmer la mise à jour, acceptez. Metrolist se fermera brièvement pendant l'installation.</string>
+    <string name="updates_installing_prompt_description">Si Android vous demande de confirmer la mise à jour, acceptez. Meld se fermera brièvement pendant l'installation.</string>
     <string name="updates_install_prompt_notification_title">Mise à jour prête à être installée</string>
     <string name="updates_install_prompt_notification_text">Appuyez pour confirmer l'installation de la mise à jour dans Android</string>
     <string name="updates_install_failed_title">Impossible d'installer la mise à jour</string>
-    <string name="updates_install_failed_notification_title">Échec de la mise à jour de Metrolist</string>
+    <string name="updates_install_failed_notification_title">Échec de la mise à jour de Meld</string>
     <string name="updates_install_failed_notification_text">Appuyez pour voir les détails de la mise à jour et réessayer</string>
     <string name="updates_install_status_blocked">L'installation a été bloquée par le système ou par les paramètres de sécurité de l'appareil.</string>
     <string name="updates_install_status_conflict">Le paquet téléchargé est en conflit avec l'application actuellement installée.</string>
@@ -2851,8 +2850,8 @@
     <string name="car_lights_enable">Activer l'éclairage de voiture</string>
     <string name="car_lights_enable_description">Envoie les couleurs du thème à l'éclairage de votre voiture en Bluetooth</string>
     <string name="car_lights_auto_connect">Connexion automatique</string>
-    <string name="car_lights_auto_connect_description">Se connecte à l'éclairage enregistré à portée pendant que Metrolist est actif</string>
-    <string name="car_lights_auto_connect_description_legacy">Se connecte quand Metrolist est ouvert ou en lecture. Android 10 et 11 limitent les recherches en arrière-plan.</string>
+    <string name="car_lights_auto_connect_description">Se connecte à l'éclairage enregistré à portée pendant que Meld est actif</string>
+    <string name="car_lights_auto_connect_description_legacy">Se connecte quand Meld est ouvert ou en lecture. Android 10 et 11 limitent les recherches en arrière-plan.</string>
     <string name="car_lights_zone_all">Couleur de l'éclairage</string>
     <string name="car_lights_status">État</string>
     <string name="car_lights_status_off">Non connecté</string>
@@ -2887,7 +2886,7 @@
     <string name="car_lights_vivid_description">Augmente la saturation des couleurs pâles du thème sur les LED</string>
     <string name="car_lights_send_now">Envoyer les couleurs maintenant</string>
     <string name="car_lights_send_now_description">Renvoie les couleurs actuelles du thème</string>
-    <string name="linux_audio_legacy_fallback">Metrolist utilise PipeWire pour l'audio sous Linux. PipeWire n'est pas disponible, la lecture passe donc par l'ancienne sortie audio. Les utilisateurs de PulseAudio peuvent continuer à écouter ou passer à PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld utilise PipeWire pour l'audio sous Linux. PipeWire n'est pas disponible, la lecture passe donc par l'ancienne sortie audio. Les utilisateurs de PulseAudio peuvent continuer à écouter ou passer à PipeWire.</string>
     <string name="metro_easter_egg_enabled">🚇 Bienvenue dans le métro ! Attention à la marche.</string>
     <string name="metro_easter_egg_disabled">Mode métro désactivé</string>
     <string name="metro_easter_egg_title">Mode métro</string>
@@ -2924,7 +2923,7 @@
     <string name="sleep_timer_pick_duration">Choisissez une durée</string>
     <string name="sleep_timer_end_of_playlist_description">Minuteur de veille : fin de la playlist</string>
     <string name="stopping_at_end_of_playlist">Arrêt à la fin de la playlist</string>
-    <string name="playlist_cover_local">Uniquement sur Metrolist</string>
+    <string name="playlist_cover_local">Uniquement sur Meld</string>
     <string name="playlist_cover_youtube">Synchroniser avec YouTube Music</string>
     <string name="playlist_cover_local_description">Modifier la pochette sur cet appareil sans modifier celle sur YouTube Music.</string>
     <string name="external_activity_unavailable">Aucune application disponible ne peut effectuer cette action, ou l'accès a été refusé.</string>

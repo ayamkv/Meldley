@@ -456,7 +456,7 @@
     <string name="settings_listen_together_overview">Kiszolgáló, csatlakozási kérelmek és daljavaslatok</string>
     <string name="settings_device_connect_overview">Közeli eszközök, párosítás és távoli lejátszás</string>
     <string name="settings_release_overview">Kiadási megjegyzések és telepítési lehetőségek</string>
-    <string name="settings_notification_access_summary">Válaszd ki, mely értesítéseket engedélyezze az Android a Metrolistnak</string>
+    <string name="settings_notification_access_summary">Válaszd ki, mely értesítéseket engedélyezze az Android a Meldnak</string>
     <string name="settings_crash_reports_summary">Olvasd el és oszd meg a mentett összeomlási jelentéseket</string>
     <string name="settings_content_language_summary">A YouTube Music keresésének és ajánlásainak nyelve</string>
     <string name="settings_content_country_summary">A YouTube Music slágerlistáinak és ajánlásainak régiója</string>
@@ -476,7 +476,7 @@
     <string name="settings_canvas_playback_summary">Rövid klipek vagy a teljes videóklip lejátszása a lejátszó mögött</string>
     <string name="settings_normalization_summary">Egyenlítsd ki a dalok hangerejét a nagy eltérések elkerüléséhez</string>
     <string name="settings_loudness_target_summary">Állítsd be a célhangerőt bekapcsolt hangnormalizálás mellett</string>
-    <string name="settings_stop_on_close_summary">Álljon le a lejátszás, ha elhúzással eltávolítod a Metrolistot a legutóbbi alkalmazások közül. Android TV-n a lejátszás akkor is szünetel, ha kilépsz az alkalmazásból.</string>
+    <string name="settings_stop_on_close_summary">Álljon le a lejátszás, ha elhúzással eltávolítod a Meldot a legutóbbi alkalmazások közül. Android TV-n a lejátszás akkor is szünetel, ha kilépsz az alkalmazásból.</string>
     <string name="settings_screen_awake_summary">Válaszd ki, hogy a lejátszó vagy a dalszöveg tartsa-e ébren a kijelzőt</string>
     <string name="settings_translation_mode_summary">A szavak fordítása vagy a kiejtés átírása a célnyelv írásrendszerébe</string>
     <string name="settings_translation_provider_summary">Válaszd ki a dalszövegeket fordító szolgáltatást</string>
@@ -554,7 +554,7 @@
     <string name="restore_error_unknown">Nincs további információ.</string>
     <string name="system_equalizer_unavailable">A rendszer hangszínszabályzója nem érhető el. Indíts helyi lejátszást, és ellenőrizd, hogy van-e telepített hangszínszabályzó alkalmazás.</string>
     <string name="updates_installing_description">Frissítés letöltése és telepítése</string>
-    <string name="updates_channel_description">Értesítések a Metrolist új verzióiról</string>
+    <string name="updates_channel_description">Értesítések a Meld új verzióiról</string>
     <string name="playlist_imports_title">Lejátszási listák importálása</string>
     <string name="import_error_details_summary">%1$d számot nem sikerült betölteni vagy párosítani:</string>
     <string name="search_placeholder">Zene keresése…</string>
@@ -710,7 +710,7 @@
     <string name="menu_download">Letöltés</string>
     <string name="podcast">Podcast</string>
     <string name="lyrics_provider_better_lyrics_description">Szavanként időzített TTML, ha elérhető, az énekesek megjelölésével, háttérvokállal és átírással</string>
-    <string name="restoring_backup">Biztonsági mentés visszaállítása…\nA Metrolist automatikusan újraindul.</string>
+    <string name="restoring_backup">Biztonsági mentés visszaállítása…\nA Meld automatikusan újraindul.</string>
     <string name="settings_library_grid_columns">Könyvtár rácsának oszlopai</string>
     <string name="spotify_import_alert_title">Importálás a Spotifyból</string>
     <string name="remove">Eltávolítás</string>
@@ -800,7 +800,7 @@
     <string name="create_backup">Biztonsági mentés készítése</string>
     <string name="updates_notification_text">Koppints a frissítés letöltéséhez és telepítéséhez</string>
     <string name="see_all">Összes megtekintése</string>
-    <string name="discord_button2_text_default">A Metrolist felkeresése</string>
+    <string name="discord_button2_text_default">A Meld felkeresése</string>
     <string name="linear">Lineáris</string>
     <string name="queue_select_hint">Többszörös kijelölés: az OK gombbal jelölhetsz ki számokat. A műveletek megnyitásához nyomd meg a jobbra gombot, vagy tartsd lenyomva az OK gombot.</string>
     <string name="backup_restore_export_desc">Beállítások, könyvtáradatbázis, lejátszási listák, kedvelések és előzmények exportálása ZIP-fájlba</string>
@@ -818,7 +818,7 @@
     <string name="restore_hidden_item_title">Újra megjeleníted?</string>
     <string name="updates_notifications">Frissítési értesítések</string>
     <string name="csv_first_row_header">Az első sor fejléc</string>
-    <string name="backup_picker_title">Metrolist biztonsági mentésének visszaállítása</string>
+    <string name="backup_picker_title">Meld biztonsági mentésének visszaállítása</string>
     <string name="device_connect_device_type_desktop">Asztali gép</string>
     <string name="scrobble_enable">Lejátszások beküldése</string>
     <string name="unavailable">Nem érhető el</string>
@@ -912,7 +912,7 @@
     <string name="device_connect_direct_address">IP-cím és port</string>
     <string name="listen_together_how_it_works_bullets">• Ha te szeretnél lenni a házigazda, hozz létre egy szobát\n• Oszd meg a szobakódot a barátaiddal\n• A vendégek a szobakóddal csatlakozhatnak\n• Csak a házigazda vezérelheti a lejátszást</string>
     <string name="density_very_compact">Nagyon tömör (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Az ablak bezárásakor a Metrolist a tálca értesítési területére kerül</string>
+    <string name="desktop_minimize_to_tray_desc">Az ablak bezárásakor a Meld a tálca értesítési területére kerül</string>
     <string name="learn_more">További információ</string>
     <string name="lastfm_login_session_invalid">Érvénytelen munkamenetválasz</string>
     <string name="slider_track_thickness">Csúszka vastagsága</string>
@@ -930,7 +930,7 @@
     <string name="menu_pause">Szünet</string>
     <string name="updates_auto_check">Frissítések automatikus keresése</string>
     <string name="lastfm_invalid_credentials">Érvénytelen felhasználónév vagy jelszó. Ellenőrizd a Last.fm bejelentkezési adataidat.</string>
-    <string name="desktop_tray_toggle_on_click_desc">A tálcaikonra bal gombbal kattintva megnyílik vagy bezárul a Metrolist ablaka</string>
+    <string name="desktop_tray_toggle_on_click_desc">A tálcaikonra bal gombbal kattintva megnyílik vagy bezárul a Meld ablaka</string>
     <string name="update_downloading_manager">Frissítéskezelő letöltése</string>
     <string name="liked_songs_subtitle">Kedvenc dalaid</string>
     <string name="calculating">Számítás…</string>
@@ -958,7 +958,7 @@
     <string name="export_as_format">Exportálás „%1$s” néven</string>
     <string name="statistics_share">Hallgatási statisztikák megosztása</string>
     <string name="recognition_no_match_message">Nem sikerült felismerni ezt a dalt.</string>
-    <string name="backup_restore_import_desc">Metrolist biztonsági mentésének visszaállítása. A sikeres visszaállítás után az alkalmazás újraindul.</string>
+    <string name="backup_restore_import_desc">Meld biztonsági mentésének visszaállítása. A sikeres visszaállítás után az alkalmazás újraindul.</string>
     <string name="settings_localization">Nyelv és régió</string>
     <string name="device_connect_unshareable_queue">Ez a lejátszási sor helyi fájlokat tartalmaz, ezért nem osztható meg.</string>
     <string name="settings_history_playlists_desc">Heti és havi lejátszási listák létrehozása a hallgatási előzményeidből. A listák automatikusan frissülnek, és megjelennek a könyvtáradban.</string>
@@ -974,7 +974,7 @@
     <string name="settings_queue_description">Lejátszási sor visszaállítása, keverés és automatikus letöltések</string>
     <string name="blocked_songs_empty">Nincsenek letiltott dalok</string>
     <string name="music_video_type">Zenei videó</string>
-    <string name="updates_version">Metrolist-verzió</string>
+    <string name="updates_version">Meld-verzió</string>
     <string name="close_fullscreen_player">Teljes képernyős lejátszó bezárása</string>
     <string name="shortcut_previous_track">Előző szám</string>
     <string name="seek_duration_description">A nyílbillentyűkkel átugrott másodpercek száma</string>
@@ -1006,7 +1006,7 @@
     <string name="lyrics_provider_unison_description">Ez a közösségi forrás YouTube-azonosító vagy metaadatok alapján keres. Szavanként vagy soronként időzített, illetve egyszerű dalszöveget adhat vissza.</string>
     <string name="ai_translation_failed_key">Sikertelen MI-fordítás: érvénytelen vagy lejárt kulcs</string>
     <string name="listen_together_log_kicked_from_room">Eltávolítottak a szobából</string>
-    <string name="settings_updates_available_description">Új Metrolist-frissítés érhető el</string>
+    <string name="settings_updates_available_description">Új Meld-frissítés érhető el</string>
     <string name="appearance_slim_bottom_nav">Keskeny alsó navigációs sáv</string>
     <string name="menu_increase_volume">Hangerő növelése</string>
     <string name="ai_translation_for_track">A szám dalszövegének fordítása MI-vel</string>
@@ -1125,7 +1125,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Importált lejátszási lista</string>
     <string name="language_arabic">Arab</string>
-    <string name="restore_in_progress">Biztonsági mentés visszaállítása…\nA Metrolist automatikusan újraindul.</string>
+    <string name="restore_in_progress">Biztonsági mentés visszaállítása…\nA Meld automatikusan újraindul.</string>
     <string name="menu_select_all">Összes kijelölése</string>
     <string name="listen_together_pending_suggestions">Függőben lévő javaslatok</string>
     <string name="import_duplicate_playlist_message">Már létezik „%1$s” nevű lejátszási lista %2$d dallal. Ennek ellenére importálod?</string>
@@ -1186,7 +1186,7 @@
     <string name="unlock_queue">Lejátszási sor feloldása</string>
     <string name="add_to_top_of_queue">Hozzáadás a lejátszási sor elejéhez</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">Videók lejátszása a minilejátszóban</string>
-    <string name="discord_continue_in_browser">Folytasd a Discord-bejelentkezést a böngésződben. Ha végeztél, térj vissza a Metrolistba.</string>
+    <string name="discord_continue_in_browser">Folytasd a Discord-bejelentkezést a böngésződben. Ha végeztél, térj vissza a Meldba.</string>
     <string name="device_connect_pair_code_message">Ellenőrizd, hogy ugyanez a kód látható-e ezen az eszközön: %1$s. Ezután hagyd jóvá a párosítást mindkét eszközön.</string>
     <string name="start">Indítás</string>
     <string name="cd_playback_position">Lejátszási pozíció</string>
@@ -1250,7 +1250,7 @@
     <string name="page_load_failed_with_error">Nem sikerült betölteni az oldalt: %1$s</string>
     <string name="discord_error_denied">A Discord megtagadta az engedélyt.</string>
     <string name="song_already_in_playlist">%1$s már szerepel ezen a lejátszási listán.</string>
-    <string name="tray_quit_metrolist">Kilépés a Metrolistból</string>
+    <string name="tray_quit_metrolist">Kilépés a Meldból</string>
     <string name="appearance_mini_player">Minilejátszó</string>
     <string name="artwork">Borító</string>
     <string name="device_connect_pair_same_account_message">%1$s ugyanazt a fiókot használja. Jóváhagyod ezt az eszközt?</string>
@@ -1259,7 +1259,7 @@
     <string name="artist_monthly_audience">Havi hallgatóság</string>
     <string name="playback_error_unknown">Ismeretlen lejátszási hiba.</string>
     <string name="lyrics_romanization_larger_text_description">Válaszd ki, hogy a dalszöveg vagy a latin betűs átírás jelenjen meg nagyobb méretben, ha mindkettő látható.</string>
-    <string name="equalizer_usage_warning">A Metrolist csapata nem vállal felelősséget a MetroEQ használatáért.</string>
+    <string name="equalizer_usage_warning">A Meld csapata nem vállal felelősséget a MetroEQ használatáért.</string>
     <string name="duplicate_song">Ismétlődő dal</string>
     <string name="no_track_playing">Nincs lejátszás</string>
     <string name="no_shortcuts_matching">Nincs ennek megfelelő billentyűparancs: %1$s</string>
@@ -1271,13 +1271,13 @@
     <string name="settings_floating_search_description">Keresés megnyitása kiemelt felugró ablakban</string>
     <string name="could_not_add_to_playlist">Nem sikerült hozzáadni ehhez: %1$s. Hiba: %2$s</string>
     <string name="home_unavailable">A kezdőlap nem érhető el</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">A tálcaikonra jobb gombbal kattintva megnyílik vagy bezárul a Metrolist ablaka</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">A tálcaikonra jobb gombbal kattintva megnyílik vagy bezárul a Meld ablaka</string>
     <string name="blocked_artists_empty">Nincsenek letiltott előadók</string>
     <string name="device_connect_beta">Béta</string>
     <string name="ai_test_connection">Kapcsolat tesztelése</string>
     <string name="listen_together_log_server_error">Szerverhiba</string>
     <string name="clearing_signin_session">Befejezetlen bejelentkezési munkamenet törlése…</string>
-    <string name="menu_about_metrolist">A Metrolist névjegye</string>
+    <string name="menu_about_metrolist">A Meld névjegye</string>
     <string name="song_cache_location_internal_desc">Rejtve az alkalmazás tárhelyén</string>
     <string name="about_play_favorite_song">Lejátszod a kedvenc dalát?</string>
     <string name="download_not_found">A letöltés nem található</string>
@@ -1359,7 +1359,7 @@
     <string name="import_paste_apple_music_link">Apple Music-hivatkozás beillesztése</string>
     <string name="select_all">Összes kijelölése</string>
     <string name="restore_stage_reading_backup">Biztonsági mentés beolvasása</string>
-    <string name="discord_listen_to_metrolist">Hallgatás a Metrolistban</string>
+    <string name="discord_listen_to_metrolist">Hallgatás a Meldban</string>
     <string name="delete_all_recent_searches_question">Törlöd az összes legutóbbi keresést?</string>
     <string name="listen_together_custom_server_name">Egyéni szerver</string>
     <string name="device_connect_offline">Offline</string>
@@ -1426,7 +1426,7 @@
     <string name="playback_error_explicit_sign_in">A felnőtteknek szóló szám lejátszásához jelentkezz be a YouTube Musicba.</string>
     <string name="lyrics_editor_save_error">Nem sikerült menteni a dalszövegedet. Próbáld újra, mielőtt kilépsz a szerkesztőből.</string>
     <string name="no_provider_results_found">A szolgáltatóknál nincs találat</string>
-    <string name="updates_available_title">Elérhető a Metrolist %1$s</string>
+    <string name="updates_available_title">Elérhető a Meld %1$s</string>
     <string name="history_playlist_monthly">A hónap legtöbbet hallgatott dalai</string>
     <string name="device_connect_default_device_description">A lejátszás ezen a párosított eszközön indul, ha csatlakoztatva van. Az alapértelmezés törléséhez válaszd a Nincs lehetőséget.</string>
     <string name="import_deezer_selected_count">%1$d kijelölve</string>
@@ -1457,7 +1457,7 @@
     <string name="density_slightly_large">Kissé nagy (115%)</string>
     <string name="ai_setup_browser_failed">Nem sikerült megnyitni a böngészőt. Próbáld újra.</string>
     <string name="ai_setup_verify_description">A Kész gomb megnyomásával egy rövid mintát küldesz a kiválasztott ingyenes modellnek. A fordítás csak sikeres teszt után kapcsol be.</string>
-    <string name="account_keyring_required">A Metrolistnak hozzá kell férnie a rendszer kulcstartójához a fiókod visszaállításához. Oldd fel a kulcstartót. A Metrolist automatikusan újrapróbálkozik.</string>
+    <string name="account_keyring_required">A Meldnak hozzá kell férnie a rendszer kulcstartójához a fiókod visszaállításához. Oldd fel a kulcstartót. A Meld automatikusan újrapróbálkozik.</string>
     <string name="language_chinese">Kínai</string>
     <string name="ai_provider_group_custom">Egyéni végpontok</string>
     <string name="menu_repeat">Ismétlés</string>
@@ -1500,7 +1500,7 @@
     <string name="saved_to_library">Könyvtárba mentve</string>
     <string name="no_bio_title">Nincs elérhető életrajz</string>
     <string name="app_font_downloading">%1$s letöltése…</string>
-    <string name="account_linux_keyring_required">A Metrolistnak szüksége van a rendszer kulcstartójára a fiókod visszaállításához. Telepítsd a libsecret-tools csomagot vagy a disztribúciód secret-tool parancsot tartalmazó csomagját. Ellenőrizd, hogy a kulcstartó fut-e, és fel van-e oldva. A Metrolist automatikusan újrapróbálkozik.</string>
+    <string name="account_linux_keyring_required">A Meldnak szüksége van a rendszer kulcstartójára a fiókod visszaállításához. Telepítsd a libsecret-tools csomagot vagy a disztribúciód secret-tool parancsot tartalmazó csomagját. Ellenőrizd, hogy a kulcstartó fut-e, és fel van-e oldva. A Meld automatikusan újrapróbálkozik.</string>
     <string name="device_connect_name_label">Eszköz neve</string>
     <string name="compact_rounded">Kompakt, lekerekített</string>
     <string name="show_queue">Lejátszási sor megjelenítése</string>
@@ -1509,7 +1509,7 @@
     <string name="listen_together_entry_subtitle">Hallgass zenét a barátaiddal valós időben.</string>
     <string name="statistics_choose_dates">Dátumok kiválasztása</string>
     <string name="new_releases">Új megjelenések</string>
-    <string name="updates_notification_title">A Metrolist %1$s készen áll</string>
+    <string name="updates_notification_title">A Meld %1$s készen áll</string>
     <string name="csv_mapping_title">CSV-oszlopok hozzárendelése</string>
     <string name="block_screenshots">Képernyőképek letiltása</string>
     <string name="reconnect">Újracsatlakozás</string>
@@ -1597,7 +1597,7 @@
     <string name="scrobble_tap_to_disconnect">Koppints a kapcsolat bontásához</string>
     <string name="credits_windows_developer">Windows-fejlesztő</string>
     <string name="make_available_offline">Elérhetővé tétel offline lejátszáshoz</string>
-    <string name="settings_about_title">A Metrolist névjegye</string>
+    <string name="settings_about_title">A Meld névjegye</string>
     <string name="lyrics_curated_by">(beküldte: %1$s)</string>
     <string name="queue_move">Áthelyezés</string>
     <string name="device_connect_available">Elérhető</string>
@@ -1608,9 +1608,9 @@
     <string name="most_viewed_videos">Legnézettebb zenei videók</string>
     <string name="ai_setup_view_limits">Jelenlegi korlátok ellenőrzése</string>
     <string name="lyrics_romanization_syllable_description">Latin betűs átírás megjelenítése minden szó alatt a szavanként időzített dalszövegekben (Apple Music-stílus)</string>
-    <string name="app_font_picker_desc">Válassz egy TTF- vagy OTF-fájlt. A Metrolist az alkalmazás saját tárhelyére másolja.</string>
+    <string name="app_font_picker_desc">Válassz egy TTF- vagy OTF-fájlt. A Meld az alkalmazás saját tárhelyére másolja.</string>
     <string name="listen_together_username_required">A felhasználónév megadása kötelező</string>
-    <string name="restore_replaces_data">Ez felülírja a jelenlegi beállításaidat, hitelesítő adataidat, fiókjaidat és könyvtáradataidat. A Metrolist automatikusan újraindul.</string>
+    <string name="restore_replaces_data">Ez felülírja a jelenlegi beállításaidat, hitelesítő adataidat, fiókjaidat és könyvtáradataidat. A Meld automatikusan újraindul.</string>
     <string name="settings_disable_wayland_fix_description">Az automatikus méretezésfelismerés kikapcsolása Wayland-munkamenetekben. Újraindítást igényel.</string>
     <string name="history_deleting_title">Előzménybejegyzés törlése</string>
     <string name="auto_playlist_downloaded_title">Letöltött</string>
@@ -1683,7 +1683,7 @@
     <string name="lyrics_editor_shift_all_later">Összes sor eltolása +0,5 másodperccel</string>
     <string name="adjust_audio_equalizer">Hangszínszabályzó beállítása</string>
     <string name="statistics">Statisztikák</string>
-    <string name="updates_no_updates">A Metrolist naprakész</string>
+    <string name="updates_no_updates">A Meld naprakész</string>
     <string name="auto_load_more_desc">Hasonló dalok automatikus hozzáadása, ha a rádió vagy a mix lejátszási sora a végéhez közeledik</string>
     <string name="voice_search">Hangalapú keresés</string>
     <string name="allow_song_to_be_liked_again">A dal újbóli kedvelésének engedélyezése</string>
@@ -1717,7 +1717,7 @@
     <string name="settings_color_hex">Hexadecimális színkód</string>
     <string name="menu_shuffle_off">Ki</string>
     <string name="device_connect_account_unresolved">A fiók nem azonosítható. Jelentkezz be újra mindkét eszközön, és válaszd ki ugyanazt a YouTube-csatornát.</string>
-    <string name="ai_setup_account_description">Az OpenRouter összeköti a Metrolistot a dalszövegeket fordító MI-modellekkel.</string>
+    <string name="ai_setup_account_description">Az OpenRouter összeköti a Meldot a dalszövegeket fordító MI-modellekkel.</string>
     <string name="menu_copy_link">Hivatkozás másolása</string>
     <string name="device_connect_pair_code_accessibility">Párosítási kód: %1$s</string>
     <string name="prompt_continue_playback">Rákérdezés a lejátszás folytatása előtt</string>
@@ -1793,7 +1793,7 @@
     <string name="updates_share_apk">Az alkalmazás APK-fájljának megosztása</string>
     <string name="rename_playlist">Lejátszási lista átnevezése</string>
     <string name="refresh_home">Kezdőlap frissítése</string>
-    <string name="desktop_omarchy_unsupported">A Metrolist nem fut Omarchyn. Használj másik Linux-disztribúciót, Windows 10-et vagy újabbat, illetve macOS-t.</string>
+    <string name="desktop_omarchy_unsupported">A Meld nem fut Omarchyn. Használj másik Linux-disztribúciót, Windows 10-et vagy újabbat, illetve macOS-t.</string>
     <string name="ai_setup_rate_hint">Várj, majd próbáld újra, vagy válassz másik ingyenes modellt. Az OpenRouter percenként és naponta is korlátozza az ingyenes kérések számát. A modellváltás nem feltétlenül oldja fel a fiók korlátját.</string>
     <string name="app_font_import_custom">TTF- vagy OTF-fájl importálása</string>
     <string name="lyrics_romanization_display">Megjelenítés</string>
@@ -1883,7 +1883,7 @@
     <string name="ai_setup_response_hint">A modell nem adott használható fordítást. Próbáld újra, vagy válassz másik ingyenes modellt.</string>
     <string name="prefer_word_synced_lyrics">Szavanként időzített dalszövegek előnyben részesítése</string>
     <string name="app_version">Alkalmazás verziója</string>
-    <string name="updates_release_notes_title">A Metrolist %1$s újdonságai</string>
+    <string name="updates_release_notes_title">A Meld %1$s újdonságai</string>
     <string name="downloads_empty_hint">Az offline hallgatásra mentett dalok letöltés közben itt jelennek meg.</string>
     <string name="playback_error_unknown_resolution">Ismeretlen hiba az adatfolyam meghatározásakor.</string>
     <string name="playback_error_no_playable_stream">Nem található lejátszható hangfolyam.</string>
@@ -1899,7 +1899,7 @@
     <string name="clear_collection_confirm">Törlöd ezt: %1$s?</string>
     <string name="hide_from_home">Elrejtés a kezdőlapon</string>
     <string name="language_korean">Koreai</string>
-    <string name="side_menu_welcome">Üdv a Metrolistban!</string>
+    <string name="side_menu_welcome">Üdv a Meldban!</string>
     <string name="appearance_floating_bottom_nav_description">Lebegő sáv megjelenítése a rendszer navigációs területe felett a Kezdőlap és a Könyvtár gombjával, valamint külön Keresés gombbal.</string>
     <string name="video_stats_video_codec">Videókodek</string>
     <string name="scrobble_max_delay_description">Ennyi másodperc elteltével az alkalmazás mindenképpen beküldi a lejátszást</string>
@@ -1925,7 +1925,7 @@
     <string name="share_song">Dal megosztása</string>
     <string name="settings_privacy_security">Adatvédelem és biztonság</string>
     <string name="lyrics_capability_line_syllable">Soronkénti és szótagonkénti</string>
-    <string name="updates_status_current">Frissítve a Metrolist %1$s verziójára</string>
+    <string name="updates_status_current">Frissítve a Meld %1$s verziójára</string>
     <string name="song_liked">Kedvelted ezt a dalt</string>
     <string name="suggest_track">Szám javaslása</string>
     <string name="uploading_action">Feltöltés folyamatban</string>
@@ -1936,7 +1936,7 @@
     <string name="listenbrainz_connected_as">Bejelentkezve mint %1$s</string>
     <string name="import_spotify_account_playlists">Választás a Spotify-könyvtárból</string>
     <string name="continue_playback_message">Folytatod a lejátszást: „%1$s”?</string>
-    <string name="spotify_choose_playlists_supporting">Válaszd ki a Metrolistba importálandó lejátszási listákat.</string>
+    <string name="spotify_choose_playlists_supporting">Válaszd ki a Meldba importálandó lejátszási listákat.</string>
     <string name="media_details">Média adatai</string>
     <string name="theme_palette_tonal_spot">Tónusos folt</string>
     <string name="download_completion_summary">%1$d letöltve, %2$d sikertelen</string>
@@ -2013,7 +2013,7 @@
     <string name="removed_from_library">Eltávolítva a könyvtárból</string>
     <string name="top_playlist_subtitle">A lejátszási előzményeid alapján</string>
     <string name="listen_together_host_action">Szoba indítása</string>
-    <string name="restore_backup_desc">Androidos vagy asztali Metrolist-mentés importálása és újraindítás</string>
+    <string name="restore_backup_desc">Androidos vagy asztali Meld-mentés importálása és újraindítás</string>
     <string name="spotify_login_waiting">Várakozás a Spotify-bejelentkezésre…</string>
     <string name="no_episode_description">Ehhez az epizódhoz nincs leírás.</string>
     <string name="album_order_original">Album sorrendje</string>
@@ -2100,7 +2100,7 @@
     <string name="updates_nightly_builds">Éjszakai kiadások</string>
     <string name="album_charts">Legnépszerűbb albumok</string>
     <string name="lyrics_text_color">Dalszöveg színe</string>
-    <string name="discord_error_connection_failed">Nem sikerült csatlakozni a Discordhoz. A Metrolist automatikusan újrapróbálkozik.</string>
+    <string name="discord_error_connection_failed">Nem sikerült csatlakozni a Discordhoz. A Meld automatikusan újrapróbálkozik.</string>
     <string name="lyrics_hide_status_bar_fullscreen_desc">Médiavezérlők elrejtése, ha a dalszöveg kitölti a képernyőt</string>
     <string name="hide_queue">Lejátszási sor elrejtése</string>
     <string name="playlist_direction_descending">Sorrend: csökkenő</string>
@@ -2146,7 +2146,7 @@
     <string name="switch_youtube_channel">YouTube-csatorna váltása</string>
     <string name="android_auto_pinned_playlists_count">Rögzítve: %1$d/%2$d</string>
     <string name="done">Kész</string>
-    <string name="create_backup_dialog_title">Biztonsági mentés készítése a Metrolistról</string>
+    <string name="create_backup_dialog_title">Biztonsági mentés készítése a Meldról</string>
     <string name="menu_back">Vissza</string>
     <string name="spotify_session_read_failed">Nem sikerült beolvasni a Spotify-munkamenetet.</string>
     <string name="unknown_artist">Ismeretlen előadó</string>
@@ -2202,7 +2202,7 @@
     <string name="description">Leírás</string>
     <string name="player_background_style">Háttér</string>
     <string name="background_color">Háttérszín</string>
-    <string name="tap_to_play">Koppints a Metrolist megnyitásához</string>
+    <string name="tap_to_play">Koppints a Meld megnyitásához</string>
     <string name="wizard_no_models">Nem található modell</string>
     <string name="together">Együtt</string>
     <string name="likes">Kedvelések</string>
@@ -2262,7 +2262,7 @@
     <string name="wizard_multiple_variants">Több változat érhető el</string>
     <string name="new_episodes">Új epizódok</string>
     <string name="widget_description">Zenelejátszó widget lejátszásvezérlőkkel</string>
-    <string name="credits_license_desc">A Metrolist a GPL-3.0 licenc hatálya alá tartozik</string>
+    <string name="credits_license_desc">A Meld a GPL-3.0 licenc hatálya alá tartozik</string>
     <string name="ai_deepl_formality_more">Hivatalosabb</string>
     <string name="listen_together_room_created">Szoba létrehozva: %1$s</string>
     <string name="password">Jelszó</string>
@@ -2325,7 +2325,7 @@
     <string name="enable_song_cache">Dalok gyorsítótára</string>
     <string name="listen_together_no_blocked_users">Nincsenek letiltott felhasználók</string>
     <string name="export_failed">Nem sikerült exportálni a lejátszási listát</string>
-    <string name="play_on_app">Lejátszás a Metrolistban</string>
+    <string name="play_on_app">Lejátszás a Meldban</string>
     <string name="listening">Figyelés…</string>
     <string name="reject">Elutasítás</string>
     <string name="lyrics_romanize_as_main">Latin betűs átírás elsődleges dalszövegként</string>
@@ -2338,7 +2338,7 @@
     <string name="enable_landscape_scaling">Méretezés fekvő módban</string>
     <string name="discord_status_authorized">Engedélyezve</string>
     <string name="discord_error_token_refresh_failed">Nem sikerült frissíteni a tokent. Jelentkezz be újra.</string>
-    <string name="restore_database_incompatible">A biztonsági mentés adatbázisának verziója %1$d, de az alkalmazás legfeljebb a következő verziót támogatja: %2$d. Frissítsd a Metrolistot, és próbáld újra.</string>
+    <string name="restore_database_incompatible">A biztonsági mentés adatbázisának verziója %1$d, de az alkalmazás legfeljebb a következő verziót támogatja: %2$d. Frissítsd a Meldot, és próbáld újra.</string>
     <string name="discord_error_invalid_scope">Érvénytelen jogosultsági kör. Jelentkezz be újra.</string>
     <string name="discord_error_no_browser">Nincs elérhető alkalmazás a Discord engedélyezési oldalának megnyitásához.</string>
     <string name="discord_status_not_initialized">Nincs inicializálva</string>
@@ -2378,7 +2378,7 @@
     <string name="loudness_value">%1$s dB</string>
     <string name="clipboard_copy_failed">Nem sikerült a vágólapra másolni</string>
     <string name="lyrics_search_online_query">%1$s %2$s dalszöveg</string>
-    <string name="playlist_cover_local">Csak a Metrolistban</string>
+    <string name="playlist_cover_local">Csak a Meldban</string>
     <string name="playlist_cover_local_description">A borító csak ezen az eszközön változik meg, a YouTube Musicban változatlan marad.</string>
     <string name="playlist_cover_youtube">Szinkronizálás a YouTube Musickal</string>
     <string name="edit_playlist_cover_note">A lejátszási lista borítóját csak telefonszámmal igazolt Google-fiókkal szinkronizálhatod a YouTube Musickal.</string>
@@ -2490,7 +2490,7 @@
     <string name="automatic_backup_daily">Naponta</string>
     <string name="automatic_backup_weekly">Hetente</string>
     <string name="automatic_backup_monthly">Havonta</string>
-    <string name="automatic_backup_location">A biztonsági mentések ezen az eszközön maradnak. A mobil operációs rendszerek elhalaszthatják a mentést. Az asztali gépen a mentések a Metrolist futása közben készülnek.</string>
+    <string name="automatic_backup_location">A biztonsági mentések ezen az eszközön maradnak. A mobil operációs rendszerek elhalaszthatják a mentést. Az asztali gépen a mentések a Meld futása közben készülnek.</string>
     <string name="automatic_backup_restore">Automatikus biztonsági mentés visszaállítása</string>
     <string name="automatic_backup_restore_empty">Nincs elérhető automatikus biztonsági mentés.</string>
     <string name="automatic_backup_restore_desc">Válaszd ki a visszaállítandó automatikus biztonsági mentést.</string>
@@ -2549,11 +2549,11 @@
     <string name="monochrome_player_controls_description">A téma színei helyett sötét módban fehér, világos módban fekete gombok használata</string>
     <string name="player_actions_at_bottom">Lejátszóműveletek alul</string>
     <string name="player_actions_at_bottom_description">Az összecsukás, az átküldés és a videó gombjának áthelyezése az alsó vezérlők közé, hogy hüvelykujjal is elérd őket</string>
-    <string name="updates_installing_prompt_description">Ha a rendszer megerősítést kér, hagyd jóvá a frissítést. A Metrolist rövid időre bezárul, amíg az Android telepíti a frissítést.</string>
+    <string name="updates_installing_prompt_description">Ha a rendszer megerősítést kér, hagyd jóvá a frissítést. A Meld rövid időre bezárul, amíg az Android telepíti a frissítést.</string>
     <string name="updates_install_prompt_notification_title">A frissítés telepítésre kész</string>
     <string name="updates_install_prompt_notification_text">Koppints az Android frissítési kérésének jóváhagyásához</string>
     <string name="updates_install_failed_title">Nem sikerült telepíteni a frissítést</string>
-    <string name="updates_install_failed_notification_title">A Metrolist frissítése sikertelen</string>
+    <string name="updates_install_failed_notification_title">A Meld frissítése sikertelen</string>
     <string name="updates_install_failed_notification_text">Koppints a frissítés részleteiért és az újrapróbálkozáshoz</string>
     <string name="updates_install_status_blocked">A rendszer vagy az eszköz biztonsági beállításai letiltották a telepítést.</string>
     <string name="updates_install_status_conflict">A letöltött csomag ütközik a jelenleg telepített alkalmazással.</string>
@@ -2702,7 +2702,7 @@
     <string name="account_logout_message">Ezen az eszközön kijelentkezel a YouTube Music-fiókodból. A letöltött és helyi tartalmak elérhetők maradnak.</string>
     <string name="account_downloading_nightly_update">Éjszakai frissítés letöltése</string>
     <string name="account_nightly_update_available">Új éjszakai kiadás érhető el</string>
-    <string name="webview_runtime_unavailable">A beépített böngésző nem indult el. Telepítsd vagy javítsd a Microsoft Edge WebView2 Runtime összetevőt, majd indítsd újra a Metrolistot.</string>
+    <string name="webview_runtime_unavailable">A beépített böngésző nem indult el. Telepítsd vagy javítsd a Microsoft Edge WebView2 Runtime összetevőt, majd indítsd újra a Meldot.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">%1$d Spotify-lejátszási lista kimaradt, mert nem volt rajta importálható dal.</item>
         <item quantity="other">%1$d Spotify-lejátszási lista kimaradt, mert nem volt rajta importálható dal.</item>
@@ -2808,7 +2808,7 @@
     <string name="discord_preview_edit_hint">A szerkesztéshez koppints egy sorra az előnézetben</string>
     <string name="discord_time_left">Hátralévő idő: %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Megnyomtad a lejátszás gombot.</string>
     <string name="wrapped_time_heading">Jól eltöltött idő</string>
@@ -2847,8 +2847,8 @@
     <string name="car_lights_enable">Autóvilágítás engedélyezése</string>
     <string name="car_lights_enable_description">Témaszínek küldése az autó világításának Bluetooth-on keresztül</string>
     <string name="car_lights_auto_connect">Automatikus csatlakozás</string>
-    <string name="car_lights_auto_connect_description">Csatlakozás a hatótávolságon belüli mentett lámpákhoz, amíg a Metrolist fut</string>
-    <string name="car_lights_auto_connect_description_legacy">Csatlakozás, amíg a Metrolist nyitva van vagy zenét játszik le. Az Android 10 és 11 korlátozza a háttérben végzett keresést.</string>
+    <string name="car_lights_auto_connect_description">Csatlakozás a hatótávolságon belüli mentett lámpákhoz, amíg a Meld fut</string>
+    <string name="car_lights_auto_connect_description_legacy">Csatlakozás, amíg a Meld nyitva van vagy zenét játszik le. Az Android 10 és 11 korlátozza a háttérben végzett keresést.</string>
     <string name="car_lights_zone_all">Fény színe</string>
     <string name="car_lights_status">Állapot</string>
     <string name="car_lights_status_off">Nincs kapcsolat</string>
@@ -2883,5 +2883,5 @@
     <string name="car_lights_vivid_description">A halvány témaszínek telítettségének növelése a LED-eken</string>
     <string name="car_lights_send_now">Színek küldése most</string>
     <string name="car_lights_send_now_description">Az aktuális témaszínek újbóli elküldése</string>
-    <string name="linux_audio_legacy_fallback">A Metrolist Linuxon a PipeWire-t használja a hang lejátszásához. A PipeWire nem érhető el, ezért a lejátszás a régi hangkimeneten keresztül történik. Ha a PulseAudio rendszert használod, tovább hallgathatod a zenét, vagy átválthatsz PipeWire-re.</string>
+    <string name="linux_audio_legacy_fallback">A Meld Linuxon a PipeWire-t használja a hang lejátszásához. A PipeWire nem érhető el, ezért a lejátszás a régi hangkimeneten keresztül történik. Ha a PulseAudio rendszert használod, tovább hallgathatod a zenét, vagy átválthatsz PipeWire-re.</string>
 </resources>

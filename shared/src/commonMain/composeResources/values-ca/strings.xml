@@ -308,7 +308,6 @@
     <string name="appearance_theme">Tema</string>
     <string name="appearance_style">Estil</string>
     <string name="appearance_app_icon">Icona de l’aplicació</string>
-    <string name="appearance_app_icon_credit">Icones alternatives de Kayé (@thy_k) i Tenzor (@tenzor_kaelith)</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Fes servir un esquema de colors generat per Material</string>
     <string name="song_artwork_colors">Colors de la portada de la cançó</string>
@@ -2587,10 +2586,10 @@
     <string name="listen_together_location_custom">Personalitzat</string>
     <string name="auto_download_saved_collections">Descarrega automàticament els àlbums i les llistes de reproducció que desis</string>
     <string name="lyrics_romanization_larger_text_description">Tria si vols veure més gran la lletra o la romanització quan es mostren totes dues.</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">En fer clic amb el botó dret a la icona de la safata, s’obrirà o es tancarà la finestra de Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">En fer clic amb el botó dret a la icona de la safata, s’obrirà o es tancarà la finestra de Meld</string>
     <string name="listen_together_custom_server_name">Servidor personalitzat</string>
-    <string name="account_keyring_required">Metrolist necessita accedir al clauer del teu sistema per a restaurar el teu compte. Desbloqueja el clauer. Metrolist ho tornarà a intentar automàticament.</string>
-    <string name="account_linux_keyring_required">Metrolist necessita un clauer del sistema per restaurar el teu compte. Instal·la libsecret-tools o el paquet de la teva distribució que proporciona secret-tool i assegura’t que el clauer estigui en execució i desbloquejat. Metrolist ho tornarà a intentar automàticament.</string>
+    <string name="account_keyring_required">Meld necessita accedir al clauer del teu sistema per a restaurar el teu compte. Desbloqueja el clauer. Meld ho tornarà a intentar automàticament.</string>
+    <string name="account_linux_keyring_required">Meld necessita un clauer del sistema per restaurar el teu compte. Instal·la libsecret-tools o el paquet de la teva distribució que proporciona secret-tool i assegura’t que el clauer estigui en execució i desbloquejat. Meld ho tornarà a intentar automàticament.</string>
     <string name="density_massive">Gegant (200%)</string>
     <string name="content_undo_path">%1$s &gt; %2$s &gt; %3$s</string>
     <string name="add_to_library">Afegeix a la biblioteca</string>
@@ -2599,7 +2598,7 @@
     <string name="updates_nightly_builds_desc">Obtén una nova versió després de cada canvi. Les versions Nightly poden ser inestables.</string>
     <string name="lyrics_romanization_show_original">Mostra l’original</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
-    <string name="desktop_omarchy_unsupported">Metrolist no funciona a Omarchy. Utilitza una altra distribució de Linux, Windows 10 o posterior, o macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld no funciona a Omarchy. Utilitza una altra distribució de Linux, Windows 10 o posterior, o macOS.</string>
     <string name="listen_together_custom_server_maintainer">Usuari</string>
     <string name="listen_together_location_poland">Polònia</string>
     <string name="updates_nightly_builds">Versions Nightly</string>
@@ -2626,7 +2625,7 @@
     <string name="search_online_short">En línia</string>
     <string name="clipboard_copy_failed">No s’ha pogut copiar al porta-retalls</string>
     <string name="lyrics_search_online_query">%1$s %2$s lletra</string>
-    <string name="playlist_cover_local">Només a Metrolist</string>
+    <string name="playlist_cover_local">Només a Meld</string>
     <string name="playlist_cover_local_description">Canvia la portada en aquest dispositiu sense modificar-la a YouTube Music.</string>
     <string name="playlist_cover_youtube">Sincronitza amb YouTube Music</string>
     <string name="sleep_timer_stop_playback">Atura la reproducció</string>
@@ -2705,7 +2704,7 @@
     <string name="automatic_backup_daily">Diària</string>
     <string name="automatic_backup_weekly">Setmanal</string>
     <string name="automatic_backup_monthly">Mensual</string>
-    <string name="automatic_backup_location">Les còpies de seguretat es desen en aquest dispositiu. Els sistemes operatius mòbils poden ajornar-les. A l’escriptori, es fan mentre Metrolist està obert.</string>
+    <string name="automatic_backup_location">Les còpies de seguretat es desen en aquest dispositiu. Els sistemes operatius mòbils poden ajornar-les. A l’escriptori, es fan mentre Meld està obert.</string>
     <string name="automatic_backup_restore">Restaura una còpia de seguretat automàtica</string>
     <string name="automatic_backup_restore_empty">No hi ha cap còpia de seguretat automàtica disponible.</string>
     <string name="automatic_backup_restore_desc">Tria quina còpia de seguretat automàtica vols restaurar.</string>
@@ -2756,11 +2755,11 @@
     <string name="monochrome_player_controls_description">Fes servir botons blancs en mode fosc i negres en mode clar en lloc dels colors del tema</string>
     <string name="player_actions_at_bottom">Accions del reproductor a la part inferior</string>
     <string name="player_actions_at_bottom_description">Mou els botons per minimitzar el reproductor, transmetre i veure el vídeo als controls inferiors, a l’abast del polze</string>
-    <string name="updates_installing_prompt_description">Si el sistema et demana que confirmis l’actualització, accepta-la. Metrolist es tancarà breument mentre Android aplica l’actualització.</string>
+    <string name="updates_installing_prompt_description">Si el sistema et demana que confirmis l’actualització, accepta-la. Meld es tancarà breument mentre Android aplica l’actualització.</string>
     <string name="updates_install_prompt_notification_title">Actualització a punt per instal·lar</string>
     <string name="updates_install_prompt_notification_text">Toca per confirmar l’actualització quan Android t’ho demani</string>
     <string name="updates_install_failed_title">No s’ha pogut instal·lar l’actualització</string>
-    <string name="updates_install_failed_notification_title">Ha fallat l’actualització de Metrolist</string>
+    <string name="updates_install_failed_notification_title">Ha fallat l’actualització de Meld</string>
     <string name="updates_install_failed_notification_text">Toca per veure els detalls de l’actualització i tornar-ho a provar</string>
     <string name="updates_install_status_blocked">El sistema o els paràmetres de seguretat del dispositiu han bloquejat la instal·lació.</string>
     <string name="updates_install_status_conflict">El paquet descarregat entra en conflicte amb l’aplicació instal·lada actualment.</string>
@@ -2816,7 +2815,7 @@
     <string name="listen_together_insecure_server_message">Qui pugui observar o modificar el trànsit d’aquesta xarxa pot entrar a la sala fent-se passar per tu i canviar la reproducció. Fes servir aquest servidor només en una xarxa de confiança.</string>
     <string name="discord_logout_message">Es tancarà la sessió de Discord i Rich Presence es deixarà d’actualitzar.</string>
     <string name="account_logout_message">Es tancarà la sessió del teu compte de YouTube Music en aquest dispositiu. El contingut descarregat i el contingut local continuaran disponibles.</string>
-    <string name="webview_runtime_unavailable">No s’ha pogut iniciar el navegador integrat. Instal·la o repara Microsoft Edge WebView2 Runtime i reinicia Metrolist.</string>
+    <string name="webview_runtime_unavailable">No s’ha pogut iniciar el navegador integrat. Instal·la o repara Microsoft Edge WebView2 Runtime i reinicia Meld.</string>
     <string name="go_forward">Endavant</string>
     <string name="pin_miniplayer_on_hyprland">Mantén el minireproductor visible en tots els espais de treball</string>
     <string name="pin_miniplayer_on_hyprland_description">Fixa la finestra flotant a Hyprland la pròxima vegada que obris el minireproductor</string>
@@ -2856,7 +2855,7 @@
     <string name="discord_preview_edit_hint">Toca una línia de la previsualització per editar-la</string>
     <string name="discord_time_left">Temps restant: %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Has premut el botó de reproducció.</string>
     <string name="wrapped_time_heading">Temps ben aprofitat</string>
@@ -2895,8 +2894,8 @@
     <string name="car_lights_enable">Activa els llums del cotxe</string>
     <string name="car_lights_enable_description">Envia els colors del tema als llums del cotxe per Bluetooth</string>
     <string name="car_lights_auto_connect">Connexió automàtica</string>
-    <string name="car_lights_auto_connect_description">Connecta’t als llums desats que hi hagi a l’abast mentre Metrolist estigui en execució</string>
-    <string name="car_lights_auto_connect_description_legacy">Connecta’t mentre Metrolist estigui obert o reprodueixi música. Android 10 i 11 limiten les cerques en segon pla.</string>
+    <string name="car_lights_auto_connect_description">Connecta’t als llums desats que hi hagi a l’abast mentre Meld estigui en execució</string>
+    <string name="car_lights_auto_connect_description_legacy">Connecta’t mentre Meld estigui obert o reprodueixi música. Android 10 i 11 limiten les cerques en segon pla.</string>
     <string name="car_lights_zone_all">Color de la llum</string>
     <string name="car_lights_status">Estat</string>
     <string name="car_lights_status_off">Sense connexió</string>
@@ -2931,5 +2930,5 @@
     <string name="car_lights_vivid_description">Augmenta la saturació dels colors pàl·lids del tema als LED</string>
     <string name="car_lights_send_now">Envia els colors ara</string>
     <string name="car_lights_send_now_description">Torna a enviar els colors del tema actual</string>
-    <string name="linux_audio_legacy_fallback">Metrolist fa servir PipeWire per a l’àudio a Linux. Com que PipeWire no està disponible, s’està fent servir la sortida d’àudio antiga. Si fas servir PulseAudio, pots continuar escoltant música o canviar a PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld fa servir PipeWire per a l’àudio a Linux. Com que PipeWire no està disponible, s’està fent servir la sortida d’àudio antiga. Si fas servir PulseAudio, pots continuar escoltant música o canviar a PipeWire.</string>
 </resources>

@@ -296,7 +296,6 @@
     <string name="appearance_theme">Tema</string>
     <string name="appearance_style">Estilo</string>
     <string name="appearance_app_icon">Icon ng app</string>
-    <string name="appearance_app_icon_credit">Mga alternatibong icon nina Kayé (@thy_k) at Tenzor (@tenzor_kaelith)</string>
     <string name="material_you_description">Gumamit ng generated na Material color scheme</string>
     <string name="song_artwork_colors">Mga kulay mula sa song artwork</string>
     <string name="song_artwork_colors_description">Palitan ang mga kulay ng app gamit ang kasalukuyang song artwork kung available</string>
@@ -2087,10 +2086,10 @@
     <string name="could_not_load_info">Hindi ma-load ang impormasyon ng artista</string>
     <string name="device_connect_direct_address">IP address at port</string>
     <string name="density_very_compact">Mas siksik (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Kapag isinara ang window, imi-minimize ang Metrolist sa tray</string>
+    <string name="desktop_minimize_to_tray_desc">Kapag isinara ang window, imi-minimize ang Meld sa tray</string>
     <string name="learn_more">Alamin pa</string>
     <string name="artist_photo_view_on_lastfm">Tingnan sa Last.fm</string>
-    <string name="desktop_tray_toggle_on_click_desc">Bubuksan o isasara ang window ng Metrolist kapag nag-left click sa icon sa tray</string>
+    <string name="desktop_tray_toggle_on_click_desc">Bubuksan o isasara ang window ng Meld kapag nag-left click sa icon sa tray</string>
     <string name="spotify_import_review">Suriin (%1$d)</string>
     <string name="download_filter_in_playlist">Nasa playlist</string>
     <string name="unblock_artist_message">Payagan muli ang “%1$s” sa mga pila, rekomendasyon, at istatistika?</string>
@@ -2169,7 +2168,7 @@
     <string name="audio_track_playback_params_description">Gamitin ang AudioTrack ng Android para sa bilis ng pagpapatugtog. Kapag binago ang tono, awtomatikong lilipat ang app sa pagproseso gamit ang software. Kailangang i-restart ang app para magkabisa ang setting na ito.</string>
     <string name="lyrics_plus_lighter">Plus lighter</string>
     <string name="add_to_top_of_queue">Idagdag sa unahan ng pila mo</string>
-    <string name="discord_continue_in_browser">Ipagpatuloy ang pag-sign in sa Discord sa iyong browser. Bumalik sa Metrolist kapag tapos ka na.</string>
+    <string name="discord_continue_in_browser">Ipagpatuloy ang pag-sign in sa Discord sa iyong browser. Bumalik sa Meld kapag tapos ka na.</string>
     <string name="playback_unable_to_play_queued_track">Hindi mapatugtog ang nakapilang track na ito.</string>
     <string name="mini_player_progress_overlay">Bilog na nagpapakita ng progreso sa artwork</string>
     <string name="artist_subscriber_count">%1$s na subscriber</string>
@@ -2192,10 +2191,10 @@
     <string name="android_auto_driving_playlists">Mga playlist sa pagmamaneho</string>
     <string name="artist_monthly_audience">Buwanang audience</string>
     <string name="lyrics_romanization_larger_text_description">Piliin kung alin ang mas malaki kapag parehong ipinapakita ang liriko at romanisasyon.</string>
-    <string name="equalizer_usage_warning">Walang pananagutan ang team ng Metrolist sa paggamit mo ng MetroEQ.</string>
+    <string name="equalizer_usage_warning">Walang pananagutan ang team ng Meld sa paggamit mo ng MetroEQ.</string>
     <string name="device_connect_direct_failed">Hindi makakonekta o makumpleto ang pagpapares. Suriin ang address, port na pinakikinggan, access sa VPN, at pag-apruba sa pagpapares, pagkatapos ay subukang muli.</string>
     <string name="choose_cover_image">Pumili ng larawan</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Bubuksan o isasara ang window ng Metrolist kapag nag-right click sa icon sa tray</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Bubuksan o isasara ang window ng Meld kapag nag-right click sa icon sa tray</string>
     <string name="ai_test_connection">Subukan ang koneksyon</string>
     <string name="listen_together_log_server_error">Error sa server</string>
     <string name="about_play_favorite_song">Gusto mo bang patugtugin ang paborito nilang kanta?</string>
@@ -2251,7 +2250,7 @@
     <string name="density_slightly_large">Medyo malaki (115%)</string>
     <string name="ai_setup_browser_failed">Hindi mabuksan ang browser. Subukang muli.</string>
     <string name="ai_setup_verify_description">Kapag pinili mo ang Tapos, magpapadala ng maikling halimbawa sa napili mong libreng modelo. Mag-o-on lang ang pagsasalin kapag nagtagumpay ang pagsubok.</string>
-    <string name="account_keyring_required">Kailangan ng Metrolist ng access sa keyring ng system mo para maibalik ang account mo. I-unlock ang keyring. Awtomatikong susubukang muli ng Metrolist.</string>
+    <string name="account_keyring_required">Kailangan ng Meld ng access sa keyring ng system mo para maibalik ang account mo. I-unlock ang keyring. Awtomatikong susubukang muli ng Meld.</string>
     <string name="ai_provider_group_custom">Mga custom na endpoint</string>
     <string name="lyrics_editor_import">Mag-import/Mag-paste ng JSON o LRC</string>
     <string name="ai_test_connection_success">Nakakonekta na.</string>
@@ -2263,7 +2262,7 @@
     <string name="integration_on_account">Naka-on · %1$s</string>
     <string name="no_bio_title">Walang available na talambuhay</string>
     <string name="app_font_downloading">Dina-download ang %1$s…</string>
-    <string name="account_linux_keyring_required">Kailangan ng Metrolist ng keyring ng system para maibalik ang account mo. I-install ang libsecret-tools o ang package ng distribusyon mo na may secret-tool, at tiyaking tumatakbo at naka-unlock ang keyring mo. Awtomatikong susubukang muli ng Metrolist.</string>
+    <string name="account_linux_keyring_required">Kailangan ng Meld ng keyring ng system para maibalik ang account mo. I-install ang libsecret-tools o ang package ng distribusyon mo na may secret-tool, at tiyaking tumatakbo at naka-unlock ang keyring mo. Awtomatikong susubukang muli ng Meld.</string>
     <string name="widget_recognizer_name">Pantukoy ng musika</string>
     <string name="compact_rounded">Siksik na may bilugang sulok</string>
     <string name="statistics_choose_dates">Pumili ng mga petsa</string>
@@ -2335,7 +2334,7 @@
     <string name="settings_storage_summary">%1$s ang nagamit • %2$s ang libre</string>
     <string name="lyrics_editor_shift_all_earlier">Ilipat ang lahat ng linya nang -0.5s</string>
     <string name="device_connect_account_unresolved">Hindi matukoy ang account. Mag-sign in ulit sa dalawang device at piliin ang iisang channel sa YouTube.</string>
-    <string name="ai_setup_account_description">Ikinokonekta ng OpenRouter ang Metrolist sa mga modelo ng AI na nagsasalin ng liriko.</string>
+    <string name="ai_setup_account_description">Ikinokonekta ng OpenRouter ang Meld sa mga modelo ng AI na nagsasalin ng liriko.</string>
     <string name="ai_setup_key_hint">Mag-sign in ulit sa OpenRouter para palitan ang di-wasto o nag-expire nang key, pagkatapos ay subukang muli.</string>
     <string name="tempo_pitch_decrease">Bawasan ang %1$s</string>
     <string name="lyrics_provider_user_description">Palaging uunahin ang mga pag-edit mo. Ibalik ang dati sa editor ng liriko para gamitin ang liriko ng provider.</string>
@@ -2365,7 +2364,7 @@
     <string name="play_oldest_first">Unahing patugtugin ang pinakaluma</string>
     <string name="updates_share_apk">Ibahagi ang APK ng app</string>
     <string name="refresh_home">I-refresh ang Home</string>
-    <string name="desktop_omarchy_unsupported">Hindi tumatakbo ang Metrolist sa Omarchy. Gumamit ng ibang distribusyon ng Linux, Windows 10 o mas bago, o macOS.</string>
+    <string name="desktop_omarchy_unsupported">Hindi tumatakbo ang Meld sa Omarchy. Gumamit ng ibang distribusyon ng Linux, Windows 10 o mas bago, o macOS.</string>
     <string name="ai_setup_rate_hint">Maghintay at subukang muli o pumili ng ibang libreng modelo. Nililimitahan ng OpenRouter ang mga libreng kahilingan kada minuto at kada araw. Maaaring saklaw pa rin ng limitasyon ng account ang ibang modelo.</string>
     <string name="foreign_import_failed">Hindi na-import: %1$s</string>
     <string name="device_connect_peer_details">%1$s\n%2$s</string>
@@ -2415,7 +2414,7 @@
     <string name="album_save_to_account">I-save sa YouTube Music</string>
     <string name="channel_switch_browse_hint">Buksan ang menu ng larawan sa profile sa page ng YouTube Music at piliin ang channel mo, pagkatapos ay piliin ang %1$s.</string>
     <string name="restore_hidden_item_message">Ipakitang muli ang “%1$s”?</string>
-    <string name="play_on_app">Patugtugin sa Metrolist</string>
+    <string name="play_on_app">Patugtugin sa Meld</string>
     <string name="devtools_render_backend">Backend sa pag-render</string>
     <string name="ai_test_connection_running">Sinusubukan…</string>
     <string name="device_connect_pair_hint">Para magpares ng bagong device, buksan ang Mga integrasyon sa Mga setting.</string>
@@ -2519,7 +2518,7 @@
         <item quantity="other">%1$d na kanta sa pila ng mga ida-download</item>
     </plurals>
     <string name="download_cancel_all_confirmation">Kanselahin ang lahat ng nakapilang download? Mananatili ang mga natapos nang download.</string>
-    <string name="playlist_cover_local">Sa Metrolist lang</string>
+    <string name="playlist_cover_local">Sa Meld lang</string>
     <string name="sleep_timer_stop_playback">Ihinto ang pagpapatugtog</string>
     <string name="sleep_timer_mode_in">pagkalipas ng</string>
     <string name="sleep_timer_mode_at">sa ganap na</string>
@@ -2596,7 +2595,7 @@
     <string name="automatic_backup_daily">Araw-araw</string>
     <string name="automatic_backup_weekly">Linggo-linggo</string>
     <string name="automatic_backup_monthly">Buwan-buwan</string>
-    <string name="automatic_backup_location">Mananatili sa device na ito ang mga backup. Maaaring ipagpaliban ng operating system ng mobile device ang pag-backup. Sa desktop, ginagawa ang mga backup habang bukas ang Metrolist.</string>
+    <string name="automatic_backup_location">Mananatili sa device na ito ang mga backup. Maaaring ipagpaliban ng operating system ng mobile device ang pag-backup. Sa desktop, ginagawa ang mga backup habang bukas ang Meld.</string>
     <string name="automatic_backup_restore">Magbalik ng awtomatikong backup</string>
     <string name="automatic_backup_restore_empty">Walang available na awtomatikong backup.</string>
     <string name="automatic_backup_restore_desc">Pumili ng naka-save na awtomatikong backup na ibabalik.</string>
@@ -2652,11 +2651,11 @@
     <string name="monochrome_player_controls_description">Gumamit ng mga puting button sa dark mode at mga itim na button sa light mode sa halip na mga kulay ng tema</string>
     <string name="player_actions_at_bottom">Mga aksyon ng player sa ibaba</string>
     <string name="player_actions_at_bottom_description">Ilipat sa mga kontrol sa ibaba ang mga button para paliitin, mag-cast, at mag-video para maabot ng hinlalaki mo</string>
-    <string name="updates_installing_prompt_description">Kumpirmahin ang pag-update kung hihingin ng system. Sandaling magsasara ang Metrolist habang inilalapat ng Android ang update.</string>
+    <string name="updates_installing_prompt_description">Kumpirmahin ang pag-update kung hihingin ng system. Sandaling magsasara ang Meld habang inilalapat ng Android ang update.</string>
     <string name="updates_install_prompt_notification_title">Handa nang i-install ang update</string>
     <string name="updates_install_prompt_notification_text">I-tap para kumpirmahin ang pag-update kapag hiniling ng Android</string>
     <string name="updates_install_failed_title">Hindi ma-install ang update</string>
-    <string name="updates_install_failed_notification_title">Hindi na-update ang Metrolist</string>
+    <string name="updates_install_failed_notification_title">Hindi na-update ang Meld</string>
     <string name="updates_install_failed_notification_text">I-tap para makita ang mga detalye ng update at subukang muli</string>
     <string name="updates_install_status_blocked">Hinarang ng system o ng mga setting ng seguridad ng device ang pag-install.</string>
     <string name="updates_install_status_conflict">May salungatan sa pagitan ng na-download na package at ng kasalukuyang naka-install na app.</string>
@@ -2730,7 +2729,7 @@
     <string name="account_logout_message">Masa-sign out ka sa YouTube Music account mo sa device na ito. Magagamit mo pa rin ang mga na-download at lokal na content.</string>
     <string name="account_downloading_nightly_update">Dina-download ang nightly update</string>
     <string name="account_nightly_update_available">May bagong nightly build</string>
-    <string name="webview_runtime_unavailable">Hindi masimulan ang built-in na browser. I-install o ayusin ang Microsoft Edge WebView2 Runtime, pagkatapos ay i-restart ang Metrolist.</string>
+    <string name="webview_runtime_unavailable">Hindi masimulan ang built-in na browser. I-install o ayusin ang Microsoft Edge WebView2 Runtime, pagkatapos ay i-restart ang Meld.</string>
     <string name="go_forward">Sumulong</string>
     <string name="pin_miniplayer_on_hyprland">Panatilihing nakikita ang miniplayer sa lahat ng workspace</string>
     <string name="pin_miniplayer_on_hyprland_description">I-pin ang lumulutang na window sa Hyprland sa susunod na pagbukas mo ng miniplayer</string>
@@ -2803,7 +2802,7 @@
     <string name="discord_preview_edit_hint">I-tap ang isang linya sa preview para i-edit ito</string>
     <string name="discord_time_left">%1$s ang natitira</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Pinindot mo ang play.</string>
     <string name="wrapped_time_heading">Sulit ang oras mo</string>
@@ -2842,8 +2841,8 @@
     <string name="car_lights_enable">I-enable ang mga ilaw ng kotse</string>
     <string name="car_lights_enable_description">Ipadala ang mga kulay ng tema sa mga ilaw ng kotse mo sa pamamagitan ng Bluetooth</string>
     <string name="car_lights_auto_connect">Awtomatikong kumonekta</string>
-    <string name="car_lights_auto_connect_description">Kumonekta sa mga naka-save na ilaw na abot ng signal habang tumatakbo ang Metrolist</string>
-    <string name="car_lights_auto_connect_description_legacy">Kumonekta habang bukas o nagpapatugtog ang Metrolist. Nililimitahan ng Android 10 at 11 ang pag-scan sa background.</string>
+    <string name="car_lights_auto_connect_description">Kumonekta sa mga naka-save na ilaw na abot ng signal habang tumatakbo ang Meld</string>
+    <string name="car_lights_auto_connect_description_legacy">Kumonekta habang bukas o nagpapatugtog ang Meld. Nililimitahan ng Android 10 at 11 ang pag-scan sa background.</string>
     <string name="car_lights_zone_all">Kulay ng ilaw</string>
     <string name="car_lights_status">Katayuan</string>
     <string name="car_lights_status_off">Hindi nakakonekta</string>
@@ -2878,7 +2877,7 @@
     <string name="car_lights_vivid_description">Dagdagan ang saturation ng mapuputlang kulay ng tema sa mga LED</string>
     <string name="car_lights_send_now">Ipadala ang mga kulay ngayon</string>
     <string name="car_lights_send_now_description">Ipadala ulit ang mga kasalukuyang kulay ng tema</string>
-    <string name="linux_audio_legacy_fallback">Gumagamit ang Metrolist ng PipeWire para sa audio sa Linux. Hindi available ang PipeWire kaya ginagamit ang dating audio output sa pagpapatugtog. Maaaring patuloy na makinig ang mga gumagamit ng PulseAudio o lumipat sa PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Gumagamit ang Meld ng PipeWire para sa audio sa Linux. Hindi available ang PipeWire kaya ginagamit ang dating audio output sa pagpapatugtog. Maaaring patuloy na makinig ang mga gumagamit ng PulseAudio o lumipat sa PipeWire.</string>
     <plurals name="import_playlists_notice">
         <item quantity="one">Ini-import ang %1$s mula sa %2$d na playlist. Magpapatuloy ang pag-import sa background at aabisuhan ka kapag tapos na.</item>
         <item quantity="other">Ini-import ang %1$s mula sa %2$d na playlist. Magpapatuloy ang pag-import sa background at aabisuhan ka kapag tapos na.</item>

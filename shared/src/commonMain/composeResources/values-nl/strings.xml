@@ -305,7 +305,6 @@
     <string name="appearance_theme">Thema</string>
     <string name="appearance_style">Stijl</string>
     <string name="appearance_app_icon">App-pictogram</string>
-    <string name="appearance_app_icon_credit">Alternatieve pictogrammen van Kayé (@thy_k) en Tenzor (@tenzor_kaelith)</string>
     <string name="material_you_description">Gebruik een gegenereerd Material You-kleurenschema</string>
     <string name="song_artwork_colors">Kleuren van de hoes</string>
     <string name="song_artwork_colors_description">Gebruik de kleuren van de hoes van het huidige nummer als appkleuren als er een hoes beschikbaar is</string>
@@ -316,8 +315,6 @@
     <string name="theme_palette_fruit_salad">Fruitsalade</string>
     <string name="theme_palette_monochrome">Monochroom</string>
     <string name="theme_palette_neutral">Neutraal</string>
-    <string name="app_icon_original">Origineel</string>
-    <string name="app_icon_static">Statisch</string>
     <string name="app_font_choose">Lettertypebestand kiezen</string>
     <string name="app_font_picker_desc">Selecteer een TTF- of OTF-bestand. Meld kopieert het naar de eigen appopslag.</string>
     <string name="app_font_system">Systeemstandaard</string>
@@ -1356,7 +1353,7 @@
     <string name="restore_error_unknown">Er zijn geen verdere details beschikbaar.</string>
     <string name="system_equalizer_unavailable">De systeemequalizer is niet beschikbaar. Start het afspelen op dit apparaat en controleer of er een equalizer-app is geïnstalleerd.</string>
     <string name="updates_installing_description">Update downloaden en installeren</string>
-    <string name="updates_channel_description">Meldingen over nieuwe versies van Metrolist</string>
+    <string name="updates_channel_description">Meldingen over nieuwe versies van Meld</string>
     <string name="playlist_imports_title">Afspeellijsten importeren</string>
     <string name="import_error_details_summary">Kan %1$d nummers niet laden of koppelen:</string>
     <string name="ai_setup_privacy_hint">Je gegevensbeleid bij OpenRouter sluit de eindpunten van dit model uit. Controleer de opties voor gratis modellen en aanbieders in de privacyinstellingen van OpenRouter en probeer het opnieuw.</string>
@@ -1440,7 +1437,7 @@
     <string name="follow_agent_positioning_hints">Aanwijzingen voor de positie van de zanger volgen</string>
     <string name="menu_download">Downloaden</string>
     <string name="podcast">Podcast</string>
-    <string name="restoring_backup">Je back-up wordt teruggezet…\nMetrolist start automatisch opnieuw.</string>
+    <string name="restoring_backup">Je back-up wordt teruggezet…\nMeld start automatisch opnieuw.</string>
     <string name="settings_library_grid_columns">Aantal kolommen in het bibliotheekraster</string>
     <string name="settings_home_sections_description">Kies welke onderdelen op de startpagina verschijnen</string>
     <string name="import_provider_spotify_desc">Koppel je account of plak een Spotify-link</string>
@@ -1500,7 +1497,7 @@
     <string name="listen_together_guest_choice_title">Samen Luisteren</string>
     <string name="updates_notifications">Updatemeldingen</string>
     <string name="csv_first_row_header">Eerste rij bevat kolomkoppen</string>
-    <string name="backup_picker_title">Metrolist-back-up terugzetten</string>
+    <string name="backup_picker_title">Meld-back-up terugzetten</string>
     <string name="device_connect_device_type_desktop">Desktop</string>
     <string name="ai_translation_new_desc">Nieuwe vertaling maken</string>
     <string name="scrobble_now_playing">Updates over wat je nu afspeelt</string>
@@ -1562,7 +1559,7 @@
     <string name="device_connect_direct_address">IP-adres en poort</string>
     <string name="listen_together_how_it_works_bullets">• Maak een kamer aan om host te worden\n• Deel je kamercode met vrienden\n• Gasten kunnen met de kamercode deelnemen\n• Alleen de host kan het afspelen bedienen</string>
     <string name="density_very_compact">Zeer compact (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Als je het venster sluit, wordt Metrolist geminimaliseerd naar het systeemvak</string>
+    <string name="desktop_minimize_to_tray_desc">Als je het venster sluit, wordt Meld geminimaliseerd naar het systeemvak</string>
     <string name="learn_more">Meer informatie</string>
     <string name="lastfm_login_session_invalid">Ongeldig antwoord op sessieverzoek</string>
     <string name="slider_track_thickness">Dikte van schuifregelaar</string>
@@ -1575,7 +1572,7 @@
     <string name="menu_pause">Pauzeren</string>
     <string name="updates_auto_check">Automatisch controleren op updates</string>
     <string name="lastfm_invalid_credentials">Ongeldige gebruikersnaam of ongeldig wachtwoord. Controleer je Last.fm-inloggegevens.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Klik met de linkermuisknop op het pictogram in het systeemvak om het Metrolist-venster te openen of te sluiten</string>
+    <string name="desktop_tray_toggle_on_click_desc">Klik met de linkermuisknop op het pictogram in het systeemvak om het Meld-venster te openen of te sluiten</string>
     <string name="update_downloading_manager">Updatebeheer downloaden</string>
     <string name="liked_songs_subtitle">Je favoriete nummers</string>
     <string name="tray_pause">Pauzeren</string>
@@ -1601,7 +1598,7 @@
     <string name="top_playlist_empty_hint">Speel muziek af om je top 100 samen te stellen.</string>
     <string name="import_tidal_session_sign_in">Meld je in het venster hierboven aan met je Tidal-account om door te gaan.</string>
     <string name="settings_queue_description">Wachtrij herstellen, shuffle en automatische downloads</string>
-    <string name="updates_version">Metrolist-versie</string>
+    <string name="updates_version">Meld-versie</string>
     <string name="close_fullscreen_player">Schermvullende speler sluiten</string>
     <string name="shortcut_previous_track">Vorig nummer</string>
     <string name="lyrics_offset_earlier">%1$d ms eerder</string>
@@ -1732,7 +1729,7 @@
     <string name="audio_track_playback_params_description">Gebruik AudioTrack van Android voor de afspeelsnelheid. Bij wijzigingen in de toonhoogte schakelt de app automatisch over op softwarematige verwerking. Start de app opnieuw om deze instelling toe te passen.</string>
     <string name="lyrics_plus_lighter">Plus-lighter</string>
     <string name="add_to_top_of_queue">Bovenaan je wachtrij toevoegen</string>
-    <string name="discord_continue_in_browser">Ga in je browser verder met aanmelden bij Discord. Ga daarna terug naar Metrolist.</string>
+    <string name="discord_continue_in_browser">Ga in je browser verder met aanmelden bij Discord. Ga daarna terug naar Meld.</string>
     <string name="device_connect_pair_code_message">Controleer of deze code overeenkomt met de code op %1$s en keur de koppeling op beide apparaten goed.</string>
     <string name="start">Starten</string>
     <string name="playback_unable_to_play_queued_track">Kan dit nummer in de wachtrij niet afspelen.</string>
@@ -1772,25 +1769,25 @@
     <string name="restore_backup_confirm">Back-up terugzetten?</string>
     <string name="could_not_open_file_picker">Kan de bestandskiezer niet openen: %1$s</string>
     <string name="ai_provider_group_services">Vertaaldiensten</string>
-    <string name="tray_quit_metrolist">Metrolist afsluiten</string>
+    <string name="tray_quit_metrolist">Meld afsluiten</string>
     <string name="device_connect_pair_same_account_message">%1$s gebruikt hetzelfde account. Dit apparaat goedkeuren?</string>
     <string name="listen_together_end_session">Sessie beëindigen</string>
     <string name="artist_monthly_audience">Maandelijks publiek</string>
     <string name="playback_error_unknown">Onbekende afspeelfout.</string>
     <string name="lyrics_romanization_larger_text_description">Kies welke tekst groter wordt weergegeven als zowel de songtekst als de romanisatie zichtbaar is.</string>
-    <string name="equalizer_usage_warning">Het Metrolist-team aanvaardt geen verantwoordelijkheid voor je gebruik van MetroEQ.</string>
+    <string name="equalizer_usage_warning">Het Meld-team aanvaardt geen verantwoordelijkheid voor je gebruik van MetroEQ.</string>
     <string name="no_track_playing">Er wordt niets afgespeeld</string>
     <string name="no_shortcuts_matching">Geen sneltoetsen gevonden voor %1$s</string>
     <string name="device_connect_direct_failed">Kan geen verbinding maken of de koppeling niet voltooien. Controleer het adres, de luisterpoort, de VPN-toegang en de goedkeuring van de koppeling en probeer het opnieuw.</string>
     <string name="shortcuts_navigation_interface">Navigatie en interface</string>
     <string name="choose_cover_image">Afbeelding kiezen</string>
     <string name="settings_floating_search_description">Open de zoekfunctie in een zwevend Spotlight-venster</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Klik met de rechtermuisknop op het pictogram in het systeemvak om het Metrolist-venster te openen of te sluiten</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Klik met de rechtermuisknop op het pictogram in het systeemvak om het Meld-venster te openen of te sluiten</string>
     <string name="device_connect_beta">Bèta</string>
     <string name="ai_test_connection">Verbinding testen</string>
     <string name="listen_together_log_server_error">Serverfout</string>
     <string name="clearing_signin_session">Onvoltooide aanmeldsessie wissen…</string>
-    <string name="menu_about_metrolist">Over Metrolist</string>
+    <string name="menu_about_metrolist">Over Meld</string>
     <string name="about_play_favorite_song">Wil je het favoriete nummer van deze persoon afspelen?</string>
     <string name="playback_error_unable_to_play_link">Kan de gevraagde link niet afspelen.</string>
     <string name="playback_speed">Afspeelsnelheid</string>
@@ -1845,7 +1842,7 @@
     <string name="device_connect_offline">Offline</string>
     <string name="leave">Verlaten</string>
     <string name="menu_paste">Plakken</string>
-    <string name="restore_database_incompatible">Deze back-up gebruikt databaseversie %1$d. Deze app ondersteunt maximaal versie %2$d. Werk Metrolist bij en probeer het opnieuw.</string>
+    <string name="restore_database_incompatible">Deze back-up gebruikt databaseversie %1$d. Deze app ondersteunt maximaal versie %2$d. Werk Meld bij en probeer het opnieuw.</string>
     <string name="move_to_bottom">Helemaal naar beneden verplaatsen</string>
     <string name="menu_switch_account">Van account wisselen…</string>
     <string name="technical_information">Technische informatie</string>
@@ -1875,7 +1872,7 @@
     <string name="playback_error_explicit_sign_in">Meld je aan bij YouTube Music om dit expliciete nummer af te spelen.</string>
     <string name="lyrics_editor_save_error">Kan je songtekst niet opslaan. Probeer het opnieuw voordat je de editor verlaat.</string>
     <string name="no_provider_results_found">Geen resultaten gevonden bij de aanbieders</string>
-    <string name="updates_available_title">Metrolist %1$s is beschikbaar</string>
+    <string name="updates_available_title">Meld %1$s is beschikbaar</string>
     <string name="device_connect_default_device_description">Start het afspelen op dit gekoppelde apparaat als het verbonden is. Kies Geen om de standaardkeuze te wissen.</string>
     <string name="import_deezer_selected_count">%1$d geselecteerd</string>
     <string name="token_login_saving">Token verifiëren…</string>
@@ -1898,7 +1895,7 @@
     <string name="density_slightly_large">Iets groter (115%)</string>
     <string name="ai_setup_browser_failed">Kan de browser niet openen. Probeer het opnieuw.</string>
     <string name="ai_setup_verify_description">Als je op Klaar tikt, wordt een kort voorbeeld naar het gekozen gratis model gestuurd. De vertaalfunctie wordt pas ingeschakeld als de test slaagt.</string>
-    <string name="account_keyring_required">Metrolist heeft toegang tot de sleutelbos van je systeem nodig om je account te herstellen. Ontgrendel de sleutelbos. Metrolist probeert het automatisch opnieuw.</string>
+    <string name="account_keyring_required">Meld heeft toegang tot de sleutelbos van je systeem nodig om je account te herstellen. Ontgrendel de sleutelbos. Meld probeert het automatisch opnieuw.</string>
     <string name="ai_provider_group_custom">Aangepaste eindpunten</string>
     <string name="menu_repeat">Herhalen</string>
     <string name="updates_changelog_preview">Wat is er nieuw?</string>
@@ -1919,7 +1916,7 @@
     <string name="privacy_policy">Lees ons privacybeleid</string>
     <string name="import_error_no_tracks_recognized">Geen nummers herkend in de opgegeven tekst of link</string>
     <string name="no_bio_title">Geen biografie beschikbaar</string>
-    <string name="account_linux_keyring_required">Metrolist heeft een systeemsleutelbos nodig om je account te herstellen. Installeer libsecret-tools of het pakket van je distributie dat secret-tool bevat. Zorg dat je sleutelbos actief en ontgrendeld is. Metrolist probeert het automatisch opnieuw.</string>
+    <string name="account_linux_keyring_required">Meld heeft een systeemsleutelbos nodig om je account te herstellen. Installeer libsecret-tools of het pakket van je distributie dat secret-tool bevat. Zorg dat je sleutelbos actief en ontgrendeld is. Meld probeert het automatisch opnieuw.</string>
     <string name="widget_recognizer_name">Muziekherkenner</string>
     <string name="device_connect_name_label">Apparaatnaam</string>
     <string name="compact_rounded">Compact en afgerond</string>
@@ -1927,7 +1924,7 @@
     <string name="apple_music_sign_in">Aanmelden bij Apple Music</string>
     <string name="listen_together_entry_subtitle">Luister in realtime met vrienden naar muziek.</string>
     <string name="statistics_choose_dates">Datums kiezen</string>
-    <string name="updates_notification_title">Metrolist %1$s staat klaar</string>
+    <string name="updates_notification_title">Meld %1$s staat klaar</string>
     <string name="csv_mapping_title">CSV-kolommen koppelen</string>
     <string name="reconnect">Opnieuw verbinden</string>
     <string name="select_download_directory">Downloadmap selecteren</string>
@@ -1985,7 +1982,7 @@
     <string name="ai_setup_view_limits">Huidige limieten bekijken</string>
     <string name="lyrics_romanization_syllable_description">Toon de romanisatie onder elk woord bij per woord gesynchroniseerde songteksten (zoals in Apple Music)</string>
     <string name="listen_together_username_required">Gebruikersnaam is verplicht</string>
-    <string name="restore_replaces_data">Dit vervangt je huidige instellingen, inloggegevens, accounts en bibliotheekgegevens. Metrolist start automatisch opnieuw.</string>
+    <string name="restore_replaces_data">Dit vervangt je huidige instellingen, inloggegevens, accounts en bibliotheekgegevens. Meld start automatisch opnieuw.</string>
     <string name="settings_disable_wayland_fix_description">Schakel automatische schaaldetectie voor Wayland-sessies uit. Opnieuw starten vereist.</string>
     <string name="auto_playlist_downloaded_title">Gedownload</string>
     <string name="updates_share_app">App delen</string>
@@ -2027,7 +2024,7 @@
     <string name="menu_enter_full_screen">Volledig scherm openen</string>
     <string name="lyrics_editor_shift_all_later">Alle regels 0,5 s later tonen</string>
     <string name="adjust_audio_equalizer">Audio-equalizer aanpassen</string>
-    <string name="updates_no_updates">Metrolist is up-to-date</string>
+    <string name="updates_no_updates">Meld is up-to-date</string>
     <string name="allow_song_to_be_liked_again">Toestaan dat dit nummer weer geliket wordt</string>
     <string name="menu_seek_backward">Terugspoelen</string>
     <string name="failed_to_export_logs">Exporteren van logboeken mislukt</string>
@@ -2048,7 +2045,7 @@
     <string name="settings_color_hex">Hexadecimale kleurcode</string>
     <string name="menu_shuffle_off">Uit</string>
     <string name="device_connect_account_unresolved">Kan de identiteit van het account niet vaststellen. Meld je opnieuw aan op beide apparaten en selecteer hetzelfde YouTube-kanaal.</string>
-    <string name="ai_setup_account_description">OpenRouter verbindt Metrolist met AI-modellen die songteksten vertalen.</string>
+    <string name="ai_setup_account_description">OpenRouter verbindt Meld met AI-modellen die songteksten vertalen.</string>
     <string name="menu_copy_link">Link kopiëren</string>
     <string name="device_connect_pair_code_accessibility">Koppelingscode: %1$s</string>
     <string name="updates_available_message">Tik op Bijwerken om de update te downloaden en het installatieprogramma van Android te openen.</string>
@@ -2096,7 +2093,7 @@
     <string name="menu_remove_download">Download verwijderen</string>
     <string name="updates_share_apk">APK van de app delen</string>
     <string name="refresh_home">Startpagina vernieuwen</string>
-    <string name="desktop_omarchy_unsupported">Metrolist werkt niet op Omarchy. Gebruik een andere Linux-distributie, Windows 10 of hoger of macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld werkt niet op Omarchy. Gebruik een andere Linux-distributie, Windows 10 of hoger of macOS.</string>
     <string name="ai_setup_rate_hint">Wacht even en probeer het opnieuw of kies een ander gratis model. OpenRouter beperkt het aantal gratis verzoeken per minuut en per dag. Een accountlimiet kan ook voor andere modellen gelden.</string>
     <string name="menu_unlove_song">Uit gelikete nummers verwijderen</string>
     <string name="update_failed">Bijwerken mislukt</string>
@@ -2148,7 +2145,7 @@
     <string name="ai_setup_response_hint">Het model heeft geen bruikbare vertaling teruggestuurd. Probeer het opnieuw of kies een ander gratis model.</string>
     <string name="prefer_word_synced_lyrics">Voorkeur voor per woord gesynchroniseerde songteksten</string>
     <string name="app_version">Appversie</string>
-    <string name="updates_release_notes_title">Wat is er nieuw in Metrolist %1$s?</string>
+    <string name="updates_release_notes_title">Wat is er nieuw in Meld %1$s?</string>
     <string name="playback_error_unknown_resolution">Onbekende fout bij het bepalen van de stream.</string>
     <string name="playback_error_no_playable_stream">Geen afspeelbare audiostream gevonden.</string>
     <string name="playback_error_explicit_signed_in">Je kunt dit expliciete nummer niet afspelen met de huidige YouTube-sessie.</string>
@@ -2159,7 +2156,7 @@
     <string name="lyrics_editor_invalid_timestamp">Ongeldige tijdstempel op regel %1$d. Gebruik [mm:ss.cc]. Je concept blijft bewaard totdat je de fout corrigeert.</string>
     <string name="ai_translation_failed_model">AI-vertaling mislukt: model niet beschikbaar</string>
     <string name="clear_collection_confirm">%1$s wissen?</string>
-    <string name="side_menu_welcome">Welkom bij Metrolist</string>
+    <string name="side_menu_welcome">Welkom bij Meld</string>
     <string name="video_stats_video_codec">Videocodec</string>
     <string name="scrobble_max_delay_description">Maximaal aantal seconden voordat de app automatisch scrobbelt</string>
     <string name="crossfade">Crossfade</string>
@@ -2175,7 +2172,7 @@
     <string name="varispeed">Varispeed</string>
     <string name="recognition_service_temporarily_unavailable">Muziekherkenning is tijdelijk niet beschikbaar</string>
     <string name="menu_add_to_queue">Toevoegen aan wachtrij</string>
-    <string name="updates_status_current">Bijgewerkt naar Metrolist %1$s</string>
+    <string name="updates_status_current">Bijgewerkt naar Meld %1$s</string>
     <string name="suggest_track">Nummer voorstellen</string>
     <string name="uploading_action">Bezig met uploaden</string>
     <string name="genres">Genres</string>
@@ -2221,7 +2218,7 @@
     <string name="settings_more_options">Meer instellingen</string>
     <string name="top_playlist_subtitle">Op basis van je luistergeschiedenis</string>
     <string name="listen_together_host_action">Host</string>
-    <string name="restore_backup_desc">Importeer een Metrolist-back-up van Android of desktop en start opnieuw</string>
+    <string name="restore_backup_desc">Importeer een Meld-back-up van Android of desktop en start opnieuw</string>
     <string name="no_episode_description">Geen beschrijving beschikbaar voor deze aflevering.</string>
     <string name="album_order_original">Albumvolgorde</string>
     <string name="listen_together_enter_code_hint">Vraag je vriend om de code van 8 tekens.</string>
@@ -2304,7 +2301,7 @@
     <string name="enable_landscape_scaling_desc">Pas de schaal van de interface aan voor grotere schermen in liggende stand</string>
     <string name="ai_translation_failed_privacy">AI-vertaling geblokkeerd door privacyinstellingen</string>
     <string name="credits">Met dank aan</string>
-    <string name="create_backup_dialog_title">Metrolist-back-up maken</string>
+    <string name="create_backup_dialog_title">Meld-back-up maken</string>
     <string name="menu_back">Terug</string>
     <string name="settings_artist_icon_source">Bron voor artiestenpictogram</string>
     <string name="menu_view">Beeld</string>
@@ -2328,7 +2325,7 @@
     <string name="wavy">Golvend</string>
     <string name="share_lyrics">Liedtekst delen</string>
     <string name="tap_to_recognize">Tik om te herkennen</string>
-    <string name="play_on_app">Afspelen in Metrolist</string>
+    <string name="play_on_app">Afspelen in Meld</string>
     <string name="seek_seconds_addup">Steeds verder spoelen</string>
     <string name="lyrics">Liedtekst</string>
     <string name="player_background_style">Achtergrond</string>
@@ -2368,7 +2365,7 @@
     <string name="clipboard_copy_failed">Kan niet naar het klembord kopiëren</string>
     <string name="lyrics_capability_line_syllable_unsynced">Regel, lettergreep en ongesynchroniseerd</string>
     <string name="lyrics_capability_unsynced">Ongesynchroniseerd</string>
-    <string name="playlist_cover_local">Alleen in Metrolist</string>
+    <string name="playlist_cover_local">Alleen in Meld</string>
     <string name="playlist_cover_local_description">Wijzig de coverafbeelding op dit apparaat zonder YouTube Music te wijzigen.</string>
     <string name="playlist_cover_youtube">Synchroniseer met YouTube Music</string>
     <string name="edit_playlist_cover_note">Om de hoes van een afspeellijst met YouTube Music te synchroniseren, heb je een Google-account nodig dat met een telefoonnummer is geverifieerd.</string>
@@ -2550,7 +2547,7 @@
     <string name="voice_search_unavailable">Gesproken zoekopdrachten zijn niet beschikbaar op dit apparaat.</string>
     <string name="spotify_sign_in">Aanmelden bij Spotify</string>
     <string name="spotify_sign_in_again">Opnieuw aanmelden</string>
-    <string name="spotify_choose_playlists_supporting">Selecteer de afspeellijsten die je in Metrolist wilt importeren.</string>
+    <string name="spotify_choose_playlists_supporting">Selecteer de afspeellijsten die je in Meld wilt importeren.</string>
     <plurals name="spotify_selected_playlist_count">
         <item quantity="one">%1$d afspeellijst geselecteerd</item>
         <item quantity="other">%1$d afspeellijsten geselecteerd</item>
@@ -2565,7 +2562,7 @@
     <string name="automatic_backup_daily">Dagelijks</string>
     <string name="automatic_backup_weekly">Wekelijks</string>
     <string name="automatic_backup_monthly">Maandelijks</string>
-    <string name="automatic_backup_location">Back-ups blijven op dit apparaat. Mobiele besturingssystemen kunnen ze uitstellen. Op de desktop worden back-ups gemaakt terwijl Metrolist geopend is.</string>
+    <string name="automatic_backup_location">Back-ups blijven op dit apparaat. Mobiele besturingssystemen kunnen ze uitstellen. Op de desktop worden back-ups gemaakt terwijl Meld geopend is.</string>
     <string name="automatic_backup_restore">Automatische back-up terugzetten</string>
     <string name="automatic_backup_restore_empty">Er zijn geen automatische back-ups beschikbaar.</string>
     <string name="automatic_backup_restore_desc">Kies een opgeslagen automatische back-up om terug te zetten.</string>
@@ -2636,11 +2633,11 @@
     <string name="monochrome_player_controls_description">Gebruik witte knoppen in de donkere modus en zwarte knoppen in de lichte modus in plaats van de themakleuren</string>
     <string name="player_actions_at_bottom">Speleracties onderaan</string>
     <string name="player_actions_at_bottom_description">Verplaats inklappen, casten en video naar de onderste knoppen, binnen duimbereik</string>
-    <string name="updates_installing_prompt_description">Bevestig de update als het systeem daarom vraagt. Metrolist sluit even terwijl Android de update installeert.</string>
+    <string name="updates_installing_prompt_description">Bevestig de update als het systeem daarom vraagt. Meld sluit even terwijl Android de update installeert.</string>
     <string name="updates_install_prompt_notification_title">Update klaar voor installatie</string>
     <string name="updates_install_prompt_notification_text">Tik om de update in Android te bevestigen</string>
     <string name="updates_install_failed_title">Kan de update niet installeren</string>
-    <string name="updates_install_failed_notification_title">Bijwerken van Metrolist mislukt</string>
+    <string name="updates_install_failed_notification_title">Bijwerken van Meld mislukt</string>
     <string name="updates_install_failed_notification_text">Tik om de details van de update te bekijken en het opnieuw te proberen</string>
     <string name="updates_install_status_blocked">Het systeem of de beveiligingsinstellingen van het apparaat hebben de installatie geblokkeerd.</string>
     <string name="updates_install_status_conflict">Het gedownloade pakket conflicteert met de geïnstalleerde app.</string>
@@ -2705,7 +2702,7 @@
     <string name="account_logout_message">Je wordt op dit apparaat afgemeld bij je YouTube Music-account. Gedownloade en lokale inhoud blijft beschikbaar.</string>
     <string name="account_downloading_nightly_update">Nightly-update downloaden</string>
     <string name="account_nightly_update_available">Nieuwe nightly-versie beschikbaar</string>
-    <string name="webview_runtime_unavailable">Kan de ingebouwde browser niet starten. Installeer of herstel Microsoft Edge WebView2 Runtime en start Metrolist opnieuw.</string>
+    <string name="webview_runtime_unavailable">Kan de ingebouwde browser niet starten. Installeer of herstel Microsoft Edge WebView2 Runtime en start Meld opnieuw.</string>
     <string name="settings_seconds_value">%1$d seconden</string>
     <string name="offset_ms">%1$d ms</string>
     <plurals name="remove_songs_from_device_confirm">
@@ -2811,7 +2808,7 @@
     <string name="discord_preview_edit_hint">Tik op een regel in het voorbeeld om die te bewerken</string>
     <string name="discord_time_left">Nog %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Je drukte op afspelen.</string>
     <string name="wrapped_time_heading">Goed bestede tijd</string>
@@ -2849,8 +2846,8 @@
     <string name="car_lights_enable">Autoverlichting inschakelen</string>
     <string name="car_lights_enable_description">Stuur themakleuren via Bluetooth naar je autoverlichting</string>
     <string name="car_lights_auto_connect">Automatisch verbinden</string>
-    <string name="car_lights_auto_connect_description">Maak verbinding met opgeslagen verlichting binnen bereik zolang Metrolist actief is</string>
-    <string name="car_lights_auto_connect_description_legacy">Maak verbinding als Metrolist geopend is of muziek afspeelt. Android 10 en 11 beperken het zoeken op de achtergrond.</string>
+    <string name="car_lights_auto_connect_description">Maak verbinding met opgeslagen verlichting binnen bereik zolang Meld actief is</string>
+    <string name="car_lights_auto_connect_description_legacy">Maak verbinding als Meld geopend is of muziek afspeelt. Android 10 en 11 beperken het zoeken op de achtergrond.</string>
     <string name="car_lights_zone_all">Lichtkleur</string>
     <string name="car_lights_status">Status</string>
     <string name="car_lights_status_off">Niet verbonden</string>
@@ -2885,5 +2882,5 @@
     <string name="car_lights_vivid_description">Verhoog de verzadiging van bleke themakleuren op leds</string>
     <string name="car_lights_send_now">Kleuren nu versturen</string>
     <string name="car_lights_send_now_description">De huidige themakleuren opnieuw versturen</string>
-    <string name="linux_audio_legacy_fallback">Metrolist gebruikt PipeWire voor audio op Linux. PipeWire is niet beschikbaar, dus het afspelen verloopt via de oude audio-uitgang. Gebruikers van PulseAudio kunnen blijven luisteren of overstappen op PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld gebruikt PipeWire voor audio op Linux. PipeWire is niet beschikbaar, dus het afspelen verloopt via de oude audio-uitgang. Gebruikers van PulseAudio kunnen blijven luisteren of overstappen op PipeWire.</string>
 </resources>

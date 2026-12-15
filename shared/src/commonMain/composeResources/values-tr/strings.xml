@@ -309,7 +309,6 @@
     <string name="appearance_theme">Tema</string>
     <string name="appearance_style">Stil</string>
     <string name="appearance_app_icon">Uygulama simgesi</string>
-    <string name="appearance_app_icon_credit">Kayé (@thy_k) ve Tenzor (@tenzor_kaelith) tarafından yapılan alternatif simgeler</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Oluşturulan dinamik Material renk düzenini kullan</string>
     <string name="song_artwork_colors">Şarkı kapağından renkler</string>
@@ -2626,7 +2625,7 @@
     <string name="automatic_backup_daily">Günlük</string>
     <string name="automatic_backup_weekly">Haftalık</string>
     <string name="automatic_backup_monthly">Aylık</string>
-    <string name="automatic_backup_location">Yedekler bu cihazda kalır. Mobil işletim sistemleri yedeklemeyi erteleyebilir. Masaüstünde yedekleme Metrolist açıkken yapılır.</string>
+    <string name="automatic_backup_location">Yedekler bu cihazda kalır. Mobil işletim sistemleri yedeklemeyi erteleyebilir. Masaüstünde yedekleme Meld açıkken yapılır.</string>
     <string name="automatic_backup_restore">Otomatik alınmış bir yedeği geri yükle</string>
     <string name="automatic_backup_restore_empty">Otomatik yedek bulunamadı.</string>
     <string name="automatic_backup_restore_desc">Geri yüklemek için kayıtlı bir otomatik yedek seçin.</string>
@@ -2676,7 +2675,7 @@
     <string name="spotify_import_create_new_local_playlist">Yerelde yeni bir oynatma listesi oluştur</string>
     <string name="switch_to_video">Videoya geç</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
-    <string name="playlist_cover_local">Sadece Metrolist'te</string>
+    <string name="playlist_cover_local">Sadece Meld'te</string>
     <string name="view_artists">Sanatçıları görüntüle</string>
     <string name="playlist_cover_local_description">YouTube Music'teki kapağı değiştirmeden yalnızca bu cihazdaki çalma listesi kapağını değiştirin.</string>
     <string name="playlist_cover_youtube">YouTube Music ile eşitle</string>
@@ -2737,11 +2736,11 @@
     <string name="teal_app_password">Uygulama parolası</string>
     <string name="teal_public_notice">teal.fm dinlediklerinizi hesabınıza kaydeder. Bu kayıtları herkes görebilir.</string>
     <string name="teal_invalid_credentials">Kullanıcı adınızı ve uygulama parolanızı kontrol edin</string>
-    <string name="updates_installing_prompt_description">Sistem onay isterse güncellemeyi onaylayın. Android güncellemeyi yüklerken Metrolist kısa süreliğine kapanacak.</string>
+    <string name="updates_installing_prompt_description">Sistem onay isterse güncellemeyi onaylayın. Android güncellemeyi yüklerken Meld kısa süreliğine kapanacak.</string>
     <string name="updates_install_prompt_notification_title">Güncelleme yüklenmeye hazır</string>
     <string name="updates_install_prompt_notification_text">Android'in güncelleme istemini onaylamak için dokunun</string>
     <string name="updates_install_failed_title">Güncelleme yüklenemedi</string>
-    <string name="updates_install_failed_notification_title">Metrolist güncellemesi başarısız oldu</string>
+    <string name="updates_install_failed_notification_title">Meld güncellemesi başarısız oldu</string>
     <string name="updates_install_failed_notification_text">Güncelleme ayrıntılarını görmek ve tekrar denemek için dokunun</string>
     <string name="updates_install_status_blocked">Sistem veya cihazın güvenlik ayarları yüklemeyi engelledi.</string>
     <string name="updates_install_status_conflict">İndirilen paket, yüklü uygulamayla çakışıyor.</string>
@@ -2781,7 +2780,7 @@
     <string name="account_logout_message">Bu cihazdaki YouTube Music oturumunuz kapatılacak. İndirilen ve yerel içeriklere erişmeye devam edebileceksiniz.</string>
     <string name="account_downloading_nightly_update">Deneysel güncelleme indiriliyor</string>
     <string name="account_nightly_update_available">Yeni deneysel sürüm mevcut</string>
-    <string name="webview_runtime_unavailable">Yerleşik tarayıcı başlatılamadı. Microsoft Edge WebView2 Runtime'ı yükleyin veya onarın, ardından Metrolist'i yeniden başlatın.</string>
+    <string name="webview_runtime_unavailable">Yerleşik tarayıcı başlatılamadı. Microsoft Edge WebView2 Runtime'ı yükleyin veya onarın, ardından Meld'i yeniden başlatın.</string>
     <string name="go_forward">İleri git</string>
     <string name="pin_miniplayer_on_hyprland">Mini oynatıcıyı tüm çalışma alanlarında görünür tut</string>
     <string name="pin_miniplayer_on_hyprland_description">Mini oynatıcıyı bir sonraki açışınızda kayan pencereyi Hyprland'de sabitleyin</string>
@@ -2825,7 +2824,7 @@
     <string name="discord_preview_edit_hint">Düzenlemek için önizlemede bir satıra dokunun</string>
     <string name="discord_time_left">%1$s kaldı</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Oynat tuşuna bastınız.</string>
     <string name="wrapped_time_heading">Ne güzel geçti zaman</string>
@@ -2864,8 +2863,8 @@
     <string name="car_lights_enable">Araç aydınlatmasını etkinleştir</string>
     <string name="car_lights_enable_description">Tema renklerini Bluetooth üzerinden aracınızın ışıklarına gönderin</string>
     <string name="car_lights_auto_connect">Otomatik bağlan</string>
-    <string name="car_lights_auto_connect_description">Metrolist çalışırken kapsama alanındaki kayıtlı ışıklara bağlan</string>
-    <string name="car_lights_auto_connect_description_legacy">Metrolist açıkken veya müzik çalarken bağlan. Android 10 ve 11 arka planda taramayı sınırlar.</string>
+    <string name="car_lights_auto_connect_description">Meld çalışırken kapsama alanındaki kayıtlı ışıklara bağlan</string>
+    <string name="car_lights_auto_connect_description_legacy">Meld açıkken veya müzik çalarken bağlan. Android 10 ve 11 arka planda taramayı sınırlar.</string>
     <string name="car_lights_zone_all">Işık rengi</string>
     <string name="car_lights_status">Durum</string>
     <string name="car_lights_status_off">Bağlı değil</string>
@@ -2900,5 +2899,5 @@
     <string name="car_lights_vivid_description">Soluk tema renklerinin LED'lerdeki doygunluğunu artır</string>
     <string name="car_lights_send_now">Renkleri şimdi gönder</string>
     <string name="car_lights_send_now_description">Geçerli tema renklerini tekrar gönder</string>
-    <string name="linux_audio_legacy_fallback">Metrolist, Linux'ta ses için PipeWire kullanır. PipeWire kullanılamadığı için müzik eski ses çıkışından çalınıyor. PulseAudio kullanıcıları dinlemeye devam edebilir veya PipeWire'a geçebilir.</string>
+    <string name="linux_audio_legacy_fallback">Meld, Linux'ta ses için PipeWire kullanır. PipeWire kullanılamadığı için müzik eski ses çıkışından çalınıyor. PulseAudio kullanıcıları dinlemeye devam edebilir veya PipeWire'a geçebilir.</string>
 </resources>

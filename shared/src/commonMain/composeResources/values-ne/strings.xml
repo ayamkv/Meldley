@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub प्रोफाइल खोल्नुहोस्</string>
     <string name="sponsor_developer">विकासकर्तालाई प्रायोजन गर्नुहोस्</string>
     <string name="credits_license_name">लाइसेन्स</string>
-    <string name="credits_license_desc">Metrolist ले GPL-3.0 अन्तर्गत लाइसेन्स पाएको छ</string>
+    <string name="credits_license_desc">Meld ले GPL-3.0 अन्तर्गत लाइसेन्स पाएको छ</string>
     <string name="devmode_already_active" translatable="true">डेभलपर मोड पहिले नै सक्रिय छ</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Meld सुन्नुहोस्</string>
@@ -305,7 +305,6 @@
     <string name="appearance_theme">थीम</string>
     <string name="appearance_style">स्टाइल</string>
     <string name="appearance_app_icon">एप आइकन</string>
-    <string name="appearance_app_icon_credit">वैकल्पिक आइकनहरू Kayé (@thy_k) र Tenzor (@tenzor_kaelith) ले बनाउनुभएको हो</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">उत्पन्न गरिएको Material रंग योजना प्रयोग गर्नुहोस्</string>
     <string name="song_artwork_colors">गीतको आर्टवर्कबाट रङ्गहरू</string>
@@ -466,7 +465,7 @@
     <string name="backup_restore_busy">काम भइरहेको छ…</string>
     <string name="backup_sensitive_title">संवेदनशील ब्याकअप</string>
     <string name="backup_sensitive_message">ब्याकअपमा तपाईंका API कुञ्जीहरू, खाता प्रमाणहरू, प्रमाणीकरण कुकीहरू, सेसन टोकनहरू र अन्य संवेदनशील जानकारीहरू समावेश हुन्छन्। यो फाइल भएको जोसुकैले पनि तपाईंका खाताहरूमा पहुँच गर्न सक्नेछ। यसलाई सुरक्षित रूपमा भण्डारण गर्नुहोस् र कहिल्यै शेयर नगर्नुहोस्।</string>
-    <string name="restore_in_progress">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMetrolist स्वतः पुनः सुरु हुनेछ।</string>
+    <string name="restore_in_progress">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMeld स्वतः पुनः सुरु हुनेछ।</string>
     <string name="scrobble_tap_to_disconnect">विच्छेद गर्न थिच्नुहोस्</string>
     <string name="scrobble_enable">स्क्रोबलिङ</string>
     <string name="scrobble_now_playing">अहिले बजिरहेको ट्र्याकका अपडेटहरू</string>
@@ -583,7 +582,7 @@
     <string name="updates_digest_failed">डाउनलोड गरिएको अपडेट GitHub को checksum सँग मेल खाएन।</string>
     <string name="updates_installer_failed">Android को प्याकेज इन्स्टलर उपलब्ध छैन वा यो डिभाइसमा एप इन्स्टलेशन प्रतिबन्धित छ।</string>
     <string name="updates_release_unavailable">यस रिलिजमा उपयुक्त APK समावेश छैन।</string>
-    <string name="updates_release_notes_title">Metrolist %1$s मा के नयाँ छ</string>
+    <string name="updates_release_notes_title">Meld %1$s मा के नयाँ छ</string>
     <string name="device_connect_title">डिभाइस कनेक्ट</string>
     <string name="device_connect_beta">बिटा</string>
     <string name="device_connect_enable">सक्रिय गर्नुहोस्</string>
@@ -1347,7 +1346,7 @@
     <string name="menu_download">डाउनलोड गर्नुहोस्</string>
     <string name="podcast">पोडकास्ट</string>
     <string name="play_next_desc">आफ्नो क्युको सुरुमा थप्नुहोस्</string>
-    <string name="restoring_backup">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMetrolist स्वतः पुनः सुरु हुनेछ।</string>
+    <string name="restoring_backup">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMeld स्वतः पुनः सुरु हुनेछ।</string>
     <string name="settings_library_grid_columns">लाइब्रेरी ग्रिडका स्तम्भहरू</string>
     <string name="spotify_import_alert_title">Spotify बाट आयात</string>
     <string name="ai_provider">प्रदायक</string>
@@ -1425,7 +1424,7 @@
     <string name="listen_together">सँगै सुन्नुहोस्</string>
     <string name="restore_hidden_item_title">फेरि देखाउने हो?</string>
     <string name="csv_first_row_header">पहिलो पङ्क्तिमा शीर्षकहरू छन्</string>
-    <string name="backup_picker_title">Metrolist ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
+    <string name="backup_picker_title">Meld ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="downloading">डाउनलोड हुँदै</string>
     <string name="unavailable">उपलब्ध छैन</string>
     <string name="blocked_songs_desc">तपाईंले मन नपराएका वा अवरुद्ध गरेका गीतहरू फिर्ता ल्याउनुहोस्</string>
@@ -1492,7 +1491,7 @@
     <string name="could_not_load_info">कलाकारको जानकारी लोड गर्न सकिएन</string>
     <string name="device_connect_direct_address">IP ठेगाना र पोर्ट</string>
     <string name="density_very_compact">धेरै सानो (६५%)</string>
-    <string name="desktop_minimize_to_tray_desc">विन्डो बन्द गर्दा Metrolist ट्रेमा खुम्चिन्छ</string>
+    <string name="desktop_minimize_to_tray_desc">विन्डो बन्द गर्दा Meld ट्रेमा खुम्चिन्छ</string>
     <string name="learn_more">थप जान्नुहोस्</string>
     <string name="lastfm_login_session_invalid">सत्रको प्रतिक्रिया अमान्य छ</string>
     <string name="account_user_icon">प्रयोगकर्ता</string>
@@ -1504,7 +1503,7 @@
     <string name="listenbrainz_connect_failed">जडान असफल भयो</string>
     <string name="menu_pause">रोक्नुहोस्</string>
     <string name="lastfm_invalid_credentials">प्रयोगकर्ता नाम वा पासवर्ड मिलेन। आफ्नो Last.fm लग इन विवरण जाँच्नुहोस्।</string>
-    <string name="desktop_tray_toggle_on_click_desc">ट्रेको आइकनमा बायाँ क्लिक गर्दा Metrolist को विन्डो खुल्छ वा बन्द हुन्छ</string>
+    <string name="desktop_tray_toggle_on_click_desc">ट्रेको आइकनमा बायाँ क्लिक गर्दा Meld को विन्डो खुल्छ वा बन्द हुन्छ</string>
     <string name="update_downloading_manager">अपडेट म्यानेजर डाउनलोड गर्दै</string>
     <string name="liked_songs_subtitle">तपाईंका मनपर्ने गीतहरू</string>
     <string name="tray_pause">रोक्नुहोस्</string>
@@ -1639,7 +1638,7 @@
     <string name="import_notification_partial">“%2$s” मा %1$d वटा गीत आयात गरियो (%3$d वटा भेटिएनन्)</string>
     <string name="big">ठूलो</string>
     <string name="video_stats_mv_source">म्युजिक भिडियोको स्रोत</string>
-    <string name="tap_to_play">Metrolist खोल्न ट्याप गर्नुहोस्</string>
+    <string name="tap_to_play">Meld खोल्न ट्याप गर्नुहोस्</string>
     <string name="audio_boost">प्रिअ्याम्प</string>
     <string name="ai_setup_daily_hint">भोलि प्रयास गर्नुहोस् वा निःशुल्क अनुरोधको दैनिक सीमा बढाउन OpenRouter मा क्रेडिट थप्नुहोस्। मोडेल फेर्दा पनि यो सीमा लागू हुन्छ।</string>
     <string name="statistics_calendar_mode">पात्रो</string>
@@ -1683,16 +1682,16 @@
     <string name="menu_window">विन्डो</string>
     <string name="ai_model_api_key_needed">मोडेल सूची लोड गर्न API कुञ्जी थप्नुहोस्</string>
     <string name="updates_share_apk_error">शेयर गर्न एपको APK तयार पार्न सकिएन।</string>
-    <string name="settings_supported_links_overview">कुन YouTube लिङ्क Metrolist मा खोल्ने हो छान्नुहोस्</string>
+    <string name="settings_supported_links_overview">कुन YouTube लिङ्क Meld मा खोल्ने हो छान्नुहोस्</string>
     <string name="recognition_match_found">मिल्ने गीत भेटियो</string>
-    <string name="settings_check_releases_summary">GitHub मा Metrolist को नयाँ संस्करण खोज्नुहोस्</string>
+    <string name="settings_check_releases_summary">GitHub मा Meld को नयाँ संस्करण खोज्नुहोस्</string>
     <string name="density_large">ठूलो (१२५%)</string>
     <string name="skip_silence_desc">गीतका मौन भागहरू छिटो अगाडि बढाउनुहोस्</string>
     <string name="audio_track_playback_params_description">प्लेब्याक गतिका लागि Android को AudioTrack प्रयोग गर्नुहोस्। स्वरको उचाइ बदल्दा एपले स्वतः सफ्टवेयरबाट प्रशोधन गर्छ। यो सेटिङ लागू गर्न एप पुनः सुरु गर्नुपर्छ।</string>
     <string name="remove_from_saved_episodes">सेभ गरिएका एपिसोडहरूबाट हटाउनुहोस्</string>
     <string name="settings_layouts">लेआउटहरू</string>
     <string name="add_to_top_of_queue">आफ्नो क्युको सुरुमा थप्नुहोस्</string>
-    <string name="discord_continue_in_browser">ब्राउजरमा Discord को लग इन प्रक्रिया जारी राख्नुहोस्। सकिएपछि Metrolist मा फर्कनुहोस्।</string>
+    <string name="discord_continue_in_browser">ब्राउजरमा Discord को लग इन प्रक्रिया जारी राख्नुहोस्। सकिएपछि Meld मा फर्कनुहोस्।</string>
     <string name="settings_app_layout_summary">विन्डोमा सामग्री र प्लेयरले कसरी ठाउँ बाँड्ने हो छान्नुहोस्</string>
     <string name="enable_song_cache_desc">बजाउँदा गीतहरू स्वतः क्यास गर्नुहोस्</string>
     <string name="start">सुरु गर्नुहोस्</string>
@@ -1741,12 +1740,12 @@
     <string name="ai_provider_group_services">अनुवाद सेवाहरू</string>
     <string name="page_load_failed_with_error">पृष्ठ लोड गर्न सकिएन: %1$s</string>
     <string name="song_already_in_playlist">%1$s यो प्लेलिस्टमा पहिले नै छ।</string>
-    <string name="tray_quit_metrolist">Metrolist बन्द गर्नुहोस्</string>
+    <string name="tray_quit_metrolist">Meld बन्द गर्नुहोस्</string>
     <string name="tv_sign_in_warning">रिमोटले Google का लग इन पृष्ठहरू चलाउन गाह्रो हुन सक्छ। D-प्याडले कुनै फिल्डमा पुग्न नसकेमा किबोर्ड वा माउस जोड्नुहोस्।</string>
     <string name="artist_monthly_audience">मासिक श्रोता</string>
     <string name="playback_error_unknown">प्लेब्याकमा अज्ञात त्रुटि भयो।</string>
     <string name="lyrics_romanization_larger_text_description">दुवै देखाउँदा लिरिक्स र रोमन लिप्यन्तरणमध्ये कुन ठूलो देखाउने हो छान्नुहोस्।</string>
-    <string name="equalizer_usage_warning">तपाईंले MetroEQ प्रयोग गर्दा हुने कुनै पनि परिणामको जिम्मेवारी Metrolist टोलीले लिँदैन।</string>
+    <string name="equalizer_usage_warning">तपाईंले MetroEQ प्रयोग गर्दा हुने कुनै पनि परिणामको जिम्मेवारी Meld टोलीले लिँदैन।</string>
     <string name="settings_room_blocks_summary">तपाईंले आफ्ना कोठामा सामेल हुनबाट रोकेका व्यक्तिहरू</string>
     <string name="no_shortcuts_matching">%1$s सँग मिल्ने सर्टकट छैनन्</string>
     <string name="device_connect_direct_failed">जडान गर्न वा जोडा मिलाउन सकिएन। ठेगाना, जडान स्वीकार गर्ने पोर्ट, VPN पहुँच र जोडा मिलाउने स्वीकृति जाँचेर फेरि प्रयास गर्नुहोस्।</string>
@@ -1757,11 +1756,11 @@
     <string name="shortcuts_navigation_interface">नेभिगेसन र इन्टरफेस</string>
     <string name="choose_cover_image">तस्बिर छान्नुहोस्</string>
     <string name="settings_floating_search_description">स्पटलाइट पपअपमा खोज खोल्नुहोस्</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">ट्रेको आइकनमा दायाँ क्लिक गर्दा Metrolist को विन्डो खुल्छ वा बन्द हुन्छ</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">ट्रेको आइकनमा दायाँ क्लिक गर्दा Meld को विन्डो खुल्छ वा बन्द हुन्छ</string>
     <string name="mute">आवाज बन्द गर्नुहोस्</string>
     <string name="ai_test_connection">जडान जाँच्नुहोस्</string>
     <string name="clearing_signin_session">अधुरो लग इन सत्र हटाउँदै…</string>
-    <string name="menu_about_metrolist">Metrolist बारे</string>
+    <string name="menu_about_metrolist">Meld बारे</string>
     <string name="about_play_favorite_song">के तपाईं उहाँको मनपर्ने गीत बजाउन चाहनुहुन्छ?</string>
     <string name="playback_error_unable_to_play_link">अनुरोध गरिएको लिङ्क बजाउन सकिएन।</string>
     <string name="download_filter_not_in_playlist">प्लेलिस्टमा छैन</string>
@@ -1897,7 +1896,7 @@
     <string name="density_slightly_large">अलि ठूलो (११५%)</string>
     <string name="ai_setup_browser_failed">ब्राउजर खोल्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
     <string name="ai_setup_verify_description">“सम्पन्न” थिच्दा तपाईंले छानेको निःशुल्क मोडेलमा छोटो नमुना पठाइन्छ। परीक्षण सफल भएपछि मात्र अनुवाद चालु हुन्छ।</string>
-    <string name="account_keyring_required">तपाईंको खाता पुनर्स्थापना गर्न Metrolist लाई सिस्टमको किरिङमा पहुँच चाहिन्छ। किरिङ अनलक गर्नुहोस्। Metrolist ले स्वतः पुनः प्रयास गर्नेछ।</string>
+    <string name="account_keyring_required">तपाईंको खाता पुनर्स्थापना गर्न Meld लाई सिस्टमको किरिङमा पहुँच चाहिन्छ। किरिङ अनलक गर्नुहोस्। Meld ले स्वतः पुनः प्रयास गर्नेछ।</string>
     <string name="settings_quick_add_summary">Android Auto को “प्लेलिस्टमा थप्नुहोस्” बटनका लागि प्लेलिस्ट</string>
     <string name="ai_provider_group_custom">आफूले तोकेका एन्डपोइन्टहरू</string>
     <string name="menu_repeat">दोहोर्‍याउनुहोस्</string>
@@ -1925,7 +1924,7 @@
     <string name="settings_player_layout_summary">आर्टवर्क र प्लेब्याक नियन्त्रणहरूको व्यवस्था बदल्नुहोस्</string>
     <string name="saved_to_library">लाइब्रेरीमा सेभ गरियो</string>
     <string name="no_bio_title">जीवनी उपलब्ध छैन</string>
-    <string name="account_linux_keyring_required">तपाईंको खाता पुनर्स्थापना गर्न Metrolist लाई सिस्टमको किरिङ चाहिन्छ। libsecret-tools वा तपाईंको वितरणमा secret-tool उपलब्ध गराउने प्याकेज इन्स्टल गर्नुहोस् र किरिङ चलिरहेको र अनलक भएको सुनिश्चित गर्नुहोस्। Metrolist ले स्वतः पुनः प्रयास गर्नेछ।</string>
+    <string name="account_linux_keyring_required">तपाईंको खाता पुनर्स्थापना गर्न Meld लाई सिस्टमको किरिङ चाहिन्छ। libsecret-tools वा तपाईंको वितरणमा secret-tool उपलब्ध गराउने प्याकेज इन्स्टल गर्नुहोस् र किरिङ चलिरहेको र अनलक भएको सुनिश्चित गर्नुहोस्। Meld ले स्वतः पुनः प्रयास गर्नेछ।</string>
     <string name="widget_recognizer_name">सङ्गीत पहिचानकर्ता</string>
     <string name="apple_music_sign_in">Apple Music लग इन</string>
     <string name="statistics_choose_dates">मितिहरू छान्नुहोस्</string>
@@ -2010,7 +2009,7 @@
     <string name="share_lyrics">लिरिक्स साझा गर्नुहोस्</string>
     <string name="ai_setup_view_limits">हालका सीमा जाँच्नुहोस्</string>
     <string name="lyrics_romanization_syllable_description">शब्दअनुसार समय मिलाइएका लिरिक्समा हरेक शब्दमुनि रोमन लिप्यन्तरण देखाउनुहोस् (Apple Music शैली)</string>
-    <string name="restore_replaces_data">यसले तपाईंका हालका सेटिङ्स, लग इन विवरण, खाता र लाइब्रेरीका डेटा प्रतिस्थापन गर्छ। Metrolist स्वतः पुनः सुरु हुनेछ।</string>
+    <string name="restore_replaces_data">यसले तपाईंका हालका सेटिङ्स, लग इन विवरण, खाता र लाइब्रेरीका डेटा प्रतिस्थापन गर्छ। Meld स्वतः पुनः सुरु हुनेछ।</string>
     <string name="settings_disable_wayland_fix_description">Wayland सत्रहरूमा स्केल स्वतः पत्ता लगाउने सुविधा बन्द गर्नुहोस्। पुनः सुरु गर्नुपर्छ।</string>
     <string name="settings_normalization_summary">गीत फेरिँदा भोल्युम एक्कासि धेरै नबदलोस् भनेर सन्तुलन मिलाउनुहोस्</string>
     <string name="auto_playlist_downloaded_title">डाउनलोड गरिएका</string>
@@ -2083,7 +2082,7 @@
     <string name="settings_color_hex">हेक्स रङ</string>
     <string name="menu_shuffle_off">बन्द</string>
     <string name="device_connect_account_unresolved">खाताको पहिचान उपलब्ध छैन। दुवै उपकरणमा फेरि लग इन गरेर एउटै YouTube च्यानल छान्नुहोस्।</string>
-    <string name="ai_setup_account_description">OpenRouter ले Metrolist लाई लिरिक्स अनुवाद गर्ने AI मोडेलहरूसँग जोड्छ।</string>
+    <string name="ai_setup_account_description">OpenRouter ले Meld लाई लिरिक्स अनुवाद गर्ने AI मोडेलहरूसँग जोड्छ।</string>
     <string name="menu_copy_link">लिङ्क कपी गर्नुहोस्</string>
     <string name="ai_setup_key_hint">अमान्य वा म्याद सकिएको कुञ्जी बदल्न OpenRouter मा फेरि लग इन गर्नुहोस् र पुनः प्रयास गर्नुहोस्।</string>
     <string name="turntable_widget_description">प्लेब्याक नियन्त्रणसहितको गोलाकार आर्टवर्क विजेट</string>
@@ -2143,7 +2142,7 @@
     <string name="menu_remove_download">डाउनलोड हटाउनुहोस्</string>
     <string name="updates_share_apk">एपको APK शेयर गर्नुहोस्</string>
     <string name="refresh_home">होम ताजा गर्नुहोस्</string>
-    <string name="desktop_omarchy_unsupported">Metrolist Omarchy मा चल्दैन। अर्को Linux वितरण, Windows 10 वा त्यसपछिको संस्करण वा macOS प्रयोग गर्नुहोस्।</string>
+    <string name="desktop_omarchy_unsupported">Meld Omarchy मा चल्दैन। अर्को Linux वितरण, Windows 10 वा त्यसपछिको संस्करण वा macOS प्रयोग गर्नुहोस्।</string>
     <string name="settings_lyrics_sources_overview">लिरिक्स प्रदायकहरू सक्रिय गर्नुहोस् र तिनको प्राथमिकता तोक्नुहोस्</string>
     <string name="settings_fonts_overview">फन्ट चयन र आयात</string>
     <string name="ai_setup_rate_hint">केही बेर पर्खेर फेरि प्रयास गर्नुहोस् वा अर्को निःशुल्क मोडेल छान्नुहोस्। OpenRouter ले प्रति मिनेट र प्रतिदिन गर्न मिल्ने निःशुल्क अनुरोधको सीमा तोक्छ। मोडेल फेर्दा पनि खाताको सीमा लागू हुन सक्छ।</string>
@@ -2244,7 +2243,7 @@
     <string name="album_save_to_account">YouTube Music मा सेभ गर्नुहोस्</string>
     <string name="channel_switch_browse_hint">YouTube Music पृष्ठमा प्रोफाइल तस्बिरको मेनु खोलेर आफ्नो च्यानल छान्नुहोस् र त्यसपछि %1$s छान्नुहोस्।</string>
     <string name="restore_hidden_item_message">“%1$s” फेरि देखाउने हो?</string>
-    <string name="play_on_app">Metrolist मा बजाउनुहोस्</string>
+    <string name="play_on_app">Meld मा बजाउनुहोस्</string>
     <string name="devtools_render_backend">रेन्डरिङ ब्याकएन्ड</string>
     <string name="video_stats_current_fps">हालको FPS</string>
     <string name="drag_to_reorder_x">%1$s को क्रम बदल्न तान्नुहोस्</string>
@@ -2301,7 +2300,7 @@
     <string name="removed_from_library">लाइब्रेरीबाट हटाइयो</string>
     <string name="top_playlist_subtitle">तपाईंको सुनाइ इतिहासका आधारमा</string>
     <string name="listen_together_host_action">होस्ट गर्नुहोस्</string>
-    <string name="restore_backup_desc">Android वा डेस्कटपको Metrolist ब्याकअप आयात गरेर पुनः सुरु गर्नुहोस्</string>
+    <string name="restore_backup_desc">Android वा डेस्कटपको Meld ब्याकअप आयात गरेर पुनः सुरु गर्नुहोस्</string>
     <string name="spotify_login_waiting">Spotify मा लग इन हुने प्रतीक्षा गर्दै…</string>
     <string name="no_episode_description">यो एपिसोडको विवरण उपलब्ध छैन।</string>
     <string name="album_order_original">एल्बमको क्रम</string>
@@ -2372,7 +2371,7 @@
     <string name="sensitive_backup">संवेदनशील ब्याकअप</string>
     <string name="import_error_empty_input">इनपुट खाली राख्न मिल्दैन</string>
     <string name="stored_remove_selected_message">छानिएका भण्डारित अडियो फाइलहरू मेटिनेछन्।</string>
-    <string name="settings_notification_access_summary">Android ले Metrolist का कुन सूचनालाई अनुमति दिने हो छान्नुहोस्</string>
+    <string name="settings_notification_access_summary">Android ले Meld का कुन सूचनालाई अनुमति दिने हो छान्नुहोस्</string>
     <string name="updates_nightly_builds">नाइटली बिल्डहरू</string>
     <string name="listen_together_disconnected">जडान छुट्यो</string>
     <string name="album_charts">शीर्ष एल्बमहरू</string>
@@ -2404,7 +2403,7 @@
     <string name="discord_logout">लग आउट</string>
     <string name="credits">श्रेय</string>
     <string name="switch_youtube_channel">YouTube च्यानल बदल्नुहोस्</string>
-    <string name="create_backup_dialog_title">Metrolist को ब्याकअप बनाउनुहोस्</string>
+    <string name="create_backup_dialog_title">Meld को ब्याकअप बनाउनुहोस्</string>
     <string name="menu_back">फर्कनुहोस्</string>
     <string name="spotify_session_read_failed">Spotify को सत्र पढ्न सकिएन।</string>
     <string name="unknown_artist">अज्ञात कलाकार</string>
@@ -2424,7 +2423,7 @@
     <string name="search_online_short">अनलाइन</string>
     <string name="clipboard_copy_failed">क्लिपबोर्डमा प्रतिलिपि गर्न सकिएन</string>
     <string name="lyrics_search_online_query">%1$s %2$s का लिरिक्स</string>
-    <string name="playlist_cover_local">Metrolist मा मात्र</string>
+    <string name="playlist_cover_local">Meld मा मात्र</string>
     <string name="playlist_cover_local_description">YouTube Music मा कभर नबदली यो डिभाइसमा मात्र बदल्नुहोस्।</string>
     <string name="playlist_cover_youtube">YouTube Music सँग सिंक गर्नुहोस्</string>
     <string name="sleep_timer_stop_playback">प्लेब्याक रोक्नुहोस्</string>
@@ -2506,7 +2505,7 @@
     <string name="automatic_backup_daily">दैनिक</string>
     <string name="automatic_backup_weekly">साप्ताहिक</string>
     <string name="automatic_backup_monthly">मासिक</string>
-    <string name="automatic_backup_location">ब्याकअपहरू यही डिभाइसमा रहन्छन्। मोबाइलको अपरेटिङ सिस्टमले ब्याकअप पछिका लागि सार्न सक्छ। डेस्कटपमा Metrolist खुला हुँदा ब्याकअप हुन्छ।</string>
+    <string name="automatic_backup_location">ब्याकअपहरू यही डिभाइसमा रहन्छन्। मोबाइलको अपरेटिङ सिस्टमले ब्याकअप पछिका लागि सार्न सक्छ। डेस्कटपमा Meld खुला हुँदा ब्याकअप हुन्छ।</string>
     <string name="automatic_backup_restore">स्वचालित ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="automatic_backup_restore_empty">कुनै स्वचालित ब्याकअप उपलब्ध छैन।</string>
     <string name="automatic_backup_restore_desc">पुनर्स्थापना गर्न सेभ गरिएको स्वचालित ब्याकअप छान्नुहोस्।</string>
@@ -2557,11 +2556,11 @@
     <string name="monochrome_player_controls_description">थिमका रङको सट्टा गाढा मोडमा सेता र हलुका मोडमा काला बटनहरू प्रयोग गर्नुहोस्</string>
     <string name="player_actions_at_bottom">प्लेयरका कार्यहरू तल</string>
     <string name="player_actions_at_bottom_description">खुम्च्याउने, कास्ट गर्ने र भिडियोका बटनहरू बूढीऔँलाले भेट्ने गरी तलका नियन्त्रणहरूमा सार्नुहोस्</string>
-    <string name="updates_installing_prompt_description">सिस्टमले अपडेट पुष्टि गर्न भनेमा पुष्टि गर्नुहोस्। Android ले अपडेट लागू गर्दा Metrolist केही बेर बन्द हुनेछ।</string>
+    <string name="updates_installing_prompt_description">सिस्टमले अपडेट पुष्टि गर्न भनेमा पुष्टि गर्नुहोस्। Android ले अपडेट लागू गर्दा Meld केही बेर बन्द हुनेछ।</string>
     <string name="updates_install_prompt_notification_title">अपडेट इन्स्टल गर्न तयार छ</string>
     <string name="updates_install_prompt_notification_text">Android ले अपडेटका लागि मागेको पुष्टि दिन ट्याप गर्नुहोस्</string>
     <string name="updates_install_failed_title">अपडेट इन्स्टल गर्न सकिएन</string>
-    <string name="updates_install_failed_notification_title">Metrolist अपडेट गर्न सकिएन</string>
+    <string name="updates_install_failed_notification_title">Meld अपडेट गर्न सकिएन</string>
     <string name="updates_install_failed_notification_text">अपडेटको विवरण हेर्न र फेरि प्रयास गर्न ट्याप गर्नुहोस्</string>
     <string name="updates_install_status_blocked">सिस्टम वा डिभाइसका सुरक्षा सेटिङ्सले इन्स्टल गर्न रोके।</string>
     <string name="updates_install_status_conflict">डाउनलोड गरिएको प्याकेज हाल इन्स्टल गरिएको एपसँग बाझिन्छ।</string>
@@ -2621,7 +2620,7 @@
     <string name="account_logout_message">यो डिभाइसमा तपाईं आफ्नो YouTube Music खाताबाट लग आउट हुनुहुनेछ। डाउनलोड गरिएका र स्थानीय सामग्री उपलब्ध रहिरहनेछन्।</string>
     <string name="account_downloading_nightly_update">नाइटली अपडेट डाउनलोड गर्दै</string>
     <string name="account_nightly_update_available">नयाँ नाइटली उपलब्ध छ</string>
-    <string name="webview_runtime_unavailable">अन्तर्निर्मित ब्राउजर सुरु हुन सकेन। Microsoft Edge WebView2 Runtime इन्स्टल वा मर्मत गरेर Metrolist पुनः सुरु गर्नुहोस्।</string>
+    <string name="webview_runtime_unavailable">अन्तर्निर्मित ब्राउजर सुरु हुन सकेन। Microsoft Edge WebView2 Runtime इन्स्टल वा मर्मत गरेर Meld पुनः सुरु गर्नुहोस्।</string>
     <string name="settings_seconds_value">%1$d सेकेन्ड</string>
     <string name="offset_ms">%1$d मिलिसेकेन्ड</string>
     <string name="go_forward">अगाडि जानुहोस्</string>
@@ -2684,7 +2683,7 @@
     <string name="youtube_request_failed">YouTube Music बाट सामग्री लोड गर्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
     <string name="youtube_request_failed_http">YouTube Music ले अनुरोध पूरा गर्न सकेन (HTTP %1$d)। पछि फेरि प्रयास गर्नुहोस्।</string>
     <string name="artist_about_title">बारेमा</string>
-    <string name="settings_stop_on_close_summary">हालैका एपहरूबाट Metrolist स्वाइप गरेर हटाउँदा प्लेब्याक रोक्नुहोस्। Android TV मा एपबाट बाहिरिँदा पनि प्लेब्याक रोकिन्छ।</string>
+    <string name="settings_stop_on_close_summary">हालैका एपहरूबाट Meld स्वाइप गरेर हटाउँदा प्लेब्याक रोक्नुहोस्। Android TV मा एपबाट बाहिरिँदा पनि प्लेब्याक रोकिन्छ।</string>
     <string name="settings_resume_prompt_summary">एप बन्द गर्दा प्लेब्याक सक्रिय थियो भने मात्र लागू हुन्छ</string>
     <string name="lyrics_share_square_image">वर्गाकार तस्बिर</string>
     <string name="lyrics_share_story_image">स्टोरीको तस्बिर</string>
@@ -2693,7 +2692,7 @@
     <string name="discord_preview_edit_hint">पूर्वावलोकनमा कुनै हरफ सम्पादन गर्न त्यसमा ट्याप गर्नुहोस्</string>
     <string name="discord_time_left">%1$s बाँकी</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">तपाईंले बजाउने बटन थिच्नुभयो।</string>
     <string name="wrapped_time_heading">सदुपयोग भएको समय</string>
@@ -2732,8 +2731,8 @@
     <string name="car_lights_enable">कारका बत्तीहरू सक्रिय गर्नुहोस्</string>
     <string name="car_lights_enable_description">Bluetooth मार्फत कारका बत्तीहरूमा थिमका रङहरू पठाउनुहोस्</string>
     <string name="car_lights_auto_connect">स्वचालित जडान</string>
-    <string name="car_lights_auto_connect_description">Metrolist चलिरहँदा पहुँचभित्र रहेका सेभ गरिएका बत्तीहरूमा जोड्नुहोस्</string>
-    <string name="car_lights_auto_connect_description_legacy">Metrolist खुला हुँदा वा गीत बजिरहँदा जोड्नुहोस्। Android १० र ११ ले पृष्ठभूमिमा स्क्यान गर्न सीमा लगाउँछन्।</string>
+    <string name="car_lights_auto_connect_description">Meld चलिरहँदा पहुँचभित्र रहेका सेभ गरिएका बत्तीहरूमा जोड्नुहोस्</string>
+    <string name="car_lights_auto_connect_description_legacy">Meld खुला हुँदा वा गीत बजिरहँदा जोड्नुहोस्। Android १० र ११ ले पृष्ठभूमिमा स्क्यान गर्न सीमा लगाउँछन्।</string>
     <string name="car_lights_zone_all">बत्तीको रङ</string>
     <string name="car_lights_status">स्थिति</string>
     <string name="car_lights_status_off">जडान भएको छैन</string>
@@ -2768,7 +2767,7 @@
     <string name="car_lights_vivid_description">LED मा थिमका फिका रङहरूको सघनता बढाउनुहोस्</string>
     <string name="car_lights_send_now">अहिले रङहरू पठाउनुहोस्</string>
     <string name="car_lights_send_now_description">हालको थिमका रङहरू फेरि पठाउनुहोस्</string>
-    <string name="linux_audio_legacy_fallback">Metrolist ले Linux मा अडियोका लागि PipeWire प्रयोग गर्छ। PipeWire उपलब्ध नभएकाले प्लेब्याकका लागि पुरानै अडियो आउटपुट प्रयोग भइरहेको छ। PulseAudio प्रयोगकर्ताहरूले सुनिरहन वा PipeWire मा सर्न सक्छन्।</string>
+    <string name="linux_audio_legacy_fallback">Meld ले Linux मा अडियोका लागि PipeWire प्रयोग गर्छ। PipeWire उपलब्ध नभएकाले प्लेब्याकका लागि पुरानै अडियो आउटपुट प्रयोग भइरहेको छ। PulseAudio प्रयोगकर्ताहरूले सुनिरहन वा PipeWire मा सर्न सक्छन्।</string>
     <plurals name="import_playlists_notice">
         <item quantity="one">%2$d प्लेलिस्टबाट %1$s आयात गर्दै। आयात पृष्ठभूमिमा चल्नेछ र सकिएपछि तपाईंलाई सूचना दिइनेछ।</item>
         <item quantity="other">%2$d वटा प्लेलिस्टबाट %1$s आयात गर्दै। आयात पृष्ठभूमिमा चल्नेछ र सकिएपछि तपाईंलाई सूचना दिइनेछ।</item>

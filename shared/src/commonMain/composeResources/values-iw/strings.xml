@@ -563,7 +563,7 @@
     <string name="restore_error_unknown">אין פרטים נוספים זמינים.</string>
     <string name="system_equalizer_unavailable">אקולייזר המערכת אינו זמין. התחל השמעה מקומית וודא שמותקנת אפליקציית אקולייזר.</string>
     <string name="updates_installing_description">מוריד ומתקין את העדכון</string>
-    <string name="updates_channel_description">התראות על גרסאות חדשות של Metrolist</string>
+    <string name="updates_channel_description">התראות על גרסאות חדשות של Meld</string>
     <string name="playlist_imports_title">ייבוא פלייליסטים</string>
     <string name="import_error_details_summary">לא ניתן היה לטעון %1$d רצועות או למצוא להן התאמה:</string>
     <string name="search_placeholder">חיפוש מוזיקה…</string>
@@ -724,7 +724,7 @@
     <string name="podcast">פודקאסט</string>
     <string name="play_next_desc">הוסף לראש התור שלך</string>
     <string name="lyrics_provider_better_lyrics_description">TTML מסונכרן לפי מילה עם חלוקת תפקידים בין זמרים, קולות רקע ותעתיקים כשזמינים</string>
-    <string name="restoring_backup">משחזר את הגיבוי שלך…\nMetrolist תופעל מחדש באופן אוטומטי.</string>
+    <string name="restoring_backup">משחזר את הגיבוי שלך…\nMeld תופעל מחדש באופן אוטומטי.</string>
     <string name="settings_library_grid_columns">עמודות ברשת הספרייה</string>
     <string name="spotify_import_alert_title">ייבוא מ־Spotify</string>
     <string name="remove">הסר</string>
@@ -817,7 +817,7 @@
     <string name="create_backup">יצירת גיבוי</string>
     <string name="updates_notification_text">הקש להורדה ולהתקנה של העדכון</string>
     <string name="see_all">הצג הכול</string>
-    <string name="discord_button2_text_default">ביקור ב־Metrolist</string>
+    <string name="discord_button2_text_default">ביקור ב־Meld</string>
     <string name="linear">ליניארי</string>
     <string name="queue_select_hint">בחירה מרובה: לחץ על אישור לבחירת רצועות. לחץ ימינה או לחיצה ארוכה על אישור כדי לפתוח את תפריט הפעולות.</string>
     <string name="backup_restore_export_desc">ייצוא ההגדרות, מסד הנתונים של הספרייה, הפלייליסטים, הלייקים וההיסטוריה לקובץ ZIP</string>
@@ -834,7 +834,7 @@
     <string name="restore_hidden_item_title">להציג שוב?</string>
     <string name="updates_notifications">התראות על עדכונים</string>
     <string name="csv_first_row_header">השורה הראשונה היא שורת כותרות</string>
-    <string name="backup_picker_title">שחזור גיבוי של Metrolist</string>
+    <string name="backup_picker_title">שחזור גיבוי של Meld</string>
     <string name="cache_size_warning_message">מגבלת המטמון החדשה נמוכה מהשימוש הנוכחי (%1$s). האפליקציה עשויה להסיר קבצים מ־%2$s כדי לעמוד במגבלה החדשה. להמשיך?</string>
     <string name="device_connect_device_type_desktop">מחשב</string>
     <string name="scrobble_enable">דיווח על השמעות</string>
@@ -937,7 +937,7 @@
     <string name="device_connect_direct_address">כתובת IP ויציאה</string>
     <string name="listen_together_how_it_works_bullets">• צור חדר כדי להיות המארח\n• שתף את קוד החדר עם חברים\n• אורחים יכולים להצטרף באמצעות קוד החדר\n• רק המארח יכול לשלוט בהשמעה</string>
     <string name="density_very_compact">קומפקטי מאוד (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">סגירת החלון תמזער את Metrolist למגש המערכת</string>
+    <string name="desktop_minimize_to_tray_desc">סגירת החלון תמזער את Meld למגש המערכת</string>
     <string name="learn_more">מידע נוסף</string>
     <string name="lastfm_login_session_invalid">תשובת הפעלה לא תקינה</string>
     <string name="slider_track_thickness">עובי המחוון</string>
@@ -955,7 +955,7 @@
     <string name="menu_pause">השהה</string>
     <string name="updates_auto_check">בדיקת עדכונים אוטומטית</string>
     <string name="lastfm_invalid_credentials">שם המשתמש או הסיסמה שגויים. בדוק את פרטי ההתחברות שלך ל־Last.fm.</string>
-    <string name="desktop_tray_toggle_on_click_desc">לחיצה שמאלית על הסמל במגש המערכת תפתח או תסגור את חלון Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc">לחיצה שמאלית על הסמל במגש המערכת תפתח או תסגור את חלון Meld</string>
     <string name="update_downloading_manager">מוריד את מנהל העדכונים</string>
     <string name="liked_songs_subtitle">השירים המועדפים שלך</string>
     <string name="calculating">מחשב…</string>
@@ -984,7 +984,7 @@
     <string name="export_as_format">ייצוא בתור “%1$s”</string>
     <string name="statistics_share">שיתוף נתוני ההאזנה</string>
     <string name="recognition_no_match_message">לא הצלחנו לזהות את השיר הזה.</string>
-    <string name="backup_restore_import_desc">שחזור גיבוי של Metrolist. האפליקציה תופעל מחדש לאחר שחזור מוצלח.</string>
+    <string name="backup_restore_import_desc">שחזור גיבוי של Meld. האפליקציה תופעל מחדש לאחר שחזור מוצלח.</string>
     <string name="settings_localization">שפה ואזור</string>
     <string name="device_connect_unshareable_queue">התור הזה מכיל קבצים מקומיים ולכן לא ניתן לשתף אותו.</string>
     <string name="settings_history_playlists_desc">יצירת פלייליסטים שבועיים וחודשיים מהיסטוריית ההאזנה שלך. הם מתעדכנים אוטומטית ומופיעים בספרייה שלך.</string>
@@ -1000,7 +1000,7 @@
     <string name="settings_queue_description">שחזור התור, ערבוב והורדות אוטומטיות</string>
     <string name="blocked_songs_empty">אין שירים חסומים</string>
     <string name="music_video_type">קליפ</string>
-    <string name="updates_version">גרסת Metrolist</string>
+    <string name="updates_version">גרסת Meld</string>
     <string name="close_fullscreen_player">סגור את הנגן במסך מלא</string>
     <string name="shortcut_previous_track">הרצועה הקודמת</string>
     <string name="seek_duration_description">מספר השניות לדילוג באמצעות מקשי החצים</string>
@@ -1035,7 +1035,7 @@
     <string name="ai_translation_failed_key">התרגום באמצעות בינה מלאכותית נכשל: המפתח לא תקין או שתוקפו פג</string>
     <string name="listen_together_log_kicked_from_room">הוצאת מהחדר</string>
     <string name="yeah">כן!</string>
-    <string name="settings_updates_available_description">יש עדכון חדש ל־Metrolist</string>
+    <string name="settings_updates_available_description">יש עדכון חדש ל־Meld</string>
     <string name="appearance_slim_bottom_nav">סרגל ניווט תחתון דק</string>
     <string name="menu_increase_volume">הגבר את עוצמת השמע</string>
     <string name="ai_translation_for_track">תרגום הרצועה הזו באמצעות בינה מלאכותית</string>
@@ -1158,7 +1158,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">פלייליסט מיובא</string>
     <string name="language_arabic">ערבית</string>
-    <string name="restore_in_progress">משחזר את הגיבוי שלך…\nMetrolist תופעל מחדש באופן אוטומטי.</string>
+    <string name="restore_in_progress">משחזר את הגיבוי שלך…\nMeld תופעל מחדש באופן אוטומטי.</string>
     <string name="menu_select_all">בחר הכול</string>
     <string name="enable_landscape_scaling">קנה מידה במצב לרוחב</string>
     <string name="listen_together_pending_suggestions">הצעות שממתינות לאישור</string>
@@ -1228,7 +1228,7 @@
     <string name="unlock_queue">בטל את נעילת התור</string>
     <string name="add_to_top_of_queue">הוסף לראש התור שלך</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">ניגון סרטונים בנגן הממוזער</string>
-    <string name="discord_continue_in_browser">המשך את ההתחברות ל־Discord בדפדפן. בסיום, חזור ל־Metrolist.</string>
+    <string name="discord_continue_in_browser">המשך את ההתחברות ל־Discord בדפדפן. בסיום, חזור ל־Meld.</string>
     <string name="device_connect_pair_code_message">ודא שהקוד הזה זהה לקוד שמוצג ב־%1$s ואז אשר בשני המכשירים.</string>
     <string name="start">התחלה</string>
     <string name="cd_playback_position">מיקום ההשמעה</string>
@@ -1294,7 +1294,7 @@
     <string name="page_load_failed_with_error">טעינת הדף נכשלה: %1$s</string>
     <string name="discord_error_denied">Discord דחה את בקשת ההרשאה.</string>
     <string name="song_already_in_playlist">%1$s כבר נמצא בפלייליסט הזה.</string>
-    <string name="tray_quit_metrolist">יציאה מ־Metrolist</string>
+    <string name="tray_quit_metrolist">יציאה מ־Meld</string>
     <string name="appearance_mini_player">נגן ממוזער</string>
     <string name="artwork">עטיפה</string>
     <string name="device_connect_pair_same_account_message">המכשיר %1$s משתמש באותו חשבון. לאשר את המכשיר הזה?</string>
@@ -1303,7 +1303,7 @@
     <string name="artist_monthly_audience">קהל חודשי</string>
     <string name="playback_error_unknown">שגיאת השמעה לא ידועה.</string>
     <string name="lyrics_romanization_larger_text_description">בחר אם להגדיל את מילות השיר או את התעתיק הלטיני כששניהם מוצגים.</string>
-    <string name="equalizer_usage_warning">צוות Metrolist אינו נושא באחריות לשימוש שלך ב־MetroEQ.</string>
+    <string name="equalizer_usage_warning">צוות Meld אינו נושא באחריות לשימוש שלך ב־MetroEQ.</string>
     <string name="duplicate_song">שיר כפול</string>
     <string name="no_track_playing">אין השמעה</string>
     <string name="no_shortcuts_matching">אין קיצורי מקשים שתואמים ל־%1$s</string>
@@ -1316,13 +1316,13 @@
     <string name="settings_floating_search_description">פתיחת החיפוש בחלון קופץ בסגנון Spotlight</string>
     <string name="could_not_add_to_playlist">לא ניתן להוסיף ל־%1$s: %2$s</string>
     <string name="home_unavailable">דף הבית לא זמין</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">לחיצה ימנית על הסמל במגש המערכת תפתח או תסגור את חלון Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">לחיצה ימנית על הסמל במגש המערכת תפתח או תסגור את חלון Meld</string>
     <string name="blocked_artists_empty">אין אמנים חסומים</string>
     <string name="device_connect_beta">בטא</string>
     <string name="ai_test_connection">בדיקת החיבור</string>
     <string name="listen_together_log_server_error">שגיאת שרת</string>
     <string name="clearing_signin_session">מנקה את נתוני ההתחברות שלא הושלמה…</string>
-    <string name="menu_about_metrolist">מידע על Metrolist</string>
+    <string name="menu_about_metrolist">מידע על Meld</string>
     <string name="song_cache_location_internal_desc">מוסתר באחסון האפליקציה</string>
     <string name="about_play_favorite_song">לנגן את השיר המועדף עליהם?</string>
     <string name="download_not_found">ההורדה לא נמצאה</string>
@@ -1406,7 +1406,7 @@
     <string name="import_paste_apple_music_link">הדבק קישור מ־Apple Music</string>
     <string name="select_all">בחר הכול</string>
     <string name="restore_stage_reading_backup">קריאת קובץ הגיבוי</string>
-    <string name="discord_listen_to_metrolist">האזנה ל־Metrolist</string>
+    <string name="discord_listen_to_metrolist">האזנה ל־Meld</string>
     <string name="delete_all_recent_searches_question">למחוק את כל החיפושים האחרונים?</string>
     <string name="listen_together_custom_server_name">שרת מותאם אישית</string>
     <string name="device_connect_offline">לא מקוון</string>
@@ -1418,7 +1418,7 @@
     <string name="clear_recognition_history_question">לנקות את היסטוריית הזיהוי?</string>
     <string name="menu_paste">הדבקה</string>
     <string name="stored_clear_cache_title">לנקות את כל השירים מהמטמון?</string>
-    <string name="restore_database_incompatible">הגיבוי הזה משתמש בגרסה %1$d של מסד הנתונים, אך האפליקציה תומכת בגרסאות עד %2$d. עדכן את Metrolist ונסה שוב.</string>
+    <string name="restore_database_incompatible">הגיבוי הזה משתמש בגרסה %1$d של מסד הנתונים, אך האפליקציה תומכת בגרסאות עד %2$d. עדכן את Meld ונסה שוב.</string>
     <string name="download_paused">מושהה</string>
     <string name="move_to_bottom">העבר לסוף</string>
     <string name="menu_switch_account">החלפת חשבון…</string>
@@ -1478,7 +1478,7 @@
     <string name="playback_error_explicit_sign_in">התחבר ל־YouTube Music כדי לנגן את הרצועה הזו עם התוכן הבוטה.</string>
     <string name="lyrics_editor_save_error">לא ניתן לשמור את מילות השיר שלך. נסה שוב לפני היציאה מהעורך.</string>
     <string name="no_provider_results_found">לא נמצאו תוצאות מספקים</string>
-    <string name="updates_available_title">גרסת Metrolist %1$s זמינה</string>
+    <string name="updates_available_title">גרסת Meld %1$s זמינה</string>
     <string name="history_playlist_monthly">השירים המובילים החודש</string>
     <string name="device_connect_default_device_description">התחלת השמעה במכשיר המשויך הזה כשהוא מחובר. בחר “ללא” כדי לנקות את ברירת המחדל.</string>
     <string name="import_deezer_selected_count">נבחרו %1$d</string>
@@ -1511,7 +1511,7 @@
     <string name="density_slightly_large">מוגדל מעט (115%)</string>
     <string name="ai_setup_browser_failed">לא ניתן לפתוח את הדפדפן. נסה שוב.</string>
     <string name="ai_setup_verify_description">לחיצה על “סיום” תשלח דוגמה קצרה למודל החינמי שבחרת. התרגום יופעל רק אחרי שהבדיקה תצליח.</string>
-    <string name="account_keyring_required">כדי לשחזר את החשבון שלך, Metrolist זקוקה לגישה לצרור המפתחות של המערכת. בטל את נעילת צרור המפתחות. Metrolist תנסה שוב אוטומטית.</string>
+    <string name="account_keyring_required">כדי לשחזר את החשבון שלך, Meld זקוקה לגישה לצרור המפתחות של המערכת. בטל את נעילת צרור המפתחות. Meld תנסה שוב אוטומטית.</string>
     <string name="language_chinese">סינית</string>
     <string name="ai_provider_group_custom">נקודות קצה מותאמות אישית</string>
     <string name="menu_repeat">חזרה</string>
@@ -1555,7 +1555,7 @@
     <string name="saved_to_library">נשמר בספרייה</string>
     <string name="no_bio_title">אין ביוגרפיה זמינה</string>
     <string name="app_font_downloading">מוריד את %1$s…</string>
-    <string name="account_linux_keyring_required">כדי לשחזר את החשבון שלך, Metrolist זקוקה לצרור מפתחות של המערכת. התקן את libsecret-tools או את החבילה בהפצה שלך שמספקת את secret-tool, וודא שצרור המפתחות פעיל ואינו נעול. Metrolist תנסה שוב אוטומטית.</string>
+    <string name="account_linux_keyring_required">כדי לשחזר את החשבון שלך, Meld זקוקה לצרור מפתחות של המערכת. התקן את libsecret-tools או את החבילה בהפצה שלך שמספקת את secret-tool, וודא שצרור המפתחות פעיל ואינו נעול. Meld תנסה שוב אוטומטית.</string>
     <string name="device_connect_name_label">שם המכשיר</string>
     <string name="compact_rounded">קומפקטי ומעוגל</string>
     <string name="discord_error_invalid_scope">היקף ההרשאות לא תקין. התחבר שוב.</string>
@@ -1565,7 +1565,7 @@
     <string name="listen_together_entry_subtitle">האזנה למוזיקה עם חברים בזמן אמת.</string>
     <string name="statistics_choose_dates">בחר תאריכים</string>
     <string name="new_releases">יצירות חדשות</string>
-    <string name="updates_notification_title">גרסת Metrolist %1$s מוכנה</string>
+    <string name="updates_notification_title">גרסת Meld %1$s מוכנה</string>
     <string name="csv_mapping_title">מיפוי עמודות CSV</string>
     <string name="block_screenshots">חסימת צילומי מסך</string>
     <string name="reconnect">התחבר מחדש</string>
@@ -1654,7 +1654,7 @@
     <string name="scrobble_tap_to_disconnect">הקש לניתוק</string>
     <string name="credits_windows_developer">מפתח Windows</string>
     <string name="make_available_offline">הפוך לזמין להשמעה ללא חיבור</string>
-    <string name="settings_about_title">מידע על Metrolist</string>
+    <string name="settings_about_title">מידע על Meld</string>
     <string name="lyrics_curated_by">(נשלח על ידי %1$s)</string>
     <string name="queue_move">העברה</string>
     <string name="device_connect_available">זמין</string>
@@ -1665,9 +1665,9 @@
     <string name="most_viewed_videos">הקליפים הנצפים ביותר</string>
     <string name="ai_setup_view_limits">בדוק את המגבלות הנוכחיות</string>
     <string name="lyrics_romanization_syllable_description">הצגת תעתיק לטיני מתחת לכל מילה במילות שיר שמסונכרנות לפי מילה (בסגנון Apple Music)</string>
-    <string name="app_font_picker_desc">בחר קובץ TTF או OTF. ‏Metrolist תעתיק אותו לאחסון הפרטי של האפליקציה.</string>
+    <string name="app_font_picker_desc">בחר קובץ TTF או OTF. ‏Meld תעתיק אותו לאחסון הפרטי של האפליקציה.</string>
     <string name="listen_together_username_required">נדרש שם משתמש</string>
-    <string name="restore_replaces_data">ההגדרות, פרטי ההתחברות, החשבונות ונתוני הספרייה הנוכחיים שלך יוחלפו. Metrolist תופעל מחדש באופן אוטומטי.</string>
+    <string name="restore_replaces_data">ההגדרות, פרטי ההתחברות, החשבונות ונתוני הספרייה הנוכחיים שלך יוחלפו. Meld תופעל מחדש באופן אוטומטי.</string>
     <string name="settings_disable_wayland_fix_description">כיבוי הזיהוי האוטומטי של קנה המידה בהפעלות Wayland. נדרשת הפעלה מחדש.</string>
     <string name="history_deleting_title">מוחק פריט מההיסטוריה</string>
     <string name="auto_playlist_downloaded_title">הורדו</string>
@@ -1745,7 +1745,7 @@
     <string name="lyrics_editor_shift_all_later">אחר את כל השורות ב־0.5 שניות</string>
     <string name="adjust_audio_equalizer">כוונון האקולייזר</string>
     <string name="statistics">נתונים סטטיסטיים</string>
-    <string name="updates_no_updates">הגרסה של Metrolist עדכנית</string>
+    <string name="updates_no_updates">הגרסה של Meld עדכנית</string>
     <string name="auto_load_more_desc">הוספת שירים דומים באופן אוטומטי לתורי רדיו ומיקסים לקראת סופם</string>
     <string name="voice_search">חיפוש קולי</string>
     <string name="credits_license_name">רישיון</string>
@@ -1781,7 +1781,7 @@
     <string name="settings_color_hex">צבע בקוד הקסדצימלי</string>
     <string name="menu_shuffle_off">כבוי</string>
     <string name="device_connect_account_unresolved">לא ניתן לזהות את החשבון. התחבר שוב בשני המכשירים ובחר באותו ערוץ YouTube.</string>
-    <string name="ai_setup_account_description">OpenRouter מחבר את Metrolist למודלים של בינה מלאכותית שמתרגמים מילות שירים.</string>
+    <string name="ai_setup_account_description">OpenRouter מחבר את Meld למודלים של בינה מלאכותית שמתרגמים מילות שירים.</string>
     <string name="menu_copy_link">העתק קישור</string>
     <string name="device_connect_pair_code_accessibility">קוד השיוך: %1$s</string>
     <string name="prompt_continue_playback">שאלה לפני המשך ההשמעה</string>
@@ -1860,7 +1860,7 @@
     <string name="updates_share_apk">שיתוף קובץ ה־APK של האפליקציה</string>
     <string name="rename_playlist">שינוי שם הפלייליסט</string>
     <string name="refresh_home">רענן את דף הבית</string>
-    <string name="desktop_omarchy_unsupported">Metrolist אינה פועלת ב־Omarchy. השתמש בהפצת Linux אחרת, ב־Windows 10 ומעלה או ב־macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld אינה פועלת ב־Omarchy. השתמש בהפצת Linux אחרת, ב־Windows 10 ומעלה או ב־macOS.</string>
     <string name="ai_setup_rate_hint">המתן ונסה שוב או בחר מודל חינמי אחר. OpenRouter מגביל את מספר הבקשות החינמיות בדקה וביום. ייתכן שהחלפת המודל לא תעקוף מגבלה שחלה על החשבון.</string>
     <string name="app_font_import_custom">ייבוא קובץ TTF או OTF</string>
     <string name="lyrics_romanization_display">תצוגה</string>
@@ -1953,7 +1953,7 @@
     <string name="ai_setup_response_hint">המודל לא החזיר תרגום שניתן להשתמש בו. נסה שוב או בחר מודל חינמי אחר.</string>
     <string name="prefer_word_synced_lyrics">העדפת מילות שיר מסונכרנות לפי מילה</string>
     <string name="app_version">גרסת האפליקציה</string>
-    <string name="updates_release_notes_title">מה חדש ב־Metrolist %1$s</string>
+    <string name="updates_release_notes_title">מה חדש ב־Meld %1$s</string>
     <string name="downloads_empty_hint">שירים שתשמור להאזנה ללא חיבור יופיעו כאן בזמן ההורדה.</string>
     <string name="discord_status_authorizing">מקבל הרשאה…</string>
     <string name="playback_error_unknown_resolution">שגיאה לא ידועה באיתור זרם המדיה.</string>
@@ -1970,7 +1970,7 @@
     <string name="clear_collection_confirm">לנקות את %1$s?</string>
     <string name="hide_from_home">הסתר מדף הבית</string>
     <string name="language_korean">קוריאנית</string>
-    <string name="side_menu_welcome">ברוכים הבאים ל־Metrolist</string>
+    <string name="side_menu_welcome">ברוכים הבאים ל־Meld</string>
     <string name="appearance_floating_bottom_nav_description">הצגת סרגל צף מעל אזור הניווט של המערכת. הסרגל כולל את דף הבית, הספרייה ולחצן חיפוש נפרד.</string>
     <string name="video_stats_video_codec">מקודד וידאו</string>
     <string name="scrobble_max_delay_description">מספר השניות המרבי לפני דיווח כפוי על השמעה</string>
@@ -1998,7 +1998,7 @@
     <string name="share_song">שיתוף שיר</string>
     <string name="settings_privacy_security">פרטיות ואבטחה</string>
     <string name="lyrics_capability_line_syllable">לפי שורה והברה</string>
-    <string name="updates_status_current">האפליקציה עודכנה ל־Metrolist %1$s</string>
+    <string name="updates_status_current">האפליקציה עודכנה ל־Meld %1$s</string>
     <string name="song_liked">סימנת שאהבת את השיר הזה</string>
     <string name="suggest_track">הצע רצועה</string>
     <string name="uploading_action">מעלה</string>
@@ -2009,7 +2009,7 @@
     <string name="listenbrainz_connected_as">מחובר בתור %1$s</string>
     <string name="import_spotify_account_playlists">בחירה מספריית Spotify</string>
     <string name="continue_playback_message">להמשיך בהשמעת “%1$s”?</string>
-    <string name="spotify_choose_playlists_supporting">בחר את הפלייליסטים שברצונך לייבא ל־Metrolist.</string>
+    <string name="spotify_choose_playlists_supporting">בחר את הפלייליסטים שברצונך לייבא ל־Meld.</string>
     <string name="media_details">פרטי המדיה</string>
     <string name="theme_palette_tonal_spot">גוון מרכזי</string>
     <string name="download_completion_summary">%1$d הורדו, %2$d נכשלו</string>
@@ -2086,7 +2086,7 @@
     <string name="removed_from_library">הוסר מהספרייה</string>
     <string name="top_playlist_subtitle">על סמך היסטוריית ההשמעה שלך</string>
     <string name="listen_together_host_action">אירוח</string>
-    <string name="restore_backup_desc">ייבוא גיבוי של Metrolist מ־Android או מהמחשב והפעלה מחדש</string>
+    <string name="restore_backup_desc">ייבוא גיבוי של Meld מ־Android או מהמחשב והפעלה מחדש</string>
     <string name="spotify_login_waiting">ממתין להתחברות ל־Spotify…</string>
     <string name="no_episode_description">אין תיאור זמין לפרק הזה.</string>
     <string name="album_order_original">סדר האלבום</string>
@@ -2143,7 +2143,7 @@
     <string name="shortcuts_music_video">קליפ</string>
     <string name="duration">משך</string>
     <string name="token_login_sensitive_warning_generic">אסור לשתף את האסימון.</string>
-    <string name="credits_license_desc">Metrolist מופצת ברישיון GPL-3.0</string>
+    <string name="credits_license_desc">Meld מופצת ברישיון GPL-3.0</string>
     <string name="update_pending">עדכון בהמתנה</string>
     <string name="token_login_title">אסימון התחברות</string>
     <string name="metroeq_preset_rock">רוק</string>
@@ -2177,7 +2177,7 @@
     <string name="updates_nightly_builds">גרסאות לילה</string>
     <string name="album_charts">האלבומים המובילים</string>
     <string name="lyrics_text_color">צבע הטקסט של מילות השיר</string>
-    <string name="discord_error_connection_failed">לא ניתן להתחבר ל־Discord. Metrolist תנסה שוב אוטומטית.</string>
+    <string name="discord_error_connection_failed">לא ניתן להתחבר ל־Discord. Meld תנסה שוב אוטומטית.</string>
     <string name="lyrics_hide_status_bar_fullscreen_desc">הסתרת פקדי המדיה כשמילות השיר מוצגות במסך מלא</string>
     <string name="hide_queue">הסתר את התור</string>
     <string name="playlist_direction_descending">סדר יורד</string>
@@ -2225,7 +2225,7 @@
     <string name="switch_youtube_channel">החלפת ערוץ YouTube</string>
     <string name="android_auto_pinned_playlists_count">הוצמדו %1$d מתוך %2$d</string>
     <string name="done">סיום</string>
-    <string name="create_backup_dialog_title">יצירת גיבוי של Metrolist</string>
+    <string name="create_backup_dialog_title">יצירת גיבוי של Meld</string>
     <string name="menu_back">חזרה</string>
     <string name="spotify_session_read_failed">לא ניתן לקרוא את נתוני ההפעלה של Spotify.</string>
     <string name="unknown_artist">אמן לא ידוע</string>
@@ -2277,7 +2277,7 @@
     <string name="copy">העתק</string>
     <string name="none">ללא</string>
     <string name="username">שם משתמש</string>
-    <string name="tap_to_play">הקש לפתיחת Metrolist</string>
+    <string name="tap_to_play">הקש לפתיחת Meld</string>
     <string name="create_room">צור חדר</string>
     <string name="together">ביחד</string>
     <string name="likes">לייקים</string>
@@ -2331,7 +2331,7 @@
     <string name="crossfade">מעבר הדרגתי בין שירים</string>
     <string name="discord_activity_type">סוג הפעילות</string>
     <string name="more_options">אפשרויות נוספות</string>
-    <string name="play_on_app">נגן ב־Metrolist</string>
+    <string name="play_on_app">נגן ב־Meld</string>
     <string name="listening">מאזין…</string>
     <string name="reject">דחה</string>
     <string name="unmute">בטל השתקה</string>
@@ -2389,7 +2389,7 @@
     <string name="loudness_value">%1$s dB</string>
     <string name="clipboard_copy_failed">לא ניתן להעתיק ללוח</string>
     <string name="lyrics_search_online_query">מילים לשיר %2$s של %1$s</string>
-    <string name="playlist_cover_local">רק ב־Metrolist</string>
+    <string name="playlist_cover_local">רק ב־Meld</string>
     <string name="playlist_cover_local_description">שינוי העטיפה במכשיר הזה בלבד, ללא שינוי ב־YouTube Music.</string>
     <string name="playlist_cover_youtube">סנכרון עם YouTube Music</string>
     <string name="edit_playlist_cover_note">כדי לסנכרן עטיפת פלייליסט עם YouTube Music נדרש חשבון Google שאומת באמצעות מספר טלפון.</string>
@@ -2507,7 +2507,7 @@
     <string name="automatic_backup_daily">מדי יום</string>
     <string name="automatic_backup_weekly">מדי שבוע</string>
     <string name="automatic_backup_monthly">מדי חודש</string>
-    <string name="automatic_backup_location">הגיבויים נשמרים במכשיר הזה. מערכות הפעלה לנייד עשויות לדחות את ביצוע הגיבוי. במחשב הגיבוי מתבצע כש־Metrolist פתוחה.</string>
+    <string name="automatic_backup_location">הגיבויים נשמרים במכשיר הזה. מערכות הפעלה לנייד עשויות לדחות את ביצוע הגיבוי. במחשב הגיבוי מתבצע כש־Meld פתוחה.</string>
     <string name="automatic_backup_restore">שחזור גיבוי אוטומטי</string>
     <string name="automatic_backup_restore_empty">אין גיבויים אוטומטיים זמינים.</string>
     <string name="automatic_backup_restore_desc">בחר גיבוי אוטומטי שמור לשחזור.</string>
@@ -2567,11 +2567,11 @@
     <string name="monochrome_player_controls_description">שימוש בלחצנים לבנים במצב כהה ובלחצנים שחורים במצב בהיר במקום בצבעי ערכת הנושא</string>
     <string name="player_actions_at_bottom">פעולות הנגן בתחתית המסך</string>
     <string name="player_actions_at_bottom_description">העברת לחצני המזעור, ההעברה למסך אחר והווידאו לפקדים התחתונים, בהישג האגודל</string>
-    <string name="updates_installing_prompt_description">אם תופיע בקשת אישור עדכון מהמערכת, אשר אותה. Metrolist תיסגר לזמן קצר בזמן ש־Android תחיל את העדכון.</string>
+    <string name="updates_installing_prompt_description">אם תופיע בקשת אישור עדכון מהמערכת, אשר אותה. Meld תיסגר לזמן קצר בזמן ש־Android תחיל את העדכון.</string>
     <string name="updates_install_prompt_notification_title">העדכון מוכן להתקנה</string>
     <string name="updates_install_prompt_notification_text">הקש כדי לאשר את בקשת העדכון של Android</string>
     <string name="updates_install_failed_title">לא ניתן להתקין את העדכון</string>
-    <string name="updates_install_failed_notification_title">העדכון של Metrolist נכשל</string>
+    <string name="updates_install_failed_notification_title">העדכון של Meld נכשל</string>
     <string name="updates_install_failed_notification_text">הקש להצגת פרטי העדכון ולניסיון חוזר</string>
     <string name="updates_install_status_blocked">המערכת או הגדרות האבטחה של המכשיר חסמו את ההתקנה.</string>
     <string name="updates_install_status_conflict">החבילה שהורדה מתנגשת עם האפליקציה המותקנת כעת.</string>
@@ -2742,7 +2742,7 @@
     <string name="account_logout_message">החשבון שלך ב־YouTube Music ינותק במכשיר הזה. תוכן מקומי ותוכן שהורדת יישארו זמינים.</string>
     <string name="account_downloading_nightly_update">מוריד עדכון לילי</string>
     <string name="account_nightly_update_available">גרסת לילה חדשה זמינה</string>
-    <string name="webview_runtime_unavailable">לא ניתן להפעיל את הדפדפן המובנה. התקן או תקן את Microsoft Edge WebView2 Runtime ואז הפעל מחדש את Metrolist.</string>
+    <string name="webview_runtime_unavailable">לא ניתן להפעיל את הדפדפן המובנה. התקן או תקן את Microsoft Edge WebView2 Runtime ואז הפעל מחדש את Meld.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">המערכת דילגה על פלייליסט %1$d מ־Spotify שלא היו בו שירים שניתן לייבא.</item>
         <item quantity="two">המערכת דילגה על %1$d פלייליסטים מ־Spotify שלא היו בהם שירים שניתן לייבא.</item>
@@ -2857,7 +2857,7 @@
     <string name="discord_preview_edit_hint">הקש על שורה בתצוגה המקדימה כדי לערוך אותה</string>
     <string name="discord_time_left">נותרו %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">סיכום השנה של Metrolist</string>
+    <string name="wrapped">סיכום השנה של Meld</string>
     <string name="wrapped_short">סיכום השנה</string>
     <string name="wrapped_cover_heading">לחצת על הפעלה.</string>
     <string name="wrapped_time_heading">זמן שנוצל היטב</string>
@@ -2896,8 +2896,8 @@
     <string name="car_lights_enable">הפעלת תאורת הרכב</string>
     <string name="car_lights_enable_description">שליחת צבעי ערכת הנושא לתאורת הרכב דרך Bluetooth</string>
     <string name="car_lights_auto_connect">חיבור אוטומטי</string>
-    <string name="car_lights_auto_connect_description">חיבור לתאורה שמורה שנמצאת בטווח כש־Metrolist פועלת</string>
-    <string name="car_lights_auto_connect_description_legacy">התחברות כש־Metrolist פתוחה או משמיעה מוזיקה. Android 10 ו־11 מגבילות סריקות ברקע.</string>
+    <string name="car_lights_auto_connect_description">חיבור לתאורה שמורה שנמצאת בטווח כש־Meld פועלת</string>
+    <string name="car_lights_auto_connect_description_legacy">התחברות כש־Meld פתוחה או משמיעה מוזיקה. Android 10 ו־11 מגבילות סריקות ברקע.</string>
     <string name="car_lights_zone_all">צבע התאורה</string>
     <string name="car_lights_status">מצב</string>
     <string name="car_lights_status_off">לא מחובר</string>
@@ -2932,5 +2932,5 @@
     <string name="car_lights_vivid_description">הגברת הרוויה של צבעי ערכת נושא חיוורים בנורות LED</string>
     <string name="car_lights_send_now">שלח צבעים עכשיו</string>
     <string name="car_lights_send_now_description">שליחה חוזרת של צבעי ערכת הנושא הנוכחית</string>
-    <string name="linux_audio_legacy_fallback">Metrolist משתמשת ב־PipeWire לשמע ב־Linux. ‏PipeWire אינו זמין, ולכן ההשמעה מתבצעת דרך פלט השמע הישן. משתמשי PulseAudio יכולים להמשיך להאזין או לעבור ל־PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld משתמשת ב־PipeWire לשמע ב־Linux. ‏PipeWire אינו זמין, ולכן ההשמעה מתבצעת דרך פלט השמע הישן. משתמשי PulseAudio יכולים להמשיך להאזין או לעבור ל־PipeWire.</string>
 </resources>

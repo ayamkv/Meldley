@@ -495,7 +495,7 @@
     <string name="settings_discord_advanced_summary">Prikaži predloške aktivnosti i prilagođenu dugmad s linkovima</string>
     <string name="display_density">Gustina prikaza</string>
     <string name="updates_installing_description">Preuzimanje i instaliranje ažuriranja</string>
-    <string name="updates_channel_description">Obavijesti o novim verzijama Metrolista</string>
+    <string name="updates_channel_description">Obavijesti o novim verzijama Melda</string>
     <string name="playlist_imports_title">Uvoz playlista</string>
     <string name="import_error_details_summary">Sljedeće pjesme nije bilo moguće učitati ili povezati (%1$d):</string>
     <string name="search_placeholder">Pretraži muziku…</string>
@@ -674,7 +674,7 @@
     <string name="podcast">Podcast</string>
     <string name="play_next_desc">Dodaj na početak reda</string>
     <string name="lyrics_provider_better_lyrics_description">TTML sinhroniziran po riječima s ulogama pjevača, pratećim vokalima i transliteracijama kad su dostupni</string>
-    <string name="restoring_backup">Vraćanje rezervne kopije…\nMetrolist će se automatski ponovo pokrenuti.</string>
+    <string name="restoring_backup">Vraćanje rezervne kopije…\nMeld će se automatski ponovo pokrenuti.</string>
     <string name="settings_library_grid_columns">Kolone mreže biblioteke</string>
     <string name="spotify_import_alert_title">Uvoz sa Spotifyja</string>
     <string name="ai_provider">Pružalac usluge</string>
@@ -780,7 +780,7 @@
     <string name="create_backup">Napravi rezervnu kopiju</string>
     <string name="updates_notification_text">Dodirnite za preuzimanje i instalaciju ažuriranja</string>
     <string name="see_all">Prikaži sve</string>
-    <string name="discord_button2_text_default">Posjeti Metrolist</string>
+    <string name="discord_button2_text_default">Posjeti Meld</string>
     <string name="linear">Linearno</string>
     <string name="queue_select_hint">Višestruki odabir: pritisnite OK za odabir pjesama. Pritisnite Desno ili držite OK za otvaranje radnji.</string>
     <string name="backup_restore_export_desc">Izvezi podešavanja, bazu podataka biblioteke, playliste, oznake sviđanja i historiju u ZIP datoteku</string>
@@ -801,7 +801,7 @@
     <string name="restore_hidden_item_title">Ponovo prikazati?</string>
     <string name="updates_notifications">Obavijesti o ažuriranjima</string>
     <string name="csv_first_row_header">Prvi red je zaglavlje</string>
-    <string name="backup_picker_title">Vrati rezervnu kopiju Metrolista</string>
+    <string name="backup_picker_title">Vrati rezervnu kopiju Melda</string>
     <string name="cache_size_warning_message">Novo ograničenje keša manje je od trenutne zauzetosti (%1$s). Aplikacija može ukloniti neke datoteke iz %2$s kako bi poštovala novo ograničenje. Nastaviti?</string>
     <string name="device_connect_device_type_desktop">Desktop</string>
     <string name="scrobble_enable">Bilježenje slušanja</string>
@@ -914,7 +914,7 @@
     <string name="device_connect_direct_address">IP adresa i port</string>
     <string name="listen_together_how_it_works_bullets">• Otvorite sobu da postanete domaćin\n• Podijelite kod sobe s prijateljima\n• Gosti se mogu pridružiti pomoću koda sobe\n• Samo domaćin može upravljati reprodukcijom</string>
     <string name="density_very_compact">Vrlo zbijeno (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Pri zatvaranju prozora Metrolist će se minimizirati u područje obavijesti</string>
+    <string name="desktop_minimize_to_tray_desc">Pri zatvaranju prozora Meld će se minimizirati u područje obavijesti</string>
     <string name="learn_more">Saznajte više</string>
     <string name="lastfm_login_session_invalid">Nevažeći odgovor sesije</string>
     <string name="slider_track_thickness">Debljina klizača</string>
@@ -932,7 +932,7 @@
     <string name="menu_pause">Pauziraj</string>
     <string name="updates_auto_check">Automatski provjeravaj ima li ažuriranja</string>
     <string name="lastfm_invalid_credentials">Neispravno korisničko ime ili lozinka. Provjerite podatke za prijavu na Last.fm.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Lijevi klik na ikonu u području obavijesti otvara ili zatvara prozor Metrolista</string>
+    <string name="desktop_tray_toggle_on_click_desc">Lijevi klik na ikonu u području obavijesti otvara ili zatvara prozor Melda</string>
     <string name="update_downloading_manager">Preuzimanje upravitelja ažuriranja</string>
     <string name="liked_songs_subtitle">Vaše omiljene pjesme</string>
     <string name="choose_from_library">Odaberi iz biblioteke</string>
@@ -963,7 +963,7 @@
     <string name="export_as_format">Izvezi kao „%1$s”</string>
     <string name="statistics_share">Podijeli statistiku slušanja</string>
     <string name="recognition_no_match_message">Nismo uspjeli prepoznati ovu pjesmu.</string>
-    <string name="backup_restore_import_desc">Vrati rezervnu kopiju Metrolista. Aplikacija će se nakon uspješnog vraćanja ponovo pokrenuti.</string>
+    <string name="backup_restore_import_desc">Vrati rezervnu kopiju Melda. Aplikacija će se nakon uspješnog vraćanja ponovo pokrenuti.</string>
     <string name="settings_localization">Jezik i regija</string>
     <string name="lyrics_text_size">Veličina teksta pjesme</string>
     <string name="device_connect_unshareable_queue">Ovaj red sadrži lokalne datoteke i ne može se dijeliti.</string>
@@ -980,7 +980,7 @@
     <string name="settings_queue_description">Vraćanje reda, miješanje i automatska preuzimanja</string>
     <string name="blocked_songs_empty">Nema blokiranih pjesama</string>
     <string name="music_video_type">Muzički spot</string>
-    <string name="updates_version">Verzija Metrolista</string>
+    <string name="updates_version">Verzija Melda</string>
     <string name="close_fullscreen_player">Zatvori plejer preko cijelog ekrana</string>
     <string name="shortcut_previous_track">Prethodna pjesma</string>
     <string name="invalid_room_code">Nevažeći kod sobe</string>
@@ -1021,7 +1021,7 @@
     <string name="ai_translation_failed_key">AI prijevod nije uspio: ključ nije valjan ili je istekao</string>
     <string name="listen_together_log_kicked_from_room">Izbačeni ste iz sobe</string>
     <string name="yeah">Da!</string>
-    <string name="settings_updates_available_description">Dostupno je novo ažuriranje Metrolista</string>
+    <string name="settings_updates_available_description">Dostupno je novo ažuriranje Melda</string>
     <string name="appearance_slim_bottom_nav">Tanka donja navigacijska traka</string>
     <string name="menu_increase_volume">Pojačaj zvuk</string>
     <string name="ai_translation_for_track">Prijevod ove pjesme pomoću umjetne inteligencije</string>
@@ -1134,7 +1134,7 @@
     <string name="clear_recent_from_searches_question">Izbrisati pjesme iz nedavnih pretraživanja?</string>
     <string name="import_notification_partial">Broj pjesama uvezenih u „%2$s”: %1$d (nije pronađeno: %3$d)</string>
     <string name="video_stats_mv_source">Izvor muzičkog spota</string>
-    <string name="tap_to_play">Dodirnite za otvaranje Metrolista</string>
+    <string name="tap_to_play">Dodirnite za otvaranje Melda</string>
     <string name="music_video_quality_desc" tools:ignore="MissingTranslation">Podrazumijevana rezolucija muzičkih spotova</string>
     <string name="audio_boost">Pretpojačalo</string>
     <string name="ai_setup_daily_hint">Pokušajte sutra ili dodajte kredite na OpenRouteru da povećate dnevno ograničenje besplatnih zahtjeva. Promjenom modela nećete zaobići ovo ograničenje.</string>
@@ -1148,7 +1148,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Uvezena playlista</string>
     <string name="language_arabic">Arapski</string>
-    <string name="restore_in_progress">Vraćanje rezervne kopije…\nMetrolist će se automatski ponovo pokrenuti.</string>
+    <string name="restore_in_progress">Vraćanje rezervne kopije…\nMeld će se automatski ponovo pokrenuti.</string>
     <string name="menu_select_all">Odaberi sve</string>
     <string name="enable_landscape_scaling">Skaliranje u horizontalnom prikazu</string>
     <string name="listen_together_pending_suggestions">Prijedlozi na čekanju</string>
@@ -1204,11 +1204,11 @@
     <string name="menu_window">Prozor</string>
     <string name="ai_model_api_key_needed">Dodajte API ključ za učitavanje liste modela</string>
     <string name="updates_share_apk_error">Priprema APK-a aplikacije za dijeljenje nije uspjela.</string>
-    <string name="settings_supported_links_overview">Odaberite koji će se linkovi s YouTubea otvarati u Metrolistu</string>
+    <string name="settings_supported_links_overview">Odaberite koji će se linkovi s YouTubea otvarati u Meldu</string>
     <string name="recognition_match_found">Pronađeno je podudaranje</string>
     <string name="lyrics_hide_status_bar_fullscreen">Sakrij kontrole reprodukcije na cijelom ekranu</string>
     <string name="device_connect_grant_permission">Daj dozvolu</string>
-    <string name="settings_check_releases_summary">Provjeri ima li novijeg izdanja Metrolista na GitHubu</string>
+    <string name="settings_check_releases_summary">Provjeri ima li novijeg izdanja Melda na GitHubu</string>
     <string name="ai_translation_trigger_manual_description">Koristi prekidač u meniju teksta za svaku pjesmu zasebno</string>
     <string name="app_font_active">Aktivan</string>
     <string name="density_large">Veliko (125%)</string>
@@ -1223,7 +1223,7 @@
     <string name="unlock_queue">Otključaj red</string>
     <string name="add_to_top_of_queue">Dodaj na početak reda</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">Reproduciraj videozapise u malom plejeru</string>
-    <string name="discord_continue_in_browser">Nastavite prijavu na Discord u pregledniku. Kad završite, vratite se u Metrolist.</string>
+    <string name="discord_continue_in_browser">Nastavite prijavu na Discord u pregledniku. Kad završite, vratite se u Meld.</string>
     <string name="settings_app_layout_summary">Odaberite kako sadržaj i plejer dijele prozor</string>
     <string name="device_connect_pair_code_message">Provjerite odgovara li ovaj kod kodu na uređaju %1$s, a zatim odobrite uparivanje na oba uređaja.</string>
     <string name="enable_song_cache_desc">Automatski čuvaj pjesme u kešu tokom reprodukcije</string>
@@ -1297,7 +1297,7 @@
     <string name="page_load_failed_with_error">Učitavanje stranice nije uspjelo: %1$s</string>
     <string name="discord_error_denied">Discord je odbio autorizaciju.</string>
     <string name="song_already_in_playlist">%1$s je već na ovoj playlisti.</string>
-    <string name="tray_quit_metrolist">Zatvori Metrolist</string>
+    <string name="tray_quit_metrolist">Zatvori Meld</string>
     <string name="appearance_mini_player">Mali plejer</string>
     <string name="artwork">Naslovnica</string>
     <string name="device_connect_pair_same_account_message">%1$s koristi isti račun. Odobriti ovaj uređaj?</string>
@@ -1306,7 +1306,7 @@
     <string name="artist_monthly_audience">Mjesečna publika</string>
     <string name="playback_error_unknown">Nepoznata greška pri reprodukciji.</string>
     <string name="lyrics_romanization_larger_text_description">Odaberite hoće li se tekst pjesme ili prijepis na latinicu prikazati većim slovima kad su oba vidljiva.</string>
-    <string name="equalizer_usage_warning">Tim Metrolista ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
+    <string name="equalizer_usage_warning">Tim Melda ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
     <string name="settings_room_blocks_summary">Osobe kojima ste zabranili pridruživanje svojim sobama</string>
     <string name="duplicate_song">Duplikat pjesme</string>
     <string name="no_track_playing">Ništa ne svira</string>
@@ -1321,14 +1321,14 @@
     <string name="settings_floating_search_description">Otvori pretraživanje u istaknutom skočnom prozoru</string>
     <string name="could_not_add_to_playlist">Dodavanje u %1$s nije uspjelo: %2$s</string>
     <string name="home_unavailable">Početna stranica je nedostupna</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Desni klik na ikonu u području obavijesti otvara ili zatvara prozor Metrolista</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Desni klik na ikonu u području obavijesti otvara ili zatvara prozor Melda</string>
     <string name="blocked_artists_empty">Nema blokiranih izvođača</string>
     <string name="mute">Isključi zvuk</string>
     <string name="device_connect_beta">Beta</string>
     <string name="ai_test_connection">Provjeri vezu</string>
     <string name="listen_together_log_server_error">Greška servera</string>
     <string name="clearing_signin_session">Brisanje nedovršene sesije prijave…</string>
-    <string name="menu_about_metrolist">O Metrolistu</string>
+    <string name="menu_about_metrolist">O Meldu</string>
     <string name="song_cache_location_internal_desc">Skriveno u skladištu aplikacije</string>
     <string name="about_play_favorite_song">Želite li reproducirati njihovu omiljenu pjesmu?</string>
     <string name="download_not_found">Preuzimanje nije pronađeno</string>
@@ -1420,7 +1420,7 @@
     <string name="import_paste_apple_music_link">Zalijepi link s Apple Musica</string>
     <string name="select_all">Odaberi sve</string>
     <string name="restore_stage_reading_backup">Čitanje datoteke rezervne kopije</string>
-    <string name="discord_listen_to_metrolist">Slušaj Metrolist</string>
+    <string name="discord_listen_to_metrolist">Slušaj Meld</string>
     <string name="delete_all_recent_searches_question">Izbrisati sva nedavna pretraživanja?</string>
     <string name="listen_together_custom_server_name">Prilagođeni server</string>
     <string name="device_connect_offline">Van mreže</string>
@@ -1433,7 +1433,7 @@
     <string name="clear_recognition_history_question">Izbrisati historiju prepoznavanja?</string>
     <string name="menu_paste">Zalijepi</string>
     <string name="stored_clear_cache_title">Izbrisati sve keširane pjesme?</string>
-    <string name="restore_database_incompatible">Ova rezervna kopija koristi verziju baze podataka %1$d, a aplikacija podržava najviše verziju %2$d. Ažurirajte Metrolist i pokušajte ponovo.</string>
+    <string name="restore_database_incompatible">Ova rezervna kopija koristi verziju baze podataka %1$d, a aplikacija podržava najviše verziju %2$d. Ažurirajte Meld i pokušajte ponovo.</string>
     <string name="download_paused">Pauzirano</string>
     <string name="move_to_bottom">Pomjeri na dno</string>
     <string name="menu_switch_account">Promijeni račun…</string>
@@ -1501,7 +1501,7 @@
     <string name="error_title">Greška</string>
     <string name="lyrics_editor_save_error">Čuvanje vašeg teksta nije uspjelo. Pokušajte ponovo prije izlaska iz uređivača.</string>
     <string name="no_provider_results_found">Nijedan izvor nije vratio rezultate</string>
-    <string name="updates_available_title">Dostupan je Metrolist %1$s</string>
+    <string name="updates_available_title">Dostupan je Meld %1$s</string>
     <string name="history_playlist_monthly">Najslušanije pjesme mjeseca</string>
     <string name="device_connect_default_device_description">Pokreni reprodukciju na ovom uparenom uređaju kad je povezan. Odaberite „Nijedan” za uklanjanje podrazumijevanog uređaja.</string>
     <string name="import_deezer_selected_count">Odabrano: %1$d</string>
@@ -1534,7 +1534,7 @@
     <string name="density_slightly_large">Malo veće (115%)</string>
     <string name="ai_setup_browser_failed">Otvaranje preglednika nije uspjelo. Pokušajte ponovo.</string>
     <string name="ai_setup_verify_description">Odabirom opcije Gotovo šaljete kratak uzorak odabranom besplatnom modelu. Prijevod se uključuje tek nakon uspješne provjere.</string>
-    <string name="account_keyring_required">Za vraćanje računa Metrolistu je potreban pristup privjesku ključeva sistema. Otključajte privjesak. Metrolist će automatski pokušati ponovo.</string>
+    <string name="account_keyring_required">Za vraćanje računa Meldu je potreban pristup privjesku ključeva sistema. Otključajte privjesak. Meld će automatski pokušati ponovo.</string>
     <string name="language_chinese">Kineski</string>
     <string name="settings_quick_add_summary">Playlista za dugme „Dodaj u playlistu” u Android Autu</string>
     <string name="ai_provider_group_custom">Prilagođene krajnje tačke</string>
@@ -1582,7 +1582,7 @@
     <string name="saved_to_library">Sačuvano u biblioteku</string>
     <string name="no_bio_title">Biografija nije dostupna</string>
     <string name="app_font_downloading">Preuzima se %1$s…</string>
-    <string name="account_linux_keyring_required">Za vraćanje računa Metrolistu je potreban privjesak ključeva sistema. Instalirajte libsecret-tools ili paket svoje distribucije koji sadrži secret-tool i provjerite je li privjesak pokrenut i otključan. Metrolist će automatski pokušati ponovo.</string>
+    <string name="account_linux_keyring_required">Za vraćanje računa Meldu je potreban privjesak ključeva sistema. Instalirajte libsecret-tools ili paket svoje distribucije koji sadrži secret-tool i provjerite je li privjesak pokrenut i otključan. Meld će automatski pokušati ponovo.</string>
     <string name="widget_recognizer_name">Prepoznavanje muzike</string>
     <string name="device_connect_name_label">Naziv uređaja</string>
     <string name="compact_rounded">Kompaktno i zaobljeno</string>
@@ -1593,7 +1593,7 @@
     <string name="listen_together_entry_subtitle">Slušajte muziku s prijateljima u stvarnom vremenu.</string>
     <string name="statistics_choose_dates">Odaberi datume</string>
     <string name="new_releases">Nova izdanja</string>
-    <string name="updates_notification_title">Metrolist %1$s je spreman</string>
+    <string name="updates_notification_title">Meld %1$s je spreman</string>
     <string name="csv_mapping_title">Poveži kolone CSV-a</string>
     <string name="block_screenshots">Blokiraj snimke ekrana</string>
     <string name="reconnect">Ponovo se poveži</string>
@@ -1698,7 +1698,7 @@
     <string name="scrobble_tap_to_disconnect">Dodirnite za prekid veze</string>
     <string name="credits_windows_developer">Programer za Windows</string>
     <string name="make_available_offline">Omogući reprodukciju bez interneta</string>
-    <string name="settings_about_title">O Metrolistu</string>
+    <string name="settings_about_title">O Meldu</string>
     <string name="lyrics_curated_by">(poslao korisnik %1$s)</string>
     <string name="queue_move">Premjesti</string>
     <string name="device_connect_available">Dostupno</string>
@@ -1710,9 +1710,9 @@
     <string name="most_viewed_videos">Najgledaniji muzički spotovi</string>
     <string name="ai_setup_view_limits">Provjeri trenutna ograničenja</string>
     <string name="lyrics_romanization_syllable_description">Prikaži prijepis na latinicu ispod svake riječi u tekstu sinhroniziranom po riječima (kao u Apple Musicu)</string>
-    <string name="app_font_picker_desc">Odaberite datoteku TTF ili OTF. Metrolist je kopira u privatno skladište aplikacije.</string>
+    <string name="app_font_picker_desc">Odaberite datoteku TTF ili OTF. Meld je kopira u privatno skladište aplikacije.</string>
     <string name="listen_together_username_required">Korisničko ime je obavezno</string>
-    <string name="restore_replaces_data">Time se zamjenjuju trenutna podešavanja, podaci za prijavu, računi i podaci biblioteke. Metrolist će se automatski ponovo pokrenuti.</string>
+    <string name="restore_replaces_data">Time se zamjenjuju trenutna podešavanja, podaci za prijavu, računi i podaci biblioteke. Meld će se automatski ponovo pokrenuti.</string>
     <string name="settings_disable_wayland_fix_description">Isključi automatsko prepoznavanje skaliranja u sesijama Waylanda. Potrebno je ponovno pokretanje.</string>
     <string name="settings_normalization_summary">Ujednači glasnoću pjesama kako bi se izbjegle velike razlike</string>
     <string name="history_deleting_title">Brisanje stavke iz historije</string>
@@ -1797,7 +1797,7 @@
     <string name="listen_together_room_code">Kod sobe</string>
     <string name="adjust_audio_equalizer">Prilagodi ekvalizator zvuka</string>
     <string name="statistics">Statistika</string>
-    <string name="updates_no_updates">Metrolist je ažuran</string>
+    <string name="updates_no_updates">Meld je ažuran</string>
     <string name="auto_load_more_desc">Automatski dodaj slične pjesme kad se reprodukcija radija ili miksa približi kraju</string>
     <string name="voice_search">Glasovno pretraživanje</string>
     <string name="credits_license_name">Licenca</string>
@@ -1835,7 +1835,7 @@
     <string name="settings_color_hex">Heksadekadski kod boje</string>
     <string name="menu_shuffle_off">Isključeno</string>
     <string name="device_connect_account_unresolved">Identitet računa nije dostupan. Ponovo se prijavite na oba uređaja i odaberite isti YouTube kanal.</string>
-    <string name="ai_setup_account_description">OpenRouter povezuje Metrolist s modelima umjetne inteligencije koji prevode tekstove pjesama.</string>
+    <string name="ai_setup_account_description">OpenRouter povezuje Meld s modelima umjetne inteligencije koji prevode tekstove pjesama.</string>
     <string name="menu_copy_link">Kopiraj link</string>
     <string name="device_connect_pair_code_accessibility">Kod za uparivanje: %1$s</string>
     <string name="prompt_continue_playback">Pitaj prije nastavka reprodukcije</string>
@@ -1923,7 +1923,7 @@
     <string name="updates_share_apk">Podijeli APK aplikacije</string>
     <string name="rename_playlist">Preimenuj playlistu</string>
     <string name="refresh_home">Osvježi početnu stranicu</string>
-    <string name="desktop_omarchy_unsupported">Metrolist ne radi na distribuciji Omarchy. Koristite drugu distribuciju Linuxa, Windows 10 ili noviji ili macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld ne radi na distribuciji Omarchy. Koristite drugu distribuciju Linuxa, Windows 10 ili noviji ili macOS.</string>
     <string name="settings_lyrics_sources_overview">Omogućite izvore tekstova pjesama i odredite njihov prioritet</string>
     <string name="settings_fonts_overview">Odabir i uvoz fontova</string>
     <string name="ai_setup_rate_hint">Pričekajte pa pokušajte ponovo ili odaberite drugi besplatan model. OpenRouter ograničava broj besplatnih zahtjeva u minuti i po danu. Promjena modela možda neće zaobići ograničenje računa.</string>
@@ -2025,7 +2025,7 @@
     <string name="ai_setup_response_hint">Model nije vratio upotrebljiv prijevod. Pokušajte ponovo ili odaberite drugi besplatan model.</string>
     <string name="prefer_word_synced_lyrics">Daj prednost tekstovima sinhroniziranima po riječima</string>
     <string name="app_version">Verzija aplikacije</string>
-    <string name="updates_release_notes_title">Novosti u Metrolistu %1$s</string>
+    <string name="updates_release_notes_title">Novosti u Meldu %1$s</string>
     <string name="downloads_empty_hint">Pjesme koje čuvate za slušanje bez interneta prikazivat će se ovdje dok se preuzimaju.</string>
     <string name="discord_status_authorizing">Autorizacija…</string>
     <string name="playback_error_unknown_resolution">Nepoznata greška pri pronalaženju prijenosa.</string>
@@ -2043,7 +2043,7 @@
     <string name="clear_collection_confirm">Očistiti %1$s?</string>
     <string name="hide_from_home">Sakrij s početne stranice</string>
     <string name="language_korean">Korejski</string>
-    <string name="side_menu_welcome">Dobro došli u Metrolist</string>
+    <string name="side_menu_welcome">Dobro došli u Meld</string>
     <string name="appearance_floating_bottom_nav_description">Prikaži plutajuću traku iznad područja navigacije sistema s karticama Početna i Biblioteka te zasebnim dugmetom za pretraživanje.</string>
     <string name="settings_auto_playlist_summary">Prikaži ovu automatsku playlistu u biblioteci</string>
     <string name="video_stats_video_codec">Videokodek</string>
@@ -2074,7 +2074,7 @@
     <string name="share_song">Podijeli pjesmu</string>
     <string name="settings_privacy_security">Privatnost i sigurnost</string>
     <string name="lyrics_capability_line_syllable">Po stihovima i slogovima</string>
-    <string name="updates_status_current">Ažurirano na Metrolist %1$s</string>
+    <string name="updates_status_current">Ažurirano na Meld %1$s</string>
     <string name="song_liked">Označili ste da vam se sviđa ova pjesma</string>
     <string name="suggest_track">Predloži pjesmu</string>
     <string name="uploading_action">Prijenos</string>
@@ -2086,7 +2086,7 @@
     <string name="import_spotify_account_playlists">Odaberi iz biblioteke na Spotifyju</string>
     <string name="continue_playback_message">Nastaviti reprodukciju pjesme „%1$s”?</string>
     <string name="more_options">Više opcija</string>
-    <string name="spotify_choose_playlists_supporting">Odaberite playliste koje želite uvesti u Metrolist.</string>
+    <string name="spotify_choose_playlists_supporting">Odaberite playliste koje želite uvesti u Meld.</string>
     <string name="media_details">Detalji o mediju</string>
     <string name="theme_palette_tonal_spot">Tonski naglasak</string>
     <string name="download_completion_summary">Preuzeto: %1$d, neuspješno: %2$d</string>
@@ -2094,7 +2094,7 @@
     <string name="channel_switch_browse_hint">Na stranici YouTube Musica otvorite meni profilne slike i odaberite svoj kanal, a zatim odaberite %1$s.</string>
     <string name="music_video_quality_auto" tools:ignore="MissingTranslation">Automatski</string>
     <string name="restore_hidden_item_message">Ponovo prikazati „%1$s”?</string>
-    <string name="play_on_app">Reproduciraj u Metrolistu</string>
+    <string name="play_on_app">Reproduciraj u Meldu</string>
     <string name="queue_youtube_history_when_offline_desc">Aplikacija čuva izvještaje o slušanju na ovom uređaju i ponovo ih pokušava poslati kad se veza obnovi ako je pokrenuta. Dok je historija pauzirana, ne bilježi reprodukcije.</string>
     <string name="download_cancel_all">Otkaži sve</string>
     <string name="devtools_render_backend">Pogon za iscrtavanje</string>
@@ -2175,7 +2175,7 @@
     <string name="removed_from_library">Uklonjeno iz biblioteke</string>
     <string name="top_playlist_subtitle">Na osnovu vaše historije reprodukcije</string>
     <string name="listen_together_host_action">Budi domaćin</string>
-    <string name="restore_backup_desc">Uvezi rezervnu kopiju Metrolista s Androida ili računara i ponovo pokreni aplikaciju</string>
+    <string name="restore_backup_desc">Uvezi rezervnu kopiju Melda s Androida ili računara i ponovo pokreni aplikaciju</string>
     <string name="spotify_login_waiting">Čeka se prijava na Spotify…</string>
     <string name="no_episode_description">Nema dostupnog opisa za ovu epizodu.</string>
     <string name="album_order_original">Redoslijed na albumu</string>
@@ -2241,7 +2241,7 @@
     <string name="duration">Trajanje</string>
     <string name="settings_log_directory_summary">Pregledajte sačuvane datoteke dnevnika u upravitelju datoteka</string>
     <string name="token_login_sensitive_warning_generic">NEMOJTE dijeliti token.</string>
-    <string name="credits_license_desc">Metrolist se distribuira pod licencom GPL-3.0</string>
+    <string name="credits_license_desc">Meld se distribuira pod licencom GPL-3.0</string>
     <string name="update_pending">Ažuriranje na čekanju</string>
     <string name="token_login_title">Token za prijavu</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2271,14 +2271,14 @@
     <string name="sensitive_backup">Rezervna kopija s osjetljivim podacima</string>
     <string name="import_error_empty_input">Unos ne može biti prazan</string>
     <string name="stored_remove_selected_message">Odabrane sačuvane audiodatoteke bit će izbrisane.</string>
-    <string name="settings_notification_access_summary">Odaberite koja obavještenja Android dozvoljava Metrolistu</string>
+    <string name="settings_notification_access_summary">Odaberite koja obavještenja Android dozvoljava Meldu</string>
     <string name="app_icon_original">Originalno</string>
     <string name="device_connect_enable">Omogući</string>
     <string name="updates_nightly_builds">Noćne verzije</string>
     <string name="listen_together_disconnected">Veza je prekinuta</string>
     <string name="album_charts">Najpopularniji albumi</string>
     <string name="lyrics_text_color">Boja teksta pjesme</string>
-    <string name="discord_error_connection_failed">Povezivanje s Discordom nije uspjelo. Metrolist će automatski pokušati ponovo.</string>
+    <string name="discord_error_connection_failed">Povezivanje s Discordom nije uspjelo. Meld će automatski pokušati ponovo.</string>
     <string name="lyrics_hide_status_bar_fullscreen_desc">Sakrij kontrole reprodukcije kad je tekst pjesme preko cijelog ekrana</string>
     <string name="hide_queue">Sakrij red</string>
     <string name="playlist_direction_descending">Redoslijed: silazni</string>
@@ -2327,7 +2327,7 @@
     <string name="switch_youtube_channel">Promijeni YouTube kanal</string>
     <string name="android_auto_pinned_playlists_count">Zakačeno: %1$d od %2$d</string>
     <string name="done">Gotovo</string>
-    <string name="create_backup_dialog_title">Napravi rezervnu kopiju Metrolista</string>
+    <string name="create_backup_dialog_title">Napravi rezervnu kopiju Melda</string>
     <string name="menu_back">Nazad</string>
     <string name="spotify_session_read_failed">Čitanje sesije Spotifyja nije uspjelo.</string>
     <string name="unknown_artist">Nepoznat izvođač</string>
@@ -2387,7 +2387,7 @@
     <string name="loudness_value">%1$s dB</string>
     <string name="clipboard_copy_failed">Kopiranje u međuspremnik nije uspjelo</string>
     <string name="lyrics_search_online_query">%1$s %2$s tekst pjesme</string>
-    <string name="playlist_cover_local">Samo u Metrolistu</string>
+    <string name="playlist_cover_local">Samo u Meldu</string>
     <string name="playlist_cover_local_description">Promijenite naslovnicu na ovom uređaju bez promjene na YouTube Musicu.</string>
     <string name="playlist_cover_youtube">Sinhroniziraj s YouTube Musicom</string>
     <string name="edit_playlist_cover_note">Za sinhronizaciju naslovnice playliste s YouTube Musicom potreban je Google račun potvrđen telefonskim brojem.</string>
@@ -2505,7 +2505,7 @@
     <string name="automatic_backup_daily">Dnevno</string>
     <string name="automatic_backup_weekly">Sedmično</string>
     <string name="automatic_backup_monthly">Mjesečno</string>
-    <string name="automatic_backup_location">Rezervne kopije ostaju na ovom uređaju. Mobilni operativni sistemi mogu odgoditi njihovu izradu. Na računarima se kopije izrađuju dok je Metrolist otvoren.</string>
+    <string name="automatic_backup_location">Rezervne kopije ostaju na ovom uređaju. Mobilni operativni sistemi mogu odgoditi njihovu izradu. Na računarima se kopije izrađuju dok je Meld otvoren.</string>
     <string name="automatic_backup_restore">Vrati automatsku rezervnu kopiju</string>
     <string name="automatic_backup_restore_empty">Nema dostupnih automatskih rezervnih kopija.</string>
     <string name="automatic_backup_restore_desc">Odaberite sačuvanu automatsku rezervnu kopiju za vraćanje.</string>
@@ -2565,11 +2565,11 @@
     <string name="monochrome_player_controls_description">Umjesto boja teme koristi bijelu dugmad u tamnom načinu rada i crnu u svijetlom</string>
     <string name="player_actions_at_bottom">Radnje plejera na dnu</string>
     <string name="player_actions_at_bottom_description">Premjesti kontrole za sažimanje, emitiranje i videozapis na dno, nadohvat palca</string>
-    <string name="updates_installing_prompt_description">Ako se pojavi zahtjev sistema za ažuriranje, potvrdite ga. Metrolist će se nakratko zatvoriti dok Android primjenjuje ažuriranje.</string>
+    <string name="updates_installing_prompt_description">Ako se pojavi zahtjev sistema za ažuriranje, potvrdite ga. Meld će se nakratko zatvoriti dok Android primjenjuje ažuriranje.</string>
     <string name="updates_install_prompt_notification_title">Ažuriranje je spremno za instalaciju</string>
     <string name="updates_install_prompt_notification_text">Dodirnite za potvrdu Androidova zahtjeva za ažuriranje</string>
     <string name="updates_install_failed_title">Instalacija ažuriranja nije uspjela</string>
-    <string name="updates_install_failed_notification_title">Ažuriranje Metrolista nije uspjelo</string>
+    <string name="updates_install_failed_notification_title">Ažuriranje Melda nije uspjelo</string>
     <string name="updates_install_failed_notification_text">Dodirnite za prikaz pojedinosti o ažuriranju i ponovni pokušaj</string>
     <string name="updates_install_status_blocked">Sistem ili sigurnosna podešavanja uređaja blokirali su instalaciju.</string>
     <string name="updates_install_status_conflict">Preuzeti paket u sukobu je s trenutno instaliranom aplikacijom.</string>
@@ -2740,7 +2740,7 @@
     <string name="account_logout_message">Odjavit ćete se s računa za YouTube Music na ovom uređaju. Preuzeti i lokalni sadržaj ostat će dostupni.</string>
     <string name="account_downloading_nightly_update">Preuzimanje noćnog ažuriranja</string>
     <string name="account_nightly_update_available">Dostupna je nova noćna verzija</string>
-    <string name="webview_runtime_unavailable">Ugrađeni preglednik nije se mogao pokrenuti. Instalirajte ili popravite Microsoft Edge WebView2 Runtime pa ponovo pokrenite Metrolist.</string>
+    <string name="webview_runtime_unavailable">Ugrađeni preglednik nije se mogao pokrenuti. Instalirajte ili popravite Microsoft Edge WebView2 Runtime pa ponovo pokrenite Meld.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">Preskočena je %1$d playlista sa Spotifyja bez pjesama za uvoz.</item>
         <item quantity="few">Preskočene su %1$d playliste sa Spotifyja bez pjesama za uvoz.</item>
@@ -2843,7 +2843,7 @@
     <string name="youtube_request_failed">Učitavanje sadržaja s YouTube Musica nije uspjelo. Pokušajte ponovo.</string>
     <string name="youtube_request_failed_http">YouTube Music nije mogao dovršiti zahtjev (HTTP %1$d). Pokušajte kasnije.</string>
     <string name="artist_about_title">O izvođaču</string>
-    <string name="settings_stop_on_close_summary">Zaustavi reprodukciju kad se Metrolist povlačenjem ukloni iz nedavnih aplikacija. Na Android TV-u reprodukcija se pauzira i pri izlasku iz aplikacije.</string>
+    <string name="settings_stop_on_close_summary">Zaustavi reprodukciju kad se Meld povlačenjem ukloni iz nedavnih aplikacija. Na Android TV-u reprodukcija se pauzira i pri izlasku iz aplikacije.</string>
     <string name="settings_resume_prompt_summary">Važi samo ako je reprodukcija bila aktivna pri zatvaranju aplikacije</string>
     <string name="lyrics_share_square_image">Kvadratna slika</string>
     <string name="lyrics_share_story_image">Slika za priču</string>
@@ -2852,7 +2852,7 @@
     <string name="discord_preview_edit_hint">Dodirnite red u pregledu da ga uredite</string>
     <string name="discord_time_left">Preostalo: %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Pritisnuli ste Reproduciraj.</string>
     <string name="wrapped_time_heading">Dobro provedeno vrijeme</string>
@@ -2891,8 +2891,8 @@
     <string name="car_lights_enable">Omogući svjetla u automobilu</string>
     <string name="car_lights_enable_description">Šalji boje teme svjetlima u automobilu putem Bluetootha</string>
     <string name="car_lights_auto_connect">Automatsko povezivanje</string>
-    <string name="car_lights_auto_connect_description">Poveži se sa sačuvanim svjetlima u dometu dok je Metrolist pokrenut</string>
-    <string name="car_lights_auto_connect_description_legacy">Poveži se dok je Metrolist otvoren ili reproducira muziku. Android 10 i 11 ograničavaju pretraživanje u pozadini.</string>
+    <string name="car_lights_auto_connect_description">Poveži se sa sačuvanim svjetlima u dometu dok je Meld pokrenut</string>
+    <string name="car_lights_auto_connect_description_legacy">Poveži se dok je Meld otvoren ili reproducira muziku. Android 10 i 11 ograničavaju pretraživanje u pozadini.</string>
     <string name="car_lights_zone_all">Boja svjetla</string>
     <string name="car_lights_status">Status</string>
     <string name="car_lights_status_off">Nije povezano</string>
@@ -2927,7 +2927,7 @@
     <string name="car_lights_vivid_description">Povećaj zasićenost blijedih boja teme na LED svjetlima</string>
     <string name="car_lights_send_now">Pošalji boje sada</string>
     <string name="car_lights_send_now_description">Ponovo pošalji trenutne boje teme</string>
-    <string name="linux_audio_legacy_fallback">Metrolist na Linuxu koristi PipeWire za zvuk. PipeWire nije dostupan pa se za reprodukciju koristi stari audioizlaz. Korisnici PulseAudija mogu nastaviti slušati ili prijeći na PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld na Linuxu koristi PipeWire za zvuk. PipeWire nije dostupan pa se za reprodukciju koristi stari audioizlaz. Korisnici PulseAudija mogu nastaviti slušati ili prijeći na PipeWire.</string>
     <plurals name="import_playlists_notice">
         <item quantity="one">Uvoz: %1$s s %2$d playliste. Uvoz će se odvijati u pozadini. Primit ćete obavijest kad završi.</item>
         <item quantity="few">Uvoz: %1$s s %2$d playliste. Uvoz će se odvijati u pozadini. Primit ćete obavijest kad završi.</item>

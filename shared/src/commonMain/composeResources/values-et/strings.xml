@@ -655,7 +655,7 @@
     <string name="system_equalizer_unavailable">Süsteemi ekvalaiser pole saadaval. Alusta selles seadmes esitamist ja veendu, et ekvalaiserirakendus on installitud.</string>
     <string name="settings_discord_advanced_summary">Kuva tegevusmallid ja kohandatud linginupud</string>
     <string name="updates_installing_description">Uuenduse allalaadimine ja installimine</string>
-    <string name="updates_channel_description">Teavitused Metrolisti uute versioonide kohta</string>
+    <string name="updates_channel_description">Teavitused Meldi uute versioonide kohta</string>
     <string name="playlist_imports_title">Esitusloendite import</string>
     <string name="import_error_details_summary">%1$d lugu ei saanud laadida või neile ei leitud vastet:</string>
     <string name="search_placeholder">Otsi muusikat…</string>
@@ -806,7 +806,7 @@
     <string name="podcast">Taskuhääling</string>
     <string name="play_next_desc">Lisa esitusjärjekorra algusse</string>
     <string name="lyrics_provider_better_lyrics_description">Sõnahaaval sünkroonitud TTML koos lauljate rollide, taustavokaali ja transliteratsioonidega, kui need on saadaval</string>
-    <string name="restoring_backup">Varukoopia taastamine…\nMetrolist käivitub automaatselt uuesti.</string>
+    <string name="restoring_backup">Varukoopia taastamine…\nMeld käivitub automaatselt uuesti.</string>
     <string name="settings_library_grid_columns">Muusikakogu ruudustiku veerud</string>
     <string name="spotify_import_alert_title">Import Spotifyst</string>
     <string name="ai_provider">Teenusepakkuja</string>
@@ -921,7 +921,7 @@
     <string name="listen_together_guest_choice_title">Kuula koos</string>
     <string name="updates_notifications">Uuenduste teavitused</string>
     <string name="csv_first_row_header">Esimene rida on päis</string>
-    <string name="backup_picker_title">Taasta Metrolisti varukoopia</string>
+    <string name="backup_picker_title">Taasta Meldi varukoopia</string>
     <string name="cache_size_warning_message">Uus vahemälu ülempiir on praegusest kasutusest (%1$s) väiksem. Uue piirangu järgimiseks võib rakendus asukohast „%2$s“ mõned failid eemaldada. Kas jätkata?</string>
     <string name="device_connect_device_type_desktop">Arvuti</string>
     <string name="scrobble_enable">Kuulamiste registreerimine</string>
@@ -1024,7 +1024,7 @@
     <string name="device_connect_direct_address">IP-aadress ja port</string>
     <string name="listen_together_how_it_works_bullets">• Võõrustajaks saamiseks loo ruum\n• Jaga ruumi koodi sõpradega\n• Külalised saavad koodi abil ruumiga liituda\n• Ainult võõrustaja saab esitust juhtida</string>
     <string name="density_very_compact">Väga kompaktne (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Akna sulgemisel minimeeritakse Metrolist süsteemisalve</string>
+    <string name="desktop_minimize_to_tray_desc">Akna sulgemisel minimeeritakse Meld süsteemisalve</string>
     <string name="learn_more">Lisateave</string>
     <string name="lastfm_login_session_invalid">Kehtetu seansivastus</string>
     <string name="slider_track_thickness">Liuguri paksus</string>
@@ -1040,7 +1040,7 @@
     <string name="menu_pause">Paus</string>
     <string name="updates_auto_check">Otsi uuendusi automaatselt</string>
     <string name="lastfm_invalid_credentials">Vale kasutajanimi või parool. Kontrolli oma Last.fm-i sisselogimisandmeid.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Vasakklõps süsteemisalve ikoonil avab või sulgeb Metrolisti akna</string>
+    <string name="desktop_tray_toggle_on_click_desc">Vasakklõps süsteemisalve ikoonil avab või sulgeb Meldi akna</string>
     <string name="update_downloading_manager">Uuendushalduri allalaadimine</string>
     <string name="liked_songs_subtitle">Sinu lemmiklood</string>
     <string name="tray_pause">Paus</string>
@@ -1067,7 +1067,7 @@
     <string name="export_as_format">Ekspordi nimega „%1$s“</string>
     <string name="statistics_share">Jaga kuulamisstatistikat</string>
     <string name="recognition_no_match_message">Seda lugu ei õnnestunud tuvastada.</string>
-    <string name="backup_restore_import_desc">Taasta Metrolisti varukoopia. Pärast edukat taastamist käivitub rakendus uuesti.</string>
+    <string name="backup_restore_import_desc">Taasta Meldi varukoopia. Pärast edukat taastamist käivitub rakendus uuesti.</string>
     <string name="settings_localization">Keel ja piirkond</string>
     <string name="device_connect_unshareable_queue">See esitusjärjekord sisaldab kohalikke faile ja seda ei saa jagada.</string>
     <string name="updates_date">Kuupäev</string>
@@ -1081,7 +1081,7 @@
     <string name="settings_queue_description">Esitusjärjekorra taastamine, juhuesitus ja automaatsed allalaadimised</string>
     <string name="blocked_songs_empty">Blokeeritud lugusid pole</string>
     <string name="music_video_type">Muusikavideo</string>
-    <string name="updates_version">Metrolisti versioon</string>
+    <string name="updates_version">Meldi versioon</string>
     <string name="close_fullscreen_player">Sulge täisekraanil mängija</string>
     <string name="shortcut_previous_track">Eelmine lugu</string>
     <string name="invalid_room_code">Kehtetu ruumi kood</string>
@@ -1226,7 +1226,7 @@
     <string name="clear_recent_from_searches_question">Kas eemaldada lood hiljutistest otsingutest?</string>
     <string name="import_notification_partial">Esitusloendisse „%2$s“ imporditi %1$d lugu (%3$d jäi leidmata)</string>
     <string name="video_stats_mv_source">Muusikavideo allikas</string>
-    <string name="tap_to_play">Metrolisti avamiseks puuduta</string>
+    <string name="tap_to_play">Meldi avamiseks puuduta</string>
     <string name="audio_boost">Eelvõimendi</string>
     <string name="ai_setup_daily_hint">Proovi homme uuesti või lisa OpenRouteris krediiti, et suurendada tasuta päringute päevalimiiti. Mudeli vahetamine seda piirangut ei kõrvalda.</string>
     <string name="statistics_calendar_mode">Kalender</string>
@@ -1239,7 +1239,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Imporditud esitusloend</string>
     <string name="language_arabic">Araabia</string>
-    <string name="restore_in_progress">Varukoopia taastamine…\nMetrolist käivitub automaatselt uuesti.</string>
+    <string name="restore_in_progress">Varukoopia taastamine…\nMeld käivitub automaatselt uuesti.</string>
     <string name="menu_select_all">Vali kõik</string>
     <string name="enable_landscape_scaling">Rõhtpaigutuse mastaap</string>
     <string name="listen_together_pending_suggestions">Ootel soovitused</string>
@@ -1286,11 +1286,11 @@
     <string name="menu_window">Aken</string>
     <string name="ai_model_api_key_needed">Mudelite loendi laadimiseks lisa API-võti</string>
     <string name="updates_share_apk_error">Rakenduse APK-faili ei saanud jagamiseks ette valmistada.</string>
-    <string name="settings_supported_links_overview">Vali, millised YouTube'i lingid avanevad Metrolistis</string>
+    <string name="settings_supported_links_overview">Vali, millised YouTube'i lingid avanevad Meldis</string>
     <string name="recognition_match_found">Vaste leitud</string>
     <string name="lyrics_hide_status_bar_fullscreen">Peida täisekraanil esitusnupud</string>
     <string name="device_connect_grant_permission">Anna luba</string>
-    <string name="settings_check_releases_summary">Otsi GitHubist Metrolisti uuemat versiooni</string>
+    <string name="settings_check_releases_summary">Otsi GitHubist Meldi uuemat versiooni</string>
     <string name="ai_translation_trigger_manual_description">Kasuta iga loo puhul laulusõnade menüüs olevat lülitit</string>
     <string name="app_font_active">Aktiivne</string>
     <string name="density_large">Suur (125%)</string>
@@ -1304,7 +1304,7 @@
     <string name="unlock_queue">Ava esitusjärjekorra lukk</string>
     <string name="add_to_top_of_queue">Lisa esitusjärjekorra algusse</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">Esita videoid minimängijas</string>
-    <string name="discord_continue_in_browser">Jätka Discordi sisselogimist brauseris. Kui oled lõpetanud, naase Metrolisti.</string>
+    <string name="discord_continue_in_browser">Jätka Discordi sisselogimist brauseris. Kui oled lõpetanud, naase Meldi.</string>
     <string name="settings_app_layout_summary">Vali, kuidas sisu ja mängija aknas ruumi jagavad</string>
     <string name="device_connect_pair_code_message">Veendu, et seadmes %1$s kuvatakse sama kood, ja kinnita sidumine mõlemas seadmes.</string>
     <string name="start">Alusta</string>
@@ -1368,7 +1368,7 @@
     <string name="android_auto_driving_playlists">Esitusloendid autos kuulamiseks</string>
     <string name="page_load_failed_with_error">Lehe laadimine nurjus: %1$s</string>
     <string name="song_already_in_playlist">„%1$s“ on juba selles esitusloendis.</string>
-    <string name="tray_quit_metrolist">Sulge Metrolist</string>
+    <string name="tray_quit_metrolist">Sulge Meld</string>
     <string name="appearance_mini_player">Minimängija</string>
     <string name="artwork">Kaanepilt</string>
     <string name="device_connect_pair_same_account_message">Seade %1$s kasutab sama kontot. Kas kinnitada see seade?</string>
@@ -1377,7 +1377,7 @@
     <string name="artist_monthly_audience">Kuulajaid kuus</string>
     <string name="playback_error_unknown">Tundmatu esitusviga.</string>
     <string name="lyrics_romanization_larger_text_description">Vali, kas mõlema kuvamisel näidatakse suuremalt laulusõnu või latiniseeringut.</string>
-    <string name="equalizer_usage_warning">Metrolisti meeskond ei vastuta selle eest, kuidas sa MetroEQ-d kasutad.</string>
+    <string name="equalizer_usage_warning">Meldi meeskond ei vastuta selle eest, kuidas sa MetroEQ-d kasutad.</string>
     <string name="settings_room_blocks_summary">Inimesed, kellel oled keelanud oma ruumidega liituda</string>
     <string name="duplicate_song">Korduv lugu</string>
     <string name="no_track_playing">Esitus ei käi</string>
@@ -1391,14 +1391,14 @@
     <string name="choose_cover_image">Vali pilt</string>
     <string name="settings_floating_search_description">Ava otsing ekraani keskel hüpikaknas</string>
     <string name="could_not_add_to_playlist">Loendisse „%1$s“ lisamine nurjus: %2$s</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Paremklõps süsteemisalve ikoonil avab või sulgeb Metrolisti akna</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Paremklõps süsteemisalve ikoonil avab või sulgeb Meldi akna</string>
     <string name="blocked_artists_empty">Blokeeritud esitajaid pole</string>
     <string name="mute">Vaigista</string>
     <string name="device_connect_beta">Beeta</string>
     <string name="ai_test_connection">Kontrolli ühendust</string>
     <string name="listen_together_log_server_error">Serveri viga</string>
     <string name="clearing_signin_session">Pooleli jäänud sisselogimisseansi kustutamine…</string>
-    <string name="menu_about_metrolist">Metrolisti teave</string>
+    <string name="menu_about_metrolist">Meldi teave</string>
     <string name="about_play_favorite_song">Kas soovid kuulata tema lemmiklugu?</string>
     <string name="download_not_found">Allalaaditud faili ei leitud</string>
     <string name="playback_error_unable_to_play_link">Selle lingi sisu ei saa esitada.</string>
@@ -1489,7 +1489,7 @@
     <string name="clear_recognition_history_question">Kas kustutada tuvastusajalugu?</string>
     <string name="menu_paste">Kleebi</string>
     <string name="stored_clear_cache_title">Kas eemaldada vahemälust kõik lood?</string>
-    <string name="restore_database_incompatible">See varukoopia kasutab andmebaasi versiooni %1$d, kuid rakendus toetab kuni versiooni %2$d. Uuenda Metrolisti ja proovi uuesti.</string>
+    <string name="restore_database_incompatible">See varukoopia kasutab andmebaasi versiooni %1$d, kuid rakendus toetab kuni versiooni %2$d. Uuenda Meldi ja proovi uuesti.</string>
     <string name="move_to_bottom">Liiguta lõppu</string>
     <string name="menu_switch_account">Vaheta kontot…</string>
     <string name="lyrics_provider_unknown_description">Täiendav laulusõnade allikas</string>
@@ -1550,7 +1550,7 @@
     <string name="error_title">Viga</string>
     <string name="lyrics_editor_save_error">Sinu laulusõnu ei saanud salvestada. Proovi enne redaktorist väljumist uuesti.</string>
     <string name="no_provider_results_found">Allikatest ei leitud tulemusi</string>
-    <string name="updates_available_title">Metrolist %1$s on saadaval</string>
+    <string name="updates_available_title">Meld %1$s on saadaval</string>
     <string name="device_connect_default_device_description">Alusta esitust selles seotud seadmes, kui see on ühendatud. Vaikevaliku eemaldamiseks vali „Puudub“.</string>
     <string name="import_deezer_selected_count">%1$d valitud</string>
     <string name="token_login_saving">Pääsmiku kontrollimine…</string>
@@ -1581,7 +1581,7 @@
     <string name="density_slightly_large">Veidi suurem (115%)</string>
     <string name="ai_setup_browser_failed">Brauserit ei saanud avada. Proovi uuesti.</string>
     <string name="ai_setup_verify_description">Nupp „Valmis“ saadab sinu valitud tasuta mudelile lühikese näidise. Tõlkimine lülitub sisse alles siis, kui katse õnnestub.</string>
-    <string name="account_keyring_required">Metrolist vajab sinu konto taastamiseks juurdepääsu süsteemi võtmehoidjale. Ava võtmehoidja lukk. Metrolist proovib automaatselt uuesti.</string>
+    <string name="account_keyring_required">Meld vajab sinu konto taastamiseks juurdepääsu süsteemi võtmehoidjale. Ava võtmehoidja lukk. Meld proovib automaatselt uuesti.</string>
     <string name="language_chinese">Hiina</string>
     <string name="settings_quick_add_summary">Android Auto nupu „Lisa esitusloendisse“ sihtloend</string>
     <string name="ai_provider_group_custom">Kohandatud lõpp-punktid</string>
@@ -1622,7 +1622,7 @@
     <string name="saved_to_library">Muusikakogusse salvestatud</string>
     <string name="no_bio_title">Elulugu pole saadaval</string>
     <string name="app_font_downloading">Allalaadimine: %1$s…</string>
-    <string name="account_linux_keyring_required">Metrolist vajab sinu konto taastamiseks süsteemi võtmehoidjat. Installi libsecret-tools või oma distributsiooni pakett, mis sisaldab tööriista secret-tool, ja veendu, et võtmehoidja töötab ning on lukust avatud. Metrolist proovib automaatselt uuesti.</string>
+    <string name="account_linux_keyring_required">Meld vajab sinu konto taastamiseks süsteemi võtmehoidjat. Installi libsecret-tools või oma distributsiooni pakett, mis sisaldab tööriista secret-tool, ja veendu, et võtmehoidja töötab ning on lukust avatud. Meld proovib automaatselt uuesti.</string>
     <string name="widget_recognizer_name">Muusikatuvastaja</string>
     <string name="device_connect_name_label">Seadme nimi</string>
     <string name="compact_rounded">Kompaktne ja ümar</string>
@@ -1631,7 +1631,7 @@
     <string name="artwork_sources">Kaanepiltide allikad</string>
     <string name="listen_together_entry_subtitle">Kuula sõpradega muusikat reaalajas.</string>
     <string name="statistics_choose_dates">Vali kuupäevad</string>
-    <string name="updates_notification_title">Metrolist %1$s on valmis</string>
+    <string name="updates_notification_title">Meld %1$s on valmis</string>
     <string name="csv_mapping_title">Seosta CSV-faili veerud</string>
     <string name="reconnect">Ühenda uuesti</string>
     <string name="select_download_directory">Vali allalaadimiskaust</string>
@@ -1735,9 +1735,9 @@
     <string name="share_lyrics">Jaga laulusõnu</string>
     <string name="ai_setup_view_limits">Kontrolli praeguseid piiranguid</string>
     <string name="lyrics_romanization_syllable_description">Kuva sõnahaaval sünkroonitud laulusõnades iga sõna all latiniseering nagu Apple Musicus</string>
-    <string name="app_font_picker_desc">Vali TTF- või OTF-fail. Metrolist kopeerib selle rakenduse privaatsesse salvestusruumi.</string>
+    <string name="app_font_picker_desc">Vali TTF- või OTF-fail. Meld kopeerib selle rakenduse privaatsesse salvestusruumi.</string>
     <string name="listen_together_username_required">Kasutajanimi on kohustuslik</string>
-    <string name="restore_replaces_data">See asendab praegused seaded, sisselogimisandmed, kontod ja muusikakogu andmed. Metrolist käivitub automaatselt uuesti.</string>
+    <string name="restore_replaces_data">See asendab praegused seaded, sisselogimisandmed, kontod ja muusikakogu andmed. Meld käivitub automaatselt uuesti.</string>
     <string name="settings_disable_wayland_fix_description">Lülita Waylandi seanssides välja kuvamastaabi automaatne tuvastamine. Vajab taaskäivitamist.</string>
     <string name="settings_normalization_summary">Ühtlusta lugude helitugevust, et vältida suuri erinevusi</string>
     <string name="history_deleting_title">Ajalookirje kustutamine</string>
@@ -1808,7 +1808,7 @@
     <string name="listen_together_room_code">Ruumi kood</string>
     <string name="adjust_audio_equalizer">Reguleeri ekvalaiserit</string>
     <string name="statistics">Statistika</string>
-    <string name="updates_no_updates">Metrolist on ajakohane</string>
+    <string name="updates_no_updates">Meld on ajakohane</string>
     <string name="voice_search">Häälotsing</string>
     <string name="allow_song_to_be_liked_again">Luba see lugu uuesti meeldivaks märkida</string>
     <string name="menu_seek_backward">Keri tagasi</string>
@@ -1838,7 +1838,7 @@
     <string name="settings_color_hex">Värvi kuueteistkümnendkood</string>
     <string name="menu_shuffle_off">Väljas</string>
     <string name="device_connect_account_unresolved">Kontot ei saanud tuvastada. Logi mõlemas seadmes uuesti sisse ja vali sama YouTube'i kanal.</string>
-    <string name="ai_setup_account_description">OpenRouter ühendab Metrolisti tehisarumudelitega, mis tõlgivad laulusõnu.</string>
+    <string name="ai_setup_account_description">OpenRouter ühendab Meldi tehisarumudelitega, mis tõlgivad laulusõnu.</string>
     <string name="menu_copy_link">Kopeeri link</string>
     <string name="device_connect_pair_code_accessibility">Sidumiskood: %1$s</string>
     <string name="prompt_continue_playback">Küsi enne esituse jätkamist</string>
@@ -1919,7 +1919,7 @@
     <string name="updates_share_apk">Jaga rakenduse APK-faili</string>
     <string name="rename_playlist">Nimeta esitusloend ümber</string>
     <string name="refresh_home">Värskenda avalehte</string>
-    <string name="desktop_omarchy_unsupported">Metrolist ei tööta Omarchys. Kasuta muud Linuxi distributsiooni, Windows 10 või uuemat versiooni või macOS-i.</string>
+    <string name="desktop_omarchy_unsupported">Meld ei tööta Omarchys. Kasuta muud Linuxi distributsiooni, Windows 10 või uuemat versiooni või macOS-i.</string>
     <string name="settings_lyrics_sources_overview">Luba laulusõnade allikad ja määra nende eelistusjärjekord</string>
     <string name="settings_fonts_overview">Fontide valimine ja importimine</string>
     <string name="ai_setup_rate_hint">Oota ja proovi uuesti või vali teine tasuta mudel. OpenRouter piirab tasuta päringute arvu minutis ja päevas. Mudeli vahetamine ei pruugi konto piirangut kõrvaldada.</string>
@@ -2013,7 +2013,7 @@
     <string name="ai_setup_response_hint">Mudel ei tagastanud kasutuskõlblikku tõlget. Proovi uuesti või vali teine tasuta mudel.</string>
     <string name="prefer_word_synced_lyrics">Eelista sõnahaaval sünkroonitud laulusõnu</string>
     <string name="app_version">Rakenduse versioon</string>
-    <string name="updates_release_notes_title">Mis on uut Metrolisti versioonis %1$s?</string>
+    <string name="updates_release_notes_title">Mis on uut Meldi versioonis %1$s?</string>
     <string name="playback_error_unknown_resolution">Tundmatu viga voo leidmisel.</string>
     <string name="playback_error_no_playable_stream">Esitatavat helivoogu ei leitud.</string>
     <string name="playback_error_explicit_signed_in">Praeguse YouTube'i seansiga ei saa seda vulgaarse sisuga lugu esitada.</string>
@@ -2028,7 +2028,7 @@
     <string name="export_failed">Esitusloendi eksportimine nurjus</string>
     <string name="clear_collection_confirm">Kas tühjendada „%1$s“?</string>
     <string name="language_korean">Korea</string>
-    <string name="side_menu_welcome">Tere tulemast Metrolisti!</string>
+    <string name="side_menu_welcome">Tere tulemast Meldi!</string>
     <string name="appearance_floating_bottom_nav_description">Kuva süsteemi navigeerimisala kohal hõljuv riba avalehe, muusikakogu ja eraldi otsingunupuga.</string>
     <string name="settings_auto_playlist_summary">Kuva see automaatne esitusloend oma muusikakogus</string>
     <string name="video_stats_video_codec">Videokoodek</string>
@@ -2054,7 +2054,7 @@
     <string name="recognition_service_temporarily_unavailable">Muusikatuvastusteenus pole ajutiselt saadaval</string>
     <string name="menu_add_to_queue">Lisa esitusjärjekorda</string>
     <string name="share_song">Jaga lugu</string>
-    <string name="updates_status_current">Metrolist on uuendatud versioonile %1$s</string>
+    <string name="updates_status_current">Meld on uuendatud versioonile %1$s</string>
     <string name="song_liked">Märkisid selle loo meeldivaks</string>
     <string name="suggest_track">Soovita lugu</string>
     <string name="uploading_action">Üleslaadimine</string>
@@ -2066,12 +2066,12 @@
     <string name="import_spotify_account_playlists">Vali Spotify muusikakogust</string>
     <string name="continue_playback_message">Kas jätkata loo „%1$s“ esitamist?</string>
     <string name="more_options">Veel valikuid</string>
-    <string name="spotify_choose_playlists_supporting">Vali esitusloendid, mille soovid Metrolisti importida.</string>
+    <string name="spotify_choose_playlists_supporting">Vali esitusloendid, mille soovid Meldi importida.</string>
     <string name="media_details">Meedia üksikasjad</string>
     <string name="theme_palette_tonal_spot">Toonilaik</string>
     <string name="album_save_to_account">Salvesta YouTube Musicusse</string>
     <string name="channel_switch_browse_hint">Ava YouTube Musicu lehel profiilipildi menüü ja vali oma kanal, seejärel vali „%1$s“.</string>
-    <string name="play_on_app">Esita Metrolistis</string>
+    <string name="play_on_app">Esita Meldis</string>
     <string name="video_stats_current_fps">Praegune kaadrisagedus</string>
     <string name="drag_to_reorder_x">Üksuse „%1$s“ ümberpaigutamiseks lohista</string>
     <string name="ai_test_connection_running">Kontrollimine…</string>
@@ -2140,7 +2140,7 @@
     <string name="removed_from_library">Muusikakogust eemaldatud</string>
     <string name="top_playlist_subtitle">Sinu esitusajaloo põhjal</string>
     <string name="listen_together_host_action">Loo ruum</string>
-    <string name="restore_backup_desc">Impordi Metrolisti Androidi või töölauaversiooni varukoopia ja taaskäivita rakendus</string>
+    <string name="restore_backup_desc">Impordi Meldi Androidi või töölauaversiooni varukoopia ja taaskäivita rakendus</string>
     <string name="spotify_login_waiting">Spotifysse sisselogimise ootamine…</string>
     <string name="no_episode_description">Sellel osal pole kirjeldust.</string>
     <string name="album_order_original">Albumi järjekord</string>
@@ -2231,7 +2231,7 @@
     <string name="sensitive_backup">Tundlikke andmeid sisaldav varukoopia</string>
     <string name="import_error_empty_input">Sisend ei tohi olla tühi</string>
     <string name="stored_remove_selected_message">Valitud salvestatud helifailid kustutatakse.</string>
-    <string name="settings_notification_access_summary">Vali, milliseid teavitusi Android Metrolistile lubab</string>
+    <string name="settings_notification_access_summary">Vali, milliseid teavitusi Android Meldile lubab</string>
     <string name="app_icon_original">Algne</string>
     <string name="device_connect_enable">Luba</string>
     <string name="updates_nightly_builds">Ööjärgud</string>
@@ -2279,7 +2279,7 @@
     <string name="switch_youtube_channel">Vaheta YouTube'i kanalit</string>
     <string name="android_auto_pinned_playlists_count">Kinnitatud: %1$d/%2$d</string>
     <string name="done">Valmis</string>
-    <string name="create_backup_dialog_title">Loo Metrolisti varukoopia</string>
+    <string name="create_backup_dialog_title">Loo Meldi varukoopia</string>
     <string name="menu_back">Tagasi</string>
     <string name="spotify_session_read_failed">Spotify seanssi ei saanud lugeda.</string>
     <string name="unknown_artist">Tundmatu esitaja</string>
@@ -2335,7 +2335,7 @@
     <string name="search_online_short">Võrgus</string>
     <string name="clipboard_copy_failed">Lõikelauale kopeerimine nurjus</string>
     <string name="lyrics_search_online_query">%1$s %2$s laulusõnad</string>
-    <string name="playlist_cover_local">Ainult Metrolistis</string>
+    <string name="playlist_cover_local">Ainult Meldis</string>
     <string name="playlist_cover_local_description">Muuda kaanepilti selles seadmes. YouTube Musicus jääb see samaks.</string>
     <string name="playlist_cover_youtube">Sünkrooni YouTube Musicuga</string>
     <string name="sleep_timer_stop_playback">Peata esitus</string>
@@ -2395,8 +2395,8 @@
     <string name="settings_application_about">Rakendus ja selle teave</string>
     <string name="settings_open_supported_links_title">Ava toetatud lingid</string>
     <string name="settings_updates_title">Uuendused</string>
-    <string name="settings_updates_available_description">Saadaval on Metrolisti uus versioon</string>
-    <string name="settings_about_title">Metrolisti teave</string>
+    <string name="settings_updates_available_description">Saadaval on Meldi uus versioon</string>
+    <string name="settings_about_title">Meldi teave</string>
     <string name="metro_easter_egg_enabled">🚇 Tere tulemast metroosse! Ettevaatust rongi ja perrooni vahelise vahega!</string>
     <string name="metro_easter_egg_disabled">Metroorežiim on välja lülitatud</string>
     <string name="metro_easter_egg_title">Metroorežiim</string>
@@ -2488,7 +2488,7 @@
     <string name="automatic_backup_daily">Iga päev</string>
     <string name="automatic_backup_weekly">Iga nädal</string>
     <string name="automatic_backup_monthly">Iga kuu</string>
-    <string name="automatic_backup_location">Varukoopiad jäävad sellesse seadmesse. Mobiilseadme operatsioonisüsteem võib varundamist edasi lükata. Arvutis toimub varundamine siis, kui Metrolist on avatud.</string>
+    <string name="automatic_backup_location">Varukoopiad jäävad sellesse seadmesse. Mobiilseadme operatsioonisüsteem võib varundamist edasi lükata. Arvutis toimub varundamine siis, kui Meld on avatud.</string>
     <string name="automatic_backup_restore">Taasta automaatsest varukoopiast</string>
     <string name="automatic_backup_restore_empty">Automaatseid varukoopiaid pole saadaval.</string>
     <string name="automatic_backup_restore_desc">Vali taastamiseks salvestatud automaatne varukoopia.</string>
@@ -2547,11 +2547,11 @@
     <string name="monochrome_player_controls_description">Kasuta kujunduse värvide asemel tumedas režiimis valgeid ja heledas režiimis musti nuppe</string>
     <string name="player_actions_at_bottom">Mängija toimingud allservas</string>
     <string name="player_actions_at_bottom_description">Vii ahendamise, ülekande ja video nupud alla pöidlaulatusse</string>
-    <string name="updates_installing_prompt_description">Kui süsteem küsib uuenduse kinnitust, anna see. Metrolist sulgub hetkeks, kuni Android uuenduse rakendab.</string>
+    <string name="updates_installing_prompt_description">Kui süsteem küsib uuenduse kinnitust, anna see. Meld sulgub hetkeks, kuni Android uuenduse rakendab.</string>
     <string name="updates_install_prompt_notification_title">Uuendus on installimiseks valmis</string>
     <string name="updates_install_prompt_notification_text">Androidi uuendusviiba kinnitamiseks puuduta</string>
     <string name="updates_install_failed_title">Uuendust ei saanud installida</string>
-    <string name="updates_install_failed_notification_title">Metrolisti uuendamine nurjus</string>
+    <string name="updates_install_failed_notification_title">Meldi uuendamine nurjus</string>
     <string name="updates_install_failed_notification_text">Uuenduse üksikasjade vaatamiseks ja uuesti proovimiseks puuduta</string>
     <string name="updates_install_status_blocked">Süsteemi või seadme turvaseaded blokeerisid installimise.</string>
     <string name="updates_install_status_conflict">Allalaaditud pakett on vastuolus praegu installitud rakendusega.</string>
@@ -2700,7 +2700,7 @@
     <string name="account_logout_message">Sind logitakse selles seadmes YouTube Musicu kontolt välja. Allalaaditud ja kohalik sisu jääb kättesaadavaks.</string>
     <string name="account_downloading_nightly_update">Ööjärgu uuenduse allalaadimine</string>
     <string name="account_nightly_update_available">Uus ööjärk on saadaval</string>
-    <string name="webview_runtime_unavailable">Sisseehitatud brauserit ei saanud käivitada. Installi või paranda Microsoft Edge WebView2 Runtime ja taaskäivita Metrolist.</string>
+    <string name="webview_runtime_unavailable">Sisseehitatud brauserit ei saanud käivitada. Installi või paranda Microsoft Edge WebView2 Runtime ja taaskäivita Meld.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">Vahele jäeti %1$d Spotify esitusloend, milles polnud imporditavaid lugusid.</item>
         <item quantity="other">Vahele jäeti %1$d Spotify esitusloendit, milles polnud imporditavaid lugusid.</item>
@@ -2799,7 +2799,7 @@
     <string name="youtube_request_failed">YouTube Musicust ei saanud sisu laadida. Proovi uuesti.</string>
     <string name="youtube_request_failed_http">YouTube Music ei saanud päringut lõpule viia (HTTP %1$d). Proovi hiljem uuesti.</string>
     <string name="artist_about_title">Teave</string>
-    <string name="settings_stop_on_close_summary">Peata esitus, kui Metrolist nipsatakse hiljutiste rakenduste loendist välja. Android TV-s peatub esitus ka rakendusest lahkumisel.</string>
+    <string name="settings_stop_on_close_summary">Peata esitus, kui Meld nipsatakse hiljutiste rakenduste loendist välja. Android TV-s peatub esitus ka rakendusest lahkumisel.</string>
     <string name="settings_resume_prompt_summary">Rakendub ainult siis, kui rakenduse sulgemise ajal esitati muusikat</string>
     <string name="lyrics_share_square_image">Ruudukujuline pilt</string>
     <string name="lyrics_share_story_image">Pilt loos jagamiseks</string>
@@ -2808,7 +2808,7 @@
     <string name="discord_preview_edit_hint">Rea muutmiseks puuduta seda eelvaates</string>
     <string name="discord_time_left">Jäänud %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Vajutasid esitusnuppu.</string>
     <string name="wrapped_time_heading">Hästi veedetud aeg</string>
@@ -2847,8 +2847,8 @@
     <string name="car_lights_enable">Luba auto valgustus</string>
     <string name="car_lights_enable_description">Saada kujunduse värvid Bluetoothi kaudu auto valgustitele</string>
     <string name="car_lights_auto_connect">Automaatne ühendamine</string>
-    <string name="car_lights_auto_connect_description">Ühenda Metrolisti töötamise ajal levialas olevate salvestatud valgustitega</string>
-    <string name="car_lights_auto_connect_description_legacy">Ühenda, kui Metrolist on avatud või esitab muusikat. Android 10 ja 11 piiravad taustal otsimist.</string>
+    <string name="car_lights_auto_connect_description">Ühenda Meldi töötamise ajal levialas olevate salvestatud valgustitega</string>
+    <string name="car_lights_auto_connect_description_legacy">Ühenda, kui Meld on avatud või esitab muusikat. Android 10 ja 11 piiravad taustal otsimist.</string>
     <string name="car_lights_zone_all">Valgustuse värv</string>
     <string name="car_lights_status">Olek</string>
     <string name="car_lights_status_off">Pole ühendatud</string>
@@ -2883,5 +2883,5 @@
     <string name="car_lights_vivid_description">Suurenda LED-idel kujunduse kahvatute värvide küllastust</string>
     <string name="car_lights_send_now">Saada värvid kohe</string>
     <string name="car_lights_send_now_description">Saada praeguse kujunduse värvid uuesti</string>
-    <string name="linux_audio_legacy_fallback">Metrolist kasutab Linuxis heli esitamiseks PipeWire'i. PipeWire pole saadaval, seega kasutatakse varasemat heliväljundit. PulseAudio kasutajad saavad kuulamist jätkata või minna üle PipeWire'ile.</string>
+    <string name="linux_audio_legacy_fallback">Meld kasutab Linuxis heli esitamiseks PipeWire'i. PipeWire pole saadaval, seega kasutatakse varasemat heliväljundit. PulseAudio kasutajad saavad kuulamist jätkata või minna üle PipeWire'ile.</string>
 </resources>

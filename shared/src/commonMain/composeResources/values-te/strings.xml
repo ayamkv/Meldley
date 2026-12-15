@@ -303,7 +303,6 @@
     <string name="appearance_theme">థీమ్</string>
     <string name="appearance_style">శైలి</string>
     <string name="appearance_app_icon">యాప్ కోసం చిహ్నం</string>
-    <string name="appearance_app_icon_credit">ప్రత్యామ్నాయ చిహ్నాలను రూపొందించినవారు Kayé (@thy_k), Tenzor (@tenzor_kaelith)</string>
     <string name="song_artwork_colors">పాట ముఖచిత్రంలోని రంగులు</string>
     <string name="song_artwork_colors_description">ప్రస్తుత పాట ముఖచిత్రం అందుబాటులో ఉంటే యాప్ రంగుల బదులు ఆ చిత్రంలోని రంగులను వాడండి</string>
     <string name="theme_palette_style">పాలెట్ శైలి</string>
@@ -313,8 +312,6 @@
     <string name="theme_palette_fruit_salad">పండ్ల సలాడ్</string>
     <string name="theme_palette_monochrome">ఏకవర్ణ</string>
     <string name="theme_palette_neutral">తటస్థం</string>
-    <string name="app_icon_original">అసలైనది</string>
-    <string name="app_icon_static">స్థిరం</string>
     <string name="app_font_choose">ఫాంట్ ఫైలను ఎంచుకోండి</string>
     <string name="app_font_picker_desc">TTF లేదా OTF ఫైల్‌ను ఎంచుకోండి. Meld దీన్ని యాప్ ప్రైవేట్ నిల్వలోకి కాపీ చేస్తుంది.</string>
     <string name="app_font_system">సిస్టమ్ డిఫాల్ట్</string>
@@ -917,7 +914,7 @@
     <string name="settings_discord_advanced_summary">కార్యాచరణ టెంప్లేట్‌లు, సొంత లింక్ బటన్‌లు చూపించండి</string>
     <string name="display_density">డిస్‌ప్లే సాంద్రత</string>
     <string name="updates_installing_description">అప్‌డేట్‌ను డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేస్తోంది</string>
-    <string name="updates_channel_description">కొత్త Metrolist వెర్షన్‌ల గురించి నోటిఫికేషన్‌లు</string>
+    <string name="updates_channel_description">కొత్త Meld వెర్షన్‌ల గురించి నోటిఫికేషన్‌లు</string>
     <string name="playlist_imports_title">ప్లేలిస్ట్ దిగుమతులు</string>
     <string name="import_error_details_summary">%1$d పాటలను లోడ్ చేయడం లేదా సరిపోల్చడం సాధ్యం కాలేదు:</string>
     <string name="search_placeholder">సంగీతాన్ని వెతకండి…</string>
@@ -1053,7 +1050,7 @@
     <string name="menu_download">డౌన్‌లోడ్ చేయండి</string>
     <string name="podcast">పాడ్‌కాస్ట్</string>
     <string name="play_next_desc">మీ క్యూ మొదట్లో చేర్చండి</string>
-    <string name="restoring_backup">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMetrolist స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
+    <string name="restoring_backup">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMeld స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
     <string name="settings_library_grid_columns">లైబ్రరీ గ్రిడ్‌లో నిలువు వరుసలు</string>
     <string name="spotify_import_alert_title">Spotify దిగుమతి</string>
     <string name="ai_provider">ప్రొవైడర్</string>
@@ -1152,7 +1149,7 @@
     <string name="listen_together_guest_choice_title">కలిసి వినండి</string>
     <string name="updates_notifications">అప్‌డేట్ నోటిఫికేషన్‌లు</string>
     <string name="csv_first_row_header">మొదటి అడ్డు వరుసలో శీర్షికలు ఉన్నాయి</string>
-    <string name="backup_picker_title">Metrolist బ్యాకప్‌ను పునరుద్ధరించండి</string>
+    <string name="backup_picker_title">Meld బ్యాకప్‌ను పునరుద్ధరించండి</string>
     <string name="cache_size_warning_message">కొత్త కాష్ పరిమితి ప్రస్తుత వినియోగం (%1$s) కంటే తక్కువ. కొత్త పరిమితికి సరిపోయేలా యాప్ %2$s నుండి కొన్ని ఫైళ్లను తీసివేయవచ్చు. కొనసాగించాలా?</string>
     <string name="device_connect_device_type_desktop">డెస్క్‌టాప్</string>
     <string name="unavailable">అందుబాటులో లేదు</string>
@@ -1240,7 +1237,7 @@
     <string name="device_connect_direct_address">IP చిరునామా, పోర్ట్</string>
     <string name="listen_together_how_it_works_bullets">• హోస్ట్ కావడానికి గదిని సృష్టించండి\n• మీ గది కోడ్‌ను స్నేహితులతో పంచుకోండి\n• అతిథులు గది కోడ్‌తో చేరవచ్చు\n• హోస్ట్ మాత్రమే ప్లేబ్యాక్‌ను నియంత్రించగలరు</string>
     <string name="density_very_compact">చాలా చిన్నది (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">విండో మూసివేస్తే Metrolist ట్రేకు కుదించబడుతుంది</string>
+    <string name="desktop_minimize_to_tray_desc">విండో మూసివేస్తే Meld ట్రేకు కుదించబడుతుంది</string>
     <string name="learn_more">మరింత తెలుసుకోండి</string>
     <string name="lastfm_login_session_invalid">సెషన్ ప్రతిస్పందన చెల్లదు</string>
     <string name="slider_track_thickness">స్లైడర్ మందం</string>
@@ -1256,7 +1253,7 @@
     <string name="menu_pause">పాజ్ చేయండి</string>
     <string name="updates_auto_check">అప్‌డేట్‌ల కోసం స్వయంచాలకంగా తనిఖీ చేయండి</string>
     <string name="lastfm_invalid_credentials">వినియోగదారు పేరు లేదా పాస్‌వర్డ్ చెల్లదు. మీ Last.fm లాగిన్ వివరాలను తనిఖీ చేయండి.</string>
-    <string name="desktop_tray_toggle_on_click_desc">ట్రే చిహ్నంపై ఎడమ క్లిక్ చేస్తే Metrolist విండో తెరుచుకుంటుంది లేదా మూసుకుంటుంది</string>
+    <string name="desktop_tray_toggle_on_click_desc">ట్రే చిహ్నంపై ఎడమ క్లిక్ చేస్తే Meld విండో తెరుచుకుంటుంది లేదా మూసుకుంటుంది</string>
     <string name="update_downloading_manager">అప్‌డేట్ మేనేజర్‌ను డౌన్‌లోడ్ చేస్తోంది</string>
     <string name="liked_songs_subtitle">మీ ఇష్టమైన పాటలు</string>
     <string name="tray_pause">పాజ్ చేయండి</string>
@@ -1294,7 +1291,7 @@
     <string name="import_tidal_session_sign_in">కొనసాగించడానికి పై విండోలో మీ Tidal ఖాతాతో సైన్ ఇన్ చేయండి.</string>
     <string name="settings_queue_description">క్యూ పునరుద్ధరణ, షఫుల్, స్వయంచాలక డౌన్‌లోడ్‌లు</string>
     <string name="music_video_type">మ్యూజిక్ వీడియో</string>
-    <string name="updates_version">Metrolist వెర్షన్</string>
+    <string name="updates_version">Meld వెర్షన్</string>
     <string name="close_fullscreen_player">పూర్తి స్క్రీన్ ప్లేయర్‌ను మూసివేయండి</string>
     <string name="shortcut_previous_track">మునుపటి పాట</string>
     <string name="invalid_room_code">గది కోడ్ చెల్లదు</string>
@@ -1423,7 +1420,7 @@
     <string name="clear_recent_from_searches_question">ఇటీవలి శోధనల నుండి పాటలను తీసివేయాలా?</string>
     <string name="import_notification_partial">“%2$s”లోకి %1$d పాటలను దిగుమతి చేశాం (%3$d దొరకలేదు)</string>
     <string name="video_stats_mv_source">మ్యూజిక్ వీడియో మూలం</string>
-    <string name="tap_to_play">Metrolist తెరవడానికి నొక్కండి</string>
+    <string name="tap_to_play">Meld తెరవడానికి నొక్కండి</string>
     <string name="audio_boost">ప్రీయాంప్</string>
     <string name="ai_setup_daily_hint">రేపు ప్రయత్నించండి లేదా రోజువారీ ఉచిత పరిమితిని పెంచడానికి OpenRouterలో క్రెడిట్‌లు జోడించండి. మోడల్ మార్చినా ఈ పరిమితి వర్తిస్తుంది.</string>
     <string name="statistics_calendar_mode">క్యాలెండర్</string>
@@ -1476,10 +1473,10 @@
     <string name="menu_window">విండో</string>
     <string name="ai_model_api_key_needed">మోడల్‌ల జాబితాను లోడ్ చేయడానికి API కీని జోడించండి</string>
     <string name="updates_share_apk_error">పంచుకోవడానికి యాప్ APKని సిద్ధం చేయలేకపోయాం.</string>
-    <string name="settings_supported_links_overview">Metrolistలో ఏ YouTube లింక్‌లు తెరవాలో ఎంచుకోండి</string>
+    <string name="settings_supported_links_overview">Meldలో ఏ YouTube లింక్‌లు తెరవాలో ఎంచుకోండి</string>
     <string name="recognition_match_found">సరిపోలే పాట దొరికింది</string>
     <string name="device_connect_grant_permission">అనుమతి ఇవ్వండి</string>
-    <string name="settings_check_releases_summary">కొత్త Metrolist విడుదల కోసం GitHubలో తనిఖీ చేయండి</string>
+    <string name="settings_check_releases_summary">కొత్త Meld విడుదల కోసం GitHubలో తనిఖీ చేయండి</string>
     <string name="ai_translation_trigger_manual_description">ప్రతి పాటకు సాహిత్యం మెనూలోని స్విచ్ వాడండి</string>
     <string name="density_large">పెద్దది (125%)</string>
     <string name="skip_silence_desc">పాటల్లో నిశ్శబ్దంగా ఉన్న భాగాలను వేగంగా దాటండి</string>
@@ -1489,7 +1486,7 @@
     <string name="settings_layouts">లేఅవుట్‌లు</string>
     <string name="unlock_queue">క్యూ లాక్ తీసివేయండి</string>
     <string name="add_to_top_of_queue">మీ క్యూ మొదట్లో చేర్చండి</string>
-    <string name="discord_continue_in_browser">మీ బ్రౌజర్‌లో Discord సైన్ ఇన్ కొనసాగించండి. పూర్తయ్యాక Metrolistకు తిరిగి రండి.</string>
+    <string name="discord_continue_in_browser">మీ బ్రౌజర్‌లో Discord సైన్ ఇన్ కొనసాగించండి. పూర్తయ్యాక Meldకు తిరిగి రండి.</string>
     <string name="settings_app_layout_summary">విండోలో కంటెంట్‌కు, ప్లేయర్‌కు స్థలాన్ని ఎలా పంచాలో ఎంచుకోండి</string>
     <string name="device_connect_pair_code_message">ఈ కోడ్ %1$sలోని కోడ్‌తో సరిపోలుతుందో చూసి రెండు పరికరాల్లో ఆమోదించండి.</string>
     <string name="enable_song_cache_desc">ప్లేబ్యాక్ సమయంలో పాటలను స్వయంచాలకంగా కాష్ చేయండి</string>
@@ -1547,7 +1544,7 @@
     <string name="ai_provider_group_services">అనువాద సేవలు</string>
     <string name="page_load_failed_with_error">పేజీని లోడ్ చేయలేకపోయాం: %1$s</string>
     <string name="song_already_in_playlist">%1$s ఇప్పటికే ఈ ప్లేలిస్ట్‌లో ఉంది.</string>
-    <string name="tray_quit_metrolist">Metrolist నుండి నిష్క్రమించండి</string>
+    <string name="tray_quit_metrolist">Meld నుండి నిష్క్రమించండి</string>
     <string name="artwork">ముఖచిత్రం</string>
     <string name="device_connect_pair_same_account_message">%1$s ఇదే ఖాతాను వాడుతోంది. ఈ పరికరాన్ని ఆమోదించాలా?</string>
     <string name="tv_sign_in_warning">రిమోట్‌తో Google సైన్ ఇన్ పేజీలను వాడటం కష్టంగా ఉండవచ్చు. డి-ప్యాడ్‌తో ఏదైనా ఫీల్డ్‌కు వెళ్లలేకపోతే కీబోర్డ్ లేదా మౌస్‌ను కనెక్ట్ చేయండి.</string>
@@ -1555,7 +1552,7 @@
     <string name="artist_monthly_audience">నెలవారీ శ్రోతలు</string>
     <string name="playback_error_unknown">తెలియని ప్లేబ్యాక్ లోపం.</string>
     <string name="lyrics_romanization_larger_text_description">రెండూ కనిపించేటప్పుడు సాహిత్యాన్ని లేదా రోమనీకరణను పెద్దగా చూపాలో ఎంచుకోండి.</string>
-    <string name="equalizer_usage_warning">మీరు MetroEQ వాడే విధానానికి Metrolist బృందం బాధ్యత వహించదు.</string>
+    <string name="equalizer_usage_warning">మీరు MetroEQ వాడే విధానానికి Meld బృందం బాధ్యత వహించదు.</string>
     <string name="settings_room_blocks_summary">మీ గదుల్లో చేరకుండా మీరు బ్లాక్ చేసినవారు</string>
     <string name="duplicate_song">ఇప్పటికే ఉన్న పాట</string>
     <string name="no_track_playing">ప్లే కావడం లేదు</string>
@@ -1569,13 +1566,13 @@
     <string name="choose_cover_image">చిత్రాన్ని ఎంచుకోండి</string>
     <string name="settings_floating_search_description">స్పాట్‌లైట్ పాప్‌అప్‌లో శోధనను తెరవండి</string>
     <string name="could_not_add_to_playlist">%1$sలో జోడించలేకపోయాం: %2$s</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">ట్రే చిహ్నంపై కుడి క్లిక్ చేస్తే Metrolist విండో తెరుచుకుంటుంది లేదా మూసుకుంటుంది</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">ట్రే చిహ్నంపై కుడి క్లిక్ చేస్తే Meld విండో తెరుచుకుంటుంది లేదా మూసుకుంటుంది</string>
     <string name="mute">మ్యూట్ చేయండి</string>
     <string name="device_connect_beta">బీటా</string>
     <string name="ai_test_connection">కనెక్షన్‌ను పరీక్షించండి</string>
     <string name="listen_together_log_server_error">సర్వర్ లోపం</string>
     <string name="clearing_signin_session">పూర్తి కాని సైన్ ఇన్ సెషన్‌ను క్లియర్ చేస్తోంది…</string>
-    <string name="menu_about_metrolist">Metrolist గురించి</string>
+    <string name="menu_about_metrolist">Meld గురించి</string>
     <string name="about_play_favorite_song">వారికి ఇష్టమైన పాటను ప్లే చేయాలనుకుంటున్నారా?</string>
     <string name="download_not_found">డౌన్‌లోడ్ దొరకలేదు</string>
     <string name="playback_error_unable_to_play_link">అభ్యర్థించిన లింక్‌ను ప్లే చేయలేకపోయాం.</string>
@@ -1718,7 +1715,7 @@
     <string name="error_title">లోపం</string>
     <string name="lyrics_editor_save_error">మీ సాహిత్యాన్ని సేవ్ చేయలేకపోయాం. ఎడిటర్ నుండి వెళ్లే ముందు మళ్లీ ప్రయత్నించండి.</string>
     <string name="no_provider_results_found">ప్రొవైడర్ల నుండి ఫలితాలు దొరకలేదు</string>
-    <string name="updates_available_title">Metrolist %1$s అందుబాటులో ఉంది</string>
+    <string name="updates_available_title">Meld %1$s అందుబాటులో ఉంది</string>
     <string name="device_connect_default_device_description">జత చేసిన ఈ పరికరం కనెక్ట్ అయి ఉన్నప్పుడు దీనిలో ప్లేబ్యాక్ ప్రారంభించండి. డిఫాల్ట్‌ను తీసివేయడానికి ఏదీ లేదు ఎంచుకోండి.</string>
     <string name="import_deezer_selected_count">%1$d ఎంచుకున్నారు</string>
     <string name="token_login_saving">టోకెన్‌ను ధృవీకరిస్తోంది…</string>
@@ -1746,7 +1743,7 @@
     <string name="density_slightly_large">కొంచెం పెద్దది (115%)</string>
     <string name="ai_setup_browser_failed">బ్రౌజర్‌ను తెరవలేకపోయాం. మళ్లీ ప్రయత్నించండి.</string>
     <string name="ai_setup_verify_description">పూర్తయింది నొక్కితే మీరు ఎంచుకున్న ఉచిత మోడల్‌కు చిన్న నమూనా పంపబడుతుంది. పరీక్ష విజయవంతమైతేనే అనువాదం ఆన్ అవుతుంది.</string>
-    <string name="account_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Metrolistకు సిస్టమ్ కీరింగ్ యాక్సెస్ అవసరం. కీరింగ్‌ను అన్‌లాక్ చేయండి. Metrolist స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="account_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Meldకు సిస్టమ్ కీరింగ్ యాక్సెస్ అవసరం. కీరింగ్‌ను అన్‌లాక్ చేయండి. Meld స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
     <string name="language_chinese">చైనీస్</string>
     <string name="settings_quick_add_summary">Android Autoలో ప్లేలిస్ట్‌లో చేర్చండి బటన్‌కు వాడే ప్లేలిస్ట్</string>
     <string name="ai_provider_group_custom">అనుకూల ఎండ్‌పాయింట్‌లు</string>
@@ -1782,14 +1779,14 @@
     <string name="settings_player_layout_summary">ముఖచిత్రం, ప్లేబ్యాక్ నియంత్రణల అమరిక మార్చండి</string>
     <string name="saved_to_library">లైబ్రరీలో సేవ్ అయింది</string>
     <string name="no_bio_title">జీవిత విశేషాలు అందుబాటులో లేవు</string>
-    <string name="account_linux_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Metrolistకు సిస్టమ్ కీరింగ్ అవసరం. libsecret-tools లేదా మీ డిస్ట్రిబ్యూషన్‌లో secret-tool అందించే ప్యాకేజీని ఇన్‌స్టాల్ చేయండి. కీరింగ్ నడుస్తోందని, అన్‌లాక్ అయి ఉందని నిర్ధారించుకోండి. Metrolist స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="account_linux_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Meldకు సిస్టమ్ కీరింగ్ అవసరం. libsecret-tools లేదా మీ డిస్ట్రిబ్యూషన్‌లో secret-tool అందించే ప్యాకేజీని ఇన్‌స్టాల్ చేయండి. కీరింగ్ నడుస్తోందని, అన్‌లాక్ అయి ఉందని నిర్ధారించుకోండి. Meld స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
     <string name="widget_recognizer_name">సంగీత గుర్తింపు సాధనం</string>
     <string name="device_connect_name_label">పరికరం పేరు</string>
     <string name="compact_rounded">చిన్నగా, గుండ్రని మూలలతో</string>
     <string name="show_queue">క్యూ చూపించండి</string>
     <string name="apple_music_sign_in">Apple Music సైన్ ఇన్</string>
     <string name="statistics_choose_dates">తేదీలు ఎంచుకోండి</string>
-    <string name="updates_notification_title">Metrolist %1$s సిద్ధంగా ఉంది</string>
+    <string name="updates_notification_title">Meld %1$s సిద్ధంగా ఉంది</string>
     <string name="csv_mapping_title">CSV నిలువు వరుసలను ఫీల్డ్‌లకు జత చేయండి</string>
     <string name="reconnect">మళ్లీ కనెక్ట్ చేయండి</string>
     <string name="select_download_directory">డౌన్‌లోడ్ డైరెక్టరీని ఎంచుకోండి</string>
@@ -1884,7 +1881,7 @@
     <string name="ai_setup_view_limits">ప్రస్తుత పరిమితులను తనిఖీ చేయండి</string>
     <string name="lyrics_romanization_syllable_description">పదాల వారీగా సమకాలీకరించిన సాహిత్యంలో ప్రతి పదం కింద రోమనీకరణ చూపించండి (Apple Music శైలి)</string>
     <string name="listen_together_username_required">వినియోగదారు పేరు అవసరం</string>
-    <string name="restore_replaces_data">ఇది మీ ప్రస్తుత సెట్టింగ్‌లు, లాగిన్ వివరాలు, ఖాతాలు, లైబ్రరీ డేటాను భర్తీ చేస్తుంది. Metrolist స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
+    <string name="restore_replaces_data">ఇది మీ ప్రస్తుత సెట్టింగ్‌లు, లాగిన్ వివరాలు, ఖాతాలు, లైబ్రరీ డేటాను భర్తీ చేస్తుంది. Meld స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
     <string name="settings_disable_wayland_fix_description">Wayland సెషన్‌లలో స్కేలింగ్‌ను స్వయంచాలకంగా గుర్తించడాన్ని ఆఫ్ చేయండి. మళ్లీ ప్రారంభించాలి.</string>
     <string name="settings_normalization_summary">పాటలు మారినప్పుడు వాల్యూమ్‌లో పెద్ద తేడాలు రాకుండా సమతుల్యం చేయండి</string>
     <string name="history_deleting_title">చరిత్రలోని అంశాన్ని తొలగిస్తోంది</string>
@@ -1947,7 +1944,7 @@
     <string name="lyrics_editor_shift_all_later">అన్ని పంక్తుల సమయాన్ని +0.5 సె. మార్చండి</string>
     <string name="adjust_audio_equalizer">ఆడియో ఈక్వలైజర్‌ను సర్దుబాటు చేయండి</string>
     <string name="statistics">గణాంకాలు</string>
-    <string name="updates_no_updates">Metrolist తాజా వెర్షన్‌లో ఉంది</string>
+    <string name="updates_no_updates">Meld తాజా వెర్షన్‌లో ఉంది</string>
     <string name="allow_song_to_be_liked_again">ఈ పాటను మళ్లీ లైక్ చేయడానికి అనుమతించండి</string>
     <string name="menu_seek_backward">వెనక్కి వెళ్లండి</string>
     <string name="cache_size_warning_title">కాష్ పరిమితిని తగ్గించాలా?</string>
@@ -1975,7 +1972,7 @@
     <string name="settings_color_hex">హెక్స్ రంగు</string>
     <string name="menu_shuffle_off">ఆఫ్</string>
     <string name="device_connect_account_unresolved">ఖాతా గుర్తింపు అందుబాటులో లేదు. రెండు పరికరాల్లో మళ్లీ సైన్ ఇన్ చేసి ఒకే YouTube ఛానెల్‌ను ఎంచుకోండి.</string>
-    <string name="ai_setup_account_description">సాహిత్యాన్ని అనువదించే AI మోడల్‌లకు OpenRouter Metrolistను కనెక్ట్ చేస్తుంది.</string>
+    <string name="ai_setup_account_description">సాహిత్యాన్ని అనువదించే AI మోడల్‌లకు OpenRouter Meldను కనెక్ట్ చేస్తుంది.</string>
     <string name="menu_copy_link">లింక్‌ను కాపీ చేయండి</string>
     <string name="device_connect_pair_code_accessibility">జత చేసే కోడ్: %1$s</string>
     <string name="deselect_all">అన్నింటి ఎంపికను రద్దు చేయండి</string>
@@ -2048,7 +2045,7 @@
     <string name="updates_share_apk">యాప్ APKని పంచుకోండి</string>
     <string name="rename_playlist">ప్లేలిస్ట్ పేరు మార్చండి</string>
     <string name="refresh_home">హోమ్‌ను రిఫ్రెష్ చేయండి</string>
-    <string name="desktop_omarchy_unsupported">Omarchyలో Metrolist పనిచేయదు. వేరే Linux డిస్ట్రిబ్యూషన్, Windows 10 లేదా ఆపై వెర్షన్ లేదా macOS వాడండి.</string>
+    <string name="desktop_omarchy_unsupported">Omarchyలో Meld పనిచేయదు. వేరే Linux డిస్ట్రిబ్యూషన్, Windows 10 లేదా ఆపై వెర్షన్ లేదా macOS వాడండి.</string>
     <string name="settings_lyrics_sources_overview">సాహిత్య ప్రొవైడర్లను ఆన్ చేసి వాటి ప్రాధాన్య క్రమం సెట్ చేయండి</string>
     <string name="settings_fonts_overview">ఫాంట్ ఎంపిక, ఫాంట్‌ల దిగుమతి</string>
     <string name="ai_setup_rate_hint">కాసేపు ఆగి మళ్లీ ప్రయత్నించండి లేదా మరో ఉచిత మోడల్‌ను ఎంచుకోండి. OpenRouter నిమిషానికి, రోజుకు పంపగల ఉచిత అభ్యర్థనల సంఖ్యను పరిమితం చేస్తుంది. మోడల్ మార్చినా ఖాతా పరిమితి వర్తించవచ్చు.</string>
@@ -2133,7 +2130,7 @@
     <string name="ai_setup_response_hint">మోడల్ వాడదగిన అనువాదాన్ని అందించలేదు. మళ్లీ ప్రయత్నించండి లేదా వేరే ఉచిత మోడల్‌ను ఎంచుకోండి.</string>
     <string name="prefer_word_synced_lyrics">పదాల వారీగా సమకాలీకరించిన సాహిత్యానికి ప్రాధాన్యం ఇవ్వండి</string>
     <string name="app_version">యాప్ వెర్షన్</string>
-    <string name="updates_release_notes_title">Metrolist %1$sలో కొత్తగా ఏముంది</string>
+    <string name="updates_release_notes_title">Meld %1$sలో కొత్తగా ఏముంది</string>
     <string name="playback_error_unknown_resolution">స్ట్రీమ్‌ను గుర్తించడంలో తెలియని లోపం.</string>
     <string name="playback_error_no_playable_stream">ప్లే చేయగల ఆడియో స్ట్రీమ్ దొరకలేదు.</string>
     <string name="playback_error_explicit_signed_in">ప్రస్తుత YouTube సెషన్‌లో అభ్యంతరకరమైన కంటెంట్ ఉన్న ఈ పాటను ప్లే చేయలేరు.</string>
@@ -2148,7 +2145,7 @@
     <string name="export_failed">ప్లేలిస్ట్‌ను ఎగుమతి చేయలేకపోయాం</string>
     <string name="clear_collection_confirm">%1$sను క్లియర్ చేయాలా?</string>
     <string name="language_korean">కొరియన్</string>
-    <string name="side_menu_welcome">Metrolistకు స్వాగతం</string>
+    <string name="side_menu_welcome">Meldకు స్వాగతం</string>
     <string name="settings_auto_playlist_summary">ఈ స్వయంచాలక ప్లేలిస్ట్‌ను మీ లైబ్రరీలో చూపించండి</string>
     <string name="video_stats_video_codec">వీడియో కోడెక్</string>
     <string name="crossfade">క్రాస్‌ఫేడ్</string>
@@ -2169,7 +2166,7 @@
     <string name="recognition_service_temporarily_unavailable">సంగీత గుర్తింపు సేవ తాత్కాలికంగా అందుబాటులో లేదు</string>
     <string name="menu_add_to_queue">క్యూలో చేర్చండి</string>
     <string name="share_song">పాటను పంచుకోండి</string>
-    <string name="updates_status_current">Metrolist %1$sకు అప్‌డేట్ అయింది</string>
+    <string name="updates_status_current">Meld %1$sకు అప్‌డేట్ అయింది</string>
     <string name="song_liked">మీకు ఈ పాట నచ్చింది</string>
     <string name="suggest_track">పాటను సూచించండి</string>
     <string name="uploading_action">అప్‌లోడ్ అవుతోంది</string>
@@ -2182,7 +2179,7 @@
     <string name="media_details">మీడియా వివరాలు</string>
     <string name="album_save_to_account">YouTube Musicలో సేవ్ చేయండి</string>
     <string name="channel_switch_browse_hint">YouTube Music పేజీలో ప్రొఫైల్ చిత్రం మెనూ తెరిచి మీ ఛానెల్‌ను ఎంచుకోండి. తర్వాత %1$s ఎంచుకోండి.</string>
-    <string name="play_on_app">Metrolistలో ప్లే చేయండి</string>
+    <string name="play_on_app">Meldలో ప్లే చేయండి</string>
     <string name="video_stats_current_fps">ప్రస్తుత FPS</string>
     <string name="drag_to_reorder_x">%1$s క్రమం మార్చడానికి లాగండి</string>
     <string name="ai_test_connection_running">పరీక్షిస్తోంది…</string>
@@ -2245,7 +2242,7 @@
     <string name="removed_from_library">లైబ్రరీ నుండి తీసివేశాం</string>
     <string name="top_playlist_subtitle">మీ ప్లేబ్యాక్ చరిత్ర ఆధారంగా</string>
     <string name="listen_together_host_action">హోస్ట్ చేయండి</string>
-    <string name="restore_backup_desc">Android లేదా డెస్క్‌టాప్ Metrolist బ్యాకప్‌ను దిగుమతి చేసి మళ్లీ ప్రారంభించండి</string>
+    <string name="restore_backup_desc">Android లేదా డెస్క్‌టాప్ Meld బ్యాకప్‌ను దిగుమతి చేసి మళ్లీ ప్రారంభించండి</string>
     <string name="spotify_login_waiting">Spotify సైన్ ఇన్ కోసం వేచి ఉంది…</string>
     <string name="no_episode_description">ఈ ఎపిసోడ్‌కు వివరణ అందుబాటులో లేదు.</string>
     <string name="album_order_original">ఆల్బమ్ క్రమం</string>
@@ -2330,7 +2327,7 @@
     <string name="sensitive_backup">సున్నితమైన సమాచారం ఉన్న బ్యాకప్</string>
     <string name="import_error_empty_input">ఇన్‌పుట్ ఖాళీగా ఉండకూడదు</string>
     <string name="stored_remove_selected_message">ఎంచుకున్న ఆడియో ఫైళ్లు నిల్వ నుండి తొలగించబడతాయి.</string>
-    <string name="settings_notification_access_summary">Metrolistకు Android ఏ నోటిఫికేషన్‌లు అనుమతించాలో ఎంచుకోండి</string>
+    <string name="settings_notification_access_summary">Meldకు Android ఏ నోటిఫికేషన్‌లు అనుమతించాలో ఎంచుకోండి</string>
     <string name="device_connect_enable">ప్రారంభించండి</string>
     <string name="updates_nightly_builds">నైట్లీ బిల్డ్‌లు</string>
     <string name="listen_together_disconnected">డిస్‌కనెక్ట్ అయింది</string>
@@ -2371,7 +2368,7 @@
     <string name="credits">కృతజ్ఞతలు</string>
     <string name="switch_youtube_channel">YouTube ఛానెల్ మార్చండి</string>
     <string name="done">పూర్తయింది</string>
-    <string name="create_backup_dialog_title">Metrolist బ్యాకప్ సృష్టించండి</string>
+    <string name="create_backup_dialog_title">Meld బ్యాకప్ సృష్టించండి</string>
     <string name="menu_back">వెనక్కి</string>
     <string name="spotify_session_read_failed">Spotify సెషన్‌ను చదవలేకపోయాం.</string>
     <string name="unknown_artist">తెలియని కళాకారుడు</string>
@@ -2418,7 +2415,7 @@
     <string name="search_online_short">ఆన్‌లైన్</string>
     <string name="clipboard_copy_failed">క్లిప్‌బోర్డ్‌కు కాపీ చేయలేకపోయాం</string>
     <string name="lyrics_search_online_query">%1$s %2$s పాట సాహిత్యం</string>
-    <string name="playlist_cover_local">Metrolistలో మాత్రమే</string>
+    <string name="playlist_cover_local">Meldలో మాత్రమే</string>
     <string name="playlist_cover_local_description">YouTube Musicలో మార్చకుండా ఈ పరికరంలో ముఖచిత్రాన్ని మార్చండి.</string>
     <string name="playlist_cover_youtube">YouTube Musicతో సమకాలీకరించండి</string>
     <string name="sleep_timer_stop_playback">ప్లేబ్యాక్ ఆపండి</string>
@@ -2491,7 +2488,7 @@
     <string name="automatic_backup_daily">రోజూ</string>
     <string name="automatic_backup_weekly">వారానికోసారి</string>
     <string name="automatic_backup_monthly">నెలకోసారి</string>
-    <string name="automatic_backup_location">బ్యాకప్‌లు ఈ పరికరంలోనే ఉంటాయి. మొబైల్ ఆపరేటింగ్ సిస్టమ్‌లు వాటిని వాయిదా వేయవచ్చు. డెస్క్‌టాప్‌లో Metrolist తెరిచి ఉన్నప్పుడు బ్యాకప్‌లు జరుగుతాయి.</string>
+    <string name="automatic_backup_location">బ్యాకప్‌లు ఈ పరికరంలోనే ఉంటాయి. మొబైల్ ఆపరేటింగ్ సిస్టమ్‌లు వాటిని వాయిదా వేయవచ్చు. డెస్క్‌టాప్‌లో Meld తెరిచి ఉన్నప్పుడు బ్యాకప్‌లు జరుగుతాయి.</string>
     <string name="automatic_backup_restore">స్వయంచాలక బ్యాకప్‌ను పునరుద్ధరించండి</string>
     <string name="automatic_backup_restore_empty">స్వయంచాలక బ్యాకప్‌లేవీ అందుబాటులో లేవు.</string>
     <string name="automatic_backup_restore_desc">పునరుద్ధరించడానికి సేవ్ చేసిన స్వయంచాలక బ్యాకప్‌ను ఎంచుకోండి.</string>
@@ -2543,11 +2540,11 @@
     <string name="monochrome_player_controls_description">థీమ్ రంగులకు బదులు డార్క్ మోడ్‌లో తెలుపు, లైట్ మోడ్‌లో నలుపు బటన్‌లను వాడండి</string>
     <string name="player_actions_at_bottom">ప్లేయర్ చర్యలు కింద</string>
     <string name="player_actions_at_bottom_description">బొటనవేలికి అందేలా కుదించడం, కాస్ట్, వీడియో బటన్‌లను కింది నియంత్రణల్లోకి తరలించండి</string>
-    <string name="updates_installing_prompt_description">సిస్టమ్ అప్‌డేట్‌కు నిర్ధారణ కోరితే అంగీకరించండి. Android అప్‌డేట్‌ను ఇన్‌స్టాల్ చేస్తున్నప్పుడు Metrolist కాసేపు మూసివేయబడుతుంది.</string>
+    <string name="updates_installing_prompt_description">సిస్టమ్ అప్‌డేట్‌కు నిర్ధారణ కోరితే అంగీకరించండి. Android అప్‌డేట్‌ను ఇన్‌స్టాల్ చేస్తున్నప్పుడు Meld కాసేపు మూసివేయబడుతుంది.</string>
     <string name="updates_install_prompt_notification_title">అప్‌డేట్ ఇన్‌స్టాల్ చేయడానికి సిద్ధంగా ఉంది</string>
     <string name="updates_install_prompt_notification_text">Android అప్‌డేట్ అభ్యర్థనను నిర్ధారించడానికి నొక్కండి</string>
     <string name="updates_install_failed_title">అప్‌డేట్‌ను ఇన్‌స్టాల్ చేయలేకపోయాం</string>
-    <string name="updates_install_failed_notification_title">Metrolist అప్‌డేట్ విఫలమైంది</string>
+    <string name="updates_install_failed_notification_title">Meld అప్‌డేట్ విఫలమైంది</string>
     <string name="updates_install_failed_notification_text">అప్‌డేట్ వివరాలు చూసి మళ్లీ ప్రయత్నించడానికి నొక్కండి</string>
     <string name="updates_install_status_blocked">సిస్టమ్ లేదా పరికర భద్రతా సెట్టింగ్‌లు ఇన్‌స్టాలేషన్‌ను నిరోధించాయి.</string>
     <string name="updates_install_status_conflict">డౌన్‌లోడ్ చేసిన ప్యాకేజీకి, ప్రస్తుతం ఇన్‌స్టాల్ చేసిన యాప్‌కు మధ్య వైరుధ్యం ఉంది.</string>
@@ -2608,7 +2605,7 @@
     <string name="account_logout_message">ఈ పరికరంలో మీ YouTube Music ఖాతా నుండి సైన్ అవుట్ అవుతారు. డౌన్‌లోడ్ చేసిన కంటెంట్, స్థానిక కంటెంట్ అందుబాటులోనే ఉంటాయి.</string>
     <string name="account_downloading_nightly_update">నైట్లీ అప్‌డేట్‌ను డౌన్‌లోడ్ చేస్తోంది</string>
     <string name="account_nightly_update_available">కొత్త నైట్లీ బిల్డ్ అందుబాటులో ఉంది</string>
-    <string name="webview_runtime_unavailable">అంతర్నిర్మిత బ్రౌజర్‌ను ప్రారంభించలేకపోయాం. Microsoft Edge WebView2 Runtimeను ఇన్‌స్టాల్ చేయండి లేదా రిపేర్ చేయండి. ఆ తర్వాత Metrolistను మళ్లీ ప్రారంభించండి.</string>
+    <string name="webview_runtime_unavailable">అంతర్నిర్మిత బ్రౌజర్‌ను ప్రారంభించలేకపోయాం. Microsoft Edge WebView2 Runtimeను ఇన్‌స్టాల్ చేయండి లేదా రిపేర్ చేయండి. ఆ తర్వాత Meldను మళ్లీ ప్రారంభించండి.</string>
     <string name="settings_seconds_value">%1$d సెకన్లు</string>
     <string name="offset_ms">%1$d మి.సె.</string>
     <string name="go_forward">ముందుకు వెళ్లండి</string>
@@ -2671,7 +2668,7 @@
     <string name="youtube_request_failed">YouTube Music నుండి కంటెంట్ లోడ్ చేయలేకపోయాం. మళ్లీ ప్రయత్నించండి.</string>
     <string name="youtube_request_failed_http">YouTube Music అభ్యర్థనను పూర్తి చేయలేకపోయింది (HTTP %1$d). తర్వాత మళ్లీ ప్రయత్నించండి.</string>
     <string name="artist_about_title">కళాకారుడి గురించి</string>
-    <string name="settings_stop_on_close_summary">ఇటీవలి యాప్‌ల నుండి Metrolistను స్వైప్ చేసి తీసివేసినప్పుడు ప్లేబ్యాక్ ఆపండి. Android TVలో యాప్ నుండి బయటకు వెళ్లినప్పుడు కూడా ప్లేబ్యాక్ పాజ్ అవుతుంది.</string>
+    <string name="settings_stop_on_close_summary">ఇటీవలి యాప్‌ల నుండి Meldను స్వైప్ చేసి తీసివేసినప్పుడు ప్లేబ్యాక్ ఆపండి. Android TVలో యాప్ నుండి బయటకు వెళ్లినప్పుడు కూడా ప్లేబ్యాక్ పాజ్ అవుతుంది.</string>
     <string name="settings_resume_prompt_summary">యాప్ మూసివేసినప్పుడు ప్లేబ్యాక్ జరుగుతుంటేనే వర్తిస్తుంది</string>
     <string name="lyrics_share_square_image">చదరపు చిత్రం</string>
     <string name="lyrics_share_story_image">స్టోరీ చిత్రం</string>
@@ -2680,7 +2677,7 @@
     <string name="discord_preview_edit_hint">సవరించడానికి ప్రివ్యూలోని పంక్తిపై నొక్కండి</string>
     <string name="discord_time_left">%1$s మిగిలింది</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">మీరు ప్లే నొక్కారు.</string>
     <string name="wrapped_time_heading">సంగీతంతో గడిపిన సమయం</string>
@@ -2719,8 +2716,8 @@
     <string name="car_lights_enable">కారు లైట్లను ఆన్ చేయండి</string>
     <string name="car_lights_enable_description">బ్లూటూత్ ద్వారా మీ కారు లైట్లకు థీమ్ రంగులు పంపండి</string>
     <string name="car_lights_auto_connect">స్వయంచాలకంగా కనెక్ట్ చేయండి</string>
-    <string name="car_lights_auto_connect_description">Metrolist నడుస్తున్నప్పుడు పరిధిలో ఉన్న సేవ్ చేసిన లైట్లకు కనెక్ట్ చేయండి</string>
-    <string name="car_lights_auto_connect_description_legacy">Metrolist తెరిచి ఉన్నప్పుడు లేదా పాటలు ప్లే చేస్తున్నప్పుడు కనెక్ట్ చేయండి. Android 10, 11లో నేపథ్య స్కాన్‌లపై పరిమితులు ఉన్నాయి.</string>
+    <string name="car_lights_auto_connect_description">Meld నడుస్తున్నప్పుడు పరిధిలో ఉన్న సేవ్ చేసిన లైట్లకు కనెక్ట్ చేయండి</string>
+    <string name="car_lights_auto_connect_description_legacy">Meld తెరిచి ఉన్నప్పుడు లేదా పాటలు ప్లే చేస్తున్నప్పుడు కనెక్ట్ చేయండి. Android 10, 11లో నేపథ్య స్కాన్‌లపై పరిమితులు ఉన్నాయి.</string>
     <string name="car_lights_zone_all">లైట్ రంగు</string>
     <string name="car_lights_status">స్థితి</string>
     <string name="car_lights_status_off">కనెక్ట్ కాలేదు</string>
@@ -2755,7 +2752,7 @@
     <string name="car_lights_vivid_description">LEDలపై వెలిసినట్లు కనిపించే థీమ్ రంగుల సంతృప్తత పెంచండి</string>
     <string name="car_lights_send_now">ఇప్పుడే రంగులు పంపండి</string>
     <string name="car_lights_send_now_description">ప్రస్తుత థీమ్ రంగులను మళ్లీ పంపండి</string>
-    <string name="linux_audio_legacy_fallback">Linuxలో ఆడియో కోసం Metrolist PipeWire వాడుతుంది. PipeWire అందుబాటులో లేదు కాబట్టి ప్లేబ్యాక్ పాత ఆడియో అవుట్‌పుట్‌ను వాడుతోంది. PulseAudio వినియోగదారులు వినడం కొనసాగించవచ్చు లేదా PipeWireకు మారవచ్చు.</string>
+    <string name="linux_audio_legacy_fallback">Linuxలో ఆడియో కోసం Meld PipeWire వాడుతుంది. PipeWire అందుబాటులో లేదు కాబట్టి ప్లేబ్యాక్ పాత ఆడియో అవుట్‌పుట్‌ను వాడుతోంది. PulseAudio వినియోగదారులు వినడం కొనసాగించవచ్చు లేదా PipeWireకు మారవచ్చు.</string>
     <plurals name="import_playlists_notice">
         <item quantity="one">%2$d ప్లేలిస్ట్ నుండి దిగుమతి చేస్తున్నవి: %1$s. దిగుమతి నేపథ్యంలో జరుగుతుంది. పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</item>
         <item quantity="other">%2$d ప్లేలిస్ట్‌ల నుండి దిగుమతి చేస్తున్నవి: %1$s. దిగుమతి నేపథ్యంలో జరుగుతుంది. పూర్తయినప్పుడు మీకు నోటిఫికేషన్ వస్తుంది.</item>

@@ -941,7 +941,6 @@
     <string name="import_error_local_files_require_local_playlist">File audio lokal hanya dapat diimpor ke playlist lokal.</string>
     <string name="import_error_file_read_failed">File playlist tidak dapat dibaca. Pilih lagi dan berikan akses file.</string>
     <string name="settings_lyrics_description">Pengambilan dan penerjemahan lirik</string>
-    <string name="appearance_app_icon_credit">Ikon alternatif oleh Kayé (@thy_k) dan Tenzor (@tenzor_kaelith)</string>
     <string name="lyrics_show_on_player_desc">Tampilkan baris lirik saat ini di pemutar</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="theme_palette_vibrant">Cerah (Vibrant)</string>
@@ -1151,7 +1150,7 @@
     <string name="create_backup">Buat cadangan</string>
     <string name="create_backup_desc">Ekspor semua pengaturan, akun, kredensial, dan data koleksi</string>
     <string name="restore_backup">Pulihkan cadangan</string>
-    <string name="restore_backup_desc">Impor cadangan Metrolist versi Android atau desktop, lalu mulai ulang</string>
+    <string name="restore_backup_desc">Impor cadangan Meld versi Android atau desktop, lalu mulai ulang</string>
     <string name="sensitive_backup">Cadangan sensitif</string>
     <string name="restore_backup_confirm">Pulihkan cadangan?</string>
     <string name="restore">Pulihkan</string>

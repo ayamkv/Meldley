@@ -291,7 +291,6 @@
     <string name="appearance_theme">Tema</string>
     <string name="appearance_style">Gaya</string>
     <string name="appearance_app_icon">Ikon aplikasi</string>
-    <string name="appearance_app_icon_credit">Ikon alternatif oleh Kayé (@thy_k) dan Tenzor (@tenzor_kaelith)</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Gunakan skema warna Material yang dijana</string>
     <string name="song_artwork_colors">Warna daripada karya seni lagu</string>
@@ -1370,7 +1369,7 @@
     <string name="follow_agent_positioning_hints">Ikut panduan kedudukan ejen</string>
     <string name="menu_download">Muat turun</string>
     <string name="play_next_desc">Tambah ke awal giliran anda</string>
-    <string name="restoring_backup">Memulihkan sandaran anda…\nMetrolist akan dimulakan semula secara automatik.</string>
+    <string name="restoring_backup">Memulihkan sandaran anda…\nMeld akan dimulakan semula secara automatik.</string>
     <string name="settings_library_grid_columns">Lajur grid pustaka</string>
     <string name="spotify_import_alert_title">Import Spotify</string>
     <string name="ai_provider">Penyedia</string>
@@ -1450,7 +1449,7 @@
     <string name="listen_together_guest_choice_title">Dengar Bersama</string>
     <string name="restore_hidden_item_title">Papar semula?</string>
     <string name="csv_first_row_header">Baris pertama ialah pengepala</string>
-    <string name="backup_picker_title">Pulihkan sandaran Metrolist</string>
+    <string name="backup_picker_title">Pulihkan sandaran Meld</string>
     <string name="cache_size_warning_message">Had cache baharu lebih kecil daripada penggunaan semasa (%1$s). Aplikasi mungkin mengalih keluar beberapa fail daripada %2$s untuk mematuhi had baharu. Teruskan?</string>
     <plurals name="removed_songs_from_playlist">
         <item quantity="other">%1$d lagu dikeluarkan daripada senarai main</item>
@@ -1519,7 +1518,7 @@
     <string name="device_connect_direct_address">Alamat IP dan port</string>
     <string name="listen_together_how_it_works_bullets">• Cipta bilik untuk menjadi hos\n• Kongsi kod bilik anda dengan rakan\n• Tetamu boleh menyertai bilik menggunakan kod bilik\n• Hanya hos boleh mengawal main balik</string>
     <string name="density_very_compact">Sangat padat (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Apabila tetingkap ditutup, Metrolist akan diminimumkan ke dulang sistem</string>
+    <string name="desktop_minimize_to_tray_desc">Apabila tetingkap ditutup, Meld akan diminimumkan ke dulang sistem</string>
     <string name="learn_more">Ketahui lebih lanjut</string>
     <string name="lastfm_login_session_invalid">Respons sesi tidak sah</string>
     <string name="account_user_icon">Pengguna</string>
@@ -1531,7 +1530,7 @@
     <string name="listenbrainz_connect_failed">Sambungan gagal</string>
     <string name="menu_pause">Jeda</string>
     <string name="lastfm_invalid_credentials">Nama pengguna atau kata laluan tidak sah. Semak maklumat log masuk Last.fm anda.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Klik kiri ikon dulang untuk membuka atau menutup tetingkap Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc">Klik kiri ikon dulang untuk membuka atau menutup tetingkap Meld</string>
     <string name="update_downloading_manager">Memuat turun pengurus kemas kini</string>
     <string name="liked_songs_subtitle">Lagu kegemaran anda</string>
     <string name="choose_from_library">Pilih daripada pustaka</string>
@@ -1658,7 +1657,7 @@
     <string name="spotify_import_canceled">Import Spotify dibatalkan selepas %1$d daripada %2$d senarai main.</string>
     <string name="import_notification_partial">%1$d lagu diimport ke dalam “%2$s” (%3$d tidak ditemukan)</string>
     <string name="video_stats_mv_source">Sumber video muzik</string>
-    <string name="tap_to_play">Ketik untuk membuka Metrolist</string>
+    <string name="tap_to_play">Ketik untuk membuka Meld</string>
     <string name="audio_boost">Prapenguat</string>
     <string name="ai_setup_daily_hint">Cuba esok atau tambah kredit dalam OpenRouter untuk menaikkan had harian percuma anda. Had ini tetap terpakai walaupun anda menukar model.</string>
     <string name="statistics_calendar_mode">Kalendar</string>
@@ -1719,7 +1718,7 @@
     <string name="lyrics_plus_lighter">Plus-lighter</string>
     <string name="settings_layouts">Susun atur</string>
     <string name="add_to_top_of_queue">Tambah ke awal giliran anda</string>
-    <string name="discord_continue_in_browser">Teruskan log masuk ke Discord melalui pelayar anda. Kembali ke Metrolist apabila selesai.</string>
+    <string name="discord_continue_in_browser">Teruskan log masuk ke Discord melalui pelayar anda. Kembali ke Meld apabila selesai.</string>
     <string name="device_connect_pair_code_message">Pastikan kod ini sepadan dengan kod pada %1$s, kemudian luluskan pada kedua-dua peranti.</string>
     <string name="enable_song_cache_desc">Simpan lagu dalam cache secara automatik semasa main balik</string>
     <string name="start">Mula</string>
@@ -1773,12 +1772,12 @@
     <string name="could_not_open_file_picker">Tidak dapat membuka pemilih fail: %1$s</string>
     <string name="spotify_import_picker_title">Pilih senarai main Spotify</string>
     <string name="ai_provider_group_services">Perkhidmatan terjemahan</string>
-    <string name="tray_quit_metrolist">Keluar daripada Metrolist</string>
+    <string name="tray_quit_metrolist">Keluar daripada Meld</string>
     <string name="device_connect_pair_same_account_message">%1$s menggunakan akaun yang sama. Luluskan peranti ini?</string>
     <string name="artist_monthly_audience">Pendengar bulanan</string>
     <string name="playback_error_unknown">Ralat main balik tidak diketahui.</string>
     <string name="lyrics_romanization_larger_text_description">Pilih sama ada perumian atau lirik dipaparkan lebih besar apabila kedua-duanya dipaparkan.</string>
-    <string name="equalizer_usage_warning">Pasukan Metrolist tidak bertanggungjawab atas penggunaan MetroEQ oleh anda.</string>
+    <string name="equalizer_usage_warning">Pasukan Meld tidak bertanggungjawab atas penggunaan MetroEQ oleh anda.</string>
     <string name="no_track_playing">Tiada yang dimainkan</string>
     <string name="no_shortcuts_matching">Tiada pintasan yang sepadan dengan %1$s</string>
     <string name="device_connect_direct_failed">Tidak dapat menyambung atau melengkapkan penggandingan. Semak alamat, port yang menerima sambungan, akses VPN dan kelulusan penggandingan, kemudian cuba lagi.</string>
@@ -1793,11 +1792,11 @@
     </plurals>
     <string name="choose_cover_image">Pilih imej</string>
     <string name="settings_floating_search_description">Buka carian dalam tetingkap timbul sorotan</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Klik kanan ikon dulang untuk membuka atau menutup tetingkap Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Klik kanan ikon dulang untuk membuka atau menutup tetingkap Meld</string>
     <string name="mute">Bisukan</string>
     <string name="ai_test_connection">Uji sambungan</string>
     <string name="clearing_signin_session">Membersihkan sesi log masuk yang belum selesai…</string>
-    <string name="menu_about_metrolist">Perihal Metrolist</string>
+    <string name="menu_about_metrolist">Perihal Meld</string>
     <string name="about_play_favorite_song">Adakah anda mahu memainkan lagu kegemaran mereka?</string>
     <string name="playback_error_unable_to_play_link">Tidak dapat memainkan pautan yang diminta.</string>
     <string name="download_filter_not_in_playlist">Tiada dalam senarai main</string>
@@ -1921,7 +1920,7 @@
     <string name="density_slightly_large">Agak besar (115%)</string>
     <string name="ai_setup_browser_failed">Tidak dapat membuka pelayar. Cuba lagi.</string>
     <string name="ai_setup_verify_description">Pilih Selesai untuk menghantar sampel ringkas kepada model percuma pilihan anda. Terjemahan hanya diaktifkan selepas ujian berjaya.</string>
-    <string name="account_keyring_required">Metrolist memerlukan akses kepada gelang kunci sistem untuk memulihkan akaun anda. Buka kunci gelang kunci. Metrolist akan mencuba lagi secara automatik.</string>
+    <string name="account_keyring_required">Meld memerlukan akses kepada gelang kunci sistem untuk memulihkan akaun anda. Buka kunci gelang kunci. Meld akan mencuba lagi secara automatik.</string>
     <string name="ai_provider_group_custom">Titik akhir tersuai</string>
     <string name="menu_repeat">Ulang</string>
     <string name="lyrics_editor_import">Import/Tampal JSON atau LRC</string>
@@ -1947,7 +1946,7 @@
     <string name="statistics_top_tracks">Trek teratas</string>
     <string name="integration_on_account">Hidup · %1$s</string>
     <string name="no_bio_title">Tiada biografi tersedia</string>
-    <string name="account_linux_keyring_required">Metrolist memerlukan gelang kunci sistem untuk memulihkan akaun anda. Pasang libsecret-tools atau pakej pengedaran anda yang menyediakan secret-tool dan pastikan gelang kunci berjalan serta tidak dikunci. Metrolist akan mencuba lagi secara automatik.</string>
+    <string name="account_linux_keyring_required">Meld memerlukan gelang kunci sistem untuk memulihkan akaun anda. Pasang libsecret-tools atau pakej pengedaran anda yang menyediakan secret-tool dan pastikan gelang kunci berjalan serta tidak dikunci. Meld akan mencuba lagi secara automatik.</string>
     <string name="widget_recognizer_name">Pengecam muzik</string>
     <string name="show_queue">Papar giliran</string>
     <string name="apple_music_sign_in">Log masuk Apple Music</string>
@@ -2038,7 +2037,7 @@
     <string name="settings_ai_lyrics_translation">Terjemahan lirik AI</string>
     <string name="ai_setup_view_limits">Semak had semasa</string>
     <string name="lyrics_romanization_syllable_description">Paparkan perumian di bawah setiap perkataan dalam lirik yang disegerakkan mengikut perkataan (gaya Apple Music)</string>
-    <string name="restore_replaces_data">Tindakan ini menggantikan tetapan, bukti kelayakan, akaun dan data pustaka semasa anda. Metrolist akan dimulakan semula secara automatik.</string>
+    <string name="restore_replaces_data">Tindakan ini menggantikan tetapan, bukti kelayakan, akaun dan data pustaka semasa anda. Meld akan dimulakan semula secara automatik.</string>
     <string name="settings_disable_wayland_fix_description">Matikan pengesanan skala automatik untuk sesi Wayland. Aplikasi perlu dimulakan semula.</string>
     <string name="auto_playlist_downloaded_title">Dimuat turun</string>
     <string name="ai_setup_create_account">Cipta akaun</string>
@@ -2101,7 +2100,7 @@
     <string name="playback_error_track_not_found">Trek yang diminta tidak dapat ditemukan.</string>
     <string name="settings_color_hex">Warna heksadesimal</string>
     <string name="menu_shuffle_off">Mati</string>
-    <string name="ai_setup_account_description">OpenRouter menghubungkan Metrolist dengan model AI yang menterjemahkan lirik.</string>
+    <string name="ai_setup_account_description">OpenRouter menghubungkan Meld dengan model AI yang menterjemahkan lirik.</string>
     <string name="menu_copy_link">Salin pautan</string>
     <string name="device_connect_pair_code_accessibility">Kod penggandingan: %1$s</string>
     <plurals name="spotify_import_skipped_playlists">
@@ -2156,7 +2155,7 @@
         <item quantity="other">%1$d trek</item>
     </plurals>
     <string name="refresh_home">Muat semula Utama</string>
-    <string name="desktop_omarchy_unsupported">Metrolist tidak boleh dijalankan pada Omarchy. Gunakan pengedaran Linux lain, Windows 10 atau lebih baharu, atau macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld tidak boleh dijalankan pada Omarchy. Gunakan pengedaran Linux lain, Windows 10 atau lebih baharu, atau macOS.</string>
     <string name="ai_setup_rate_hint">Tunggu dan cuba lagi atau pilih model percuma lain. OpenRouter mengehadkan permintaan percuma setiap minit dan setiap hari. Had akaun mungkin masih terpakai jika anda menukar model.</string>
     <string name="menu_unlove_song">Alih keluar daripada lagu disukai</string>
     <string name="recognition">Pengecaman</string>
@@ -2258,7 +2257,7 @@
     <string name="album_save_to_account">Simpan ke YouTube Music</string>
     <string name="channel_switch_browse_hint">Buka menu gambar profil pada halaman YouTube Music dan pilih saluran anda, kemudian pilih %1$s.</string>
     <string name="restore_hidden_item_message">Papar semula “%1$s”?</string>
-    <string name="play_on_app">Mainkan dalam Metrolist</string>
+    <string name="play_on_app">Mainkan dalam Meld</string>
     <string name="devtools_render_backend">Enjin pemaparan</string>
     <string name="video_stats_current_fps">FPS semasa</string>
     <string name="drag_to_reorder_x">Seret untuk menyusun semula %1$s</string>
@@ -2313,7 +2312,7 @@
     <string name="settings_more_options">Lagi tetapan</string>
     <string name="top_playlist_subtitle">Berdasarkan sejarah main balik anda</string>
     <string name="listen_together_host_action">Hos</string>
-    <string name="restore_backup_desc">Import sandaran Metrolist Android atau desktop dan mulakan semula aplikasi</string>
+    <string name="restore_backup_desc">Import sandaran Meld Android atau desktop dan mulakan semula aplikasi</string>
     <string name="spotify_login_waiting">Menunggu log masuk Spotify…</string>
     <string name="no_episode_description">Tiada perihalan tersedia untuk episod ini.</string>
     <string name="album_order_original">Susunan album</string>
@@ -2410,7 +2409,7 @@
     <string name="ai_translation_failed_privacy">Tetapan privasi menyekat terjemahan AI</string>
     <string name="discord_logout">Log keluar</string>
     <string name="credits">Penghargaan</string>
-    <string name="create_backup_dialog_title">Cipta sandaran Metrolist</string>
+    <string name="create_backup_dialog_title">Cipta sandaran Meld</string>
     <string name="menu_back">Kembali</string>
     <string name="spotify_session_read_failed">Tidak dapat membaca sesi Spotify.</string>
     <string name="settings_artist_icon_source">Sumber ikon artis</string>
@@ -2431,7 +2430,7 @@
     <string name="search_online_short">Dalam talian</string>
     <string name="clipboard_copy_failed">Tidak dapat disalin ke papan keratan</string>
     <string name="lyrics_search_online_query">Lirik %1$s %2$s</string>
-    <string name="playlist_cover_local">Hanya dalam Metrolist</string>
+    <string name="playlist_cover_local">Hanya dalam Meld</string>
     <string name="playlist_cover_local_description">Tukar kulit pada peranti ini tanpa mengubahnya di YouTube Music.</string>
     <string name="playlist_cover_youtube">Segerakkan dengan YouTube Music</string>
     <string name="external_activity_unavailable">Tiada aplikasi yang boleh membuka tindakan ini atau akses ditolak.</string>
@@ -2562,7 +2561,7 @@
     <string name="automatic_backup_daily">Harian</string>
     <string name="automatic_backup_weekly">Mingguan</string>
     <string name="automatic_backup_monthly">Bulanan</string>
-    <string name="automatic_backup_location">Sandaran kekal pada peranti ini. Sistem pengendalian mudah alih mungkin menangguhkan sandaran. Pada desktop, sandaran dibuat semasa Metrolist dibuka.</string>
+    <string name="automatic_backup_location">Sandaran kekal pada peranti ini. Sistem pengendalian mudah alih mungkin menangguhkan sandaran. Pada desktop, sandaran dibuat semasa Meld dibuka.</string>
     <string name="automatic_backup_restore">Pulihkan sandaran automatik</string>
     <string name="automatic_backup_restore_empty">Tiada sandaran automatik tersedia.</string>
     <string name="automatic_backup_restore_desc">Pilih sandaran automatik yang disimpan untuk dipulihkan.</string>
@@ -2614,11 +2613,11 @@
     <string name="monochrome_player_controls_description">Gunakan butang putih dalam mod gelap dan butang hitam dalam mod cerah sebagai ganti warna tema</string>
     <string name="player_actions_at_bottom">Tindakan pemain di bahagian bawah</string>
     <string name="player_actions_at_bottom_description">Alihkan kawalan kecilkan, hantar dan video ke bahagian bawah supaya mudah dicapai dengan ibu jari</string>
-    <string name="updates_installing_prompt_description">Sahkan permintaan kemas kini sistem jika dipaparkan. Metrolist akan ditutup sebentar semasa Android memasang kemas kini.</string>
+    <string name="updates_installing_prompt_description">Sahkan permintaan kemas kini sistem jika dipaparkan. Meld akan ditutup sebentar semasa Android memasang kemas kini.</string>
     <string name="updates_install_prompt_notification_title">Kemas kini sedia dipasang</string>
     <string name="updates_install_prompt_notification_text">Ketik untuk mengesahkan permintaan kemas kini Android</string>
     <string name="updates_install_failed_title">Tidak dapat memasang kemas kini</string>
-    <string name="updates_install_failed_notification_title">Kemas kini Metrolist gagal</string>
+    <string name="updates_install_failed_notification_title">Kemas kini Meld gagal</string>
     <string name="updates_install_failed_notification_text">Ketik untuk melihat butiran kemas kini dan cuba lagi</string>
     <string name="updates_install_status_blocked">Sistem atau tetapan keselamatan peranti menyekat pemasangan.</string>
     <string name="updates_install_status_conflict">Pakej yang dimuat turun bercanggah dengan aplikasi yang telah dipasang.</string>
@@ -2688,7 +2687,7 @@
     <string name="account_logout_message">Anda akan dilog keluar daripada akaun YouTube Music pada peranti ini. Kandungan yang dimuat turun dan kandungan setempat kekal tersedia.</string>
     <string name="account_downloading_nightly_update">Memuat turun kemas kini Nightly</string>
     <string name="account_nightly_update_available">Binaan Nightly baharu tersedia</string>
-    <string name="webview_runtime_unavailable">Pelayar terbina dalam tidak dapat dimulakan. Pasang atau baiki Microsoft Edge WebView2 Runtime, kemudian mulakan semula Metrolist.</string>
+    <string name="webview_runtime_unavailable">Pelayar terbina dalam tidak dapat dimulakan. Pasang atau baiki Microsoft Edge WebView2 Runtime, kemudian mulakan semula Meld.</string>
     <string name="settings_seconds_value">%1$d saat</string>
     <string name="offset_ms">%1$d ms</string>
     <string name="go_forward">Ke hadapan</string>
@@ -2764,7 +2763,7 @@
     <string name="discord_preview_edit_hint">Ketik baris pada pratonton untuk mengeditnya</string>
     <string name="discord_time_left">Berbaki %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Anda menekan butang main.</string>
     <string name="wrapped_time_heading">Masa yang berbaloi</string>
@@ -2803,8 +2802,8 @@
     <string name="car_lights_enable">Aktifkan lampu kereta</string>
     <string name="car_lights_enable_description">Hantar warna tema ke lampu kereta anda melalui Bluetooth</string>
     <string name="car_lights_auto_connect">Sambung secara automatik</string>
-    <string name="car_lights_auto_connect_description">Sambung ke lampu tersimpan dalam jangkauan semasa Metrolist berjalan</string>
-    <string name="car_lights_auto_connect_description_legacy">Sambung semasa Metrolist dibuka atau memainkan muzik. Android 10 dan 11 mengehadkan imbasan latar belakang.</string>
+    <string name="car_lights_auto_connect_description">Sambung ke lampu tersimpan dalam jangkauan semasa Meld berjalan</string>
+    <string name="car_lights_auto_connect_description_legacy">Sambung semasa Meld dibuka atau memainkan muzik. Android 10 dan 11 mengehadkan imbasan latar belakang.</string>
     <string name="car_lights_zone_all">Warna lampu</string>
     <string name="car_lights_status">Status</string>
     <string name="car_lights_status_off">Tidak disambungkan</string>
@@ -2839,5 +2838,5 @@
     <string name="car_lights_vivid_description">Tingkatkan ketepuan warna tema yang pucat pada LED</string>
     <string name="car_lights_send_now">Hantar warna sekarang</string>
     <string name="car_lights_send_now_description">Hantar semula warna tema semasa</string>
-    <string name="linux_audio_legacy_fallback">Metrolist menggunakan PipeWire untuk audio pada Linux. PipeWire tidak tersedia, jadi main balik menggunakan output audio lama. Pengguna PulseAudio boleh terus mendengar atau beralih kepada PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld menggunakan PipeWire untuk audio pada Linux. PipeWire tidak tersedia, jadi main balik menggunakan output audio lama. Pengguna PulseAudio boleh terus mendengar atau beralih kepada PipeWire.</string>
 </resources>

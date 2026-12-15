@@ -294,7 +294,7 @@
     <string name="settings_application_about">Sovellus ja tietoja siitä</string>
     <string name="settings_open_supported_links_title">Avaa tuetut linkit</string>
     <string name="settings_updates_title">Päivitykset</string>
-    <string name="settings_updates_available_description">Uusi Metrolist-päivitys on saatavilla</string>
+    <string name="settings_updates_available_description">Uusi Meld-päivitys on saatavilla</string>
     <string name="settings_about_title">Tietoja Meldistä</string>
     <string name="settings_search_placeholder">Hae asetuksista</string>
     <string name="settings_search_no_results">Asetuksia ei löytynyt</string>
@@ -305,7 +305,6 @@
     <string name="appearance_theme">Teema</string>
     <string name="appearance_style">Tyyli</string>
     <string name="appearance_app_icon">Sovelluskuvake</string>
-    <string name="appearance_app_icon_credit">Vaihtoehtoisten kuvakkeiden tekijät ovat Kayé (@thy_k) ja Tenzor (@tenzor_kaelith)</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Käytä luotua Material-väripalettia</string>
     <string name="song_artwork_colors">Käytä kappaleen kansikuvan värejä</string>
@@ -1439,7 +1438,7 @@
     <string name="create_backup">Luo varmuuskopio</string>
     <string name="create_backup_desc">Vie kaikki asetukset, tilit, kirjautumistiedot ja kirjaston tiedot</string>
     <string name="restore_backup">Palauta varmuuskopio</string>
-    <string name="restore_backup_desc">Tuo Metrolistin Android- tai tietokoneversion varmuuskopio ja käynnistä sovellus uudelleen</string>
+    <string name="restore_backup_desc">Tuo Meldin Android- tai tietokoneversion varmuuskopio ja käynnistä sovellus uudelleen</string>
     <string name="sensitive_backup">Arkaluonteinen varmuuskopio</string>
     <string name="restore_backup_confirm">Palauta varmuuskopio?</string>
     <string name="restore">Palauta</string>
@@ -2298,10 +2297,10 @@
     <string name="auto_playlist_downloaded_subtitle">Offline-kappaleet</string>
     <string name="could_not_load_info">Artistin tietojen lataaminen epäonnistui</string>
     <string name="device_connect_direct_address">IP-osoite ja portti</string>
-    <string name="desktop_minimize_to_tray_desc">Kun suljet ikkunan, Metrolist pienenee ilmoitusalueelle</string>
+    <string name="desktop_minimize_to_tray_desc">Kun suljet ikkunan, Meld pienenee ilmoitusalueelle</string>
     <string name="learn_more">Lisätietoja</string>
     <string name="artist_photo_view_on_lastfm">Näytä Last.fm-palvelussa</string>
-    <string name="desktop_tray_toggle_on_click_desc">Avaa tai sulje Metrolistin ikkuna napsauttamalla ilmoitusalueen kuvaketta hiiren vasemmalla painikkeella</string>
+    <string name="desktop_tray_toggle_on_click_desc">Avaa tai sulje Meldin ikkuna napsauttamalla ilmoitusalueen kuvaketta hiiren vasemmalla painikkeella</string>
     <string name="download_filter_in_playlist">Soittolistalla</string>
     <string name="total_views">Katselukertoja yhteensä</string>
     <string name="listen_together_server_name">Palvelimen nimi</string>
@@ -2354,7 +2353,7 @@
     <string name="audio_track_playback_params_description">Käytä Androidin AudioTrackia toistonopeuden säätöön. Kun muutat sävelkorkeutta, sovellus siirtyy automaattisesti ohjelmistopohjaiseen käsittelyyn. Asetus tulee voimaan, kun käynnistät sovelluksen uudelleen.</string>
     <string name="lyrics_plus_lighter">Plus lighter</string>
     <string name="add_to_top_of_queue">Lisää jonon alkuun</string>
-    <string name="discord_continue_in_browser">Jatka Discordiin kirjautumista selaimessa. Palaa Metrolistiin, kun olet valmis.</string>
+    <string name="discord_continue_in_browser">Jatka Discordiin kirjautumista selaimessa. Palaa Meldiin, kun olet valmis.</string>
     <string name="playback_unable_to_play_queued_track">Jonottavan kappaleen toistaminen epäonnistui.</string>
     <string name="mini_player_progress_overlay">Edistymisrengas kansikuvan ympärillä</string>
     <string name="artist_subscriber_count">%1$s tilaajaa</string>
@@ -2367,10 +2366,10 @@
     <string name="slider_standard">Oletus</string>
     <string name="artist_monthly_audience">Kuukausittainen yleisö</string>
     <string name="lyrics_romanization_larger_text_description">Valitse, näytetäänkö alkuperäiset sanoitukset vai latinaistus suurempana, kun molemmat ovat näkyvissä.</string>
-    <string name="equalizer_usage_warning">Metrolistin tiimi ei ole vastuussa MetroEQ:n käytöstäsi.</string>
+    <string name="equalizer_usage_warning">Meldin tiimi ei ole vastuussa MetroEQ:n käytöstäsi.</string>
     <string name="device_connect_direct_failed">Yhteyden muodostaminen tai pariliitoksen viimeistely epäonnistui. Tarkista osoite, kuunteluportti, VPN-yhteys ja pariliitoksen hyväksyntä. Yritä sitten uudelleen.</string>
     <string name="choose_cover_image">Valitse kuva</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Avaa tai sulje Metrolistin ikkuna napsauttamalla ilmoitusalueen kuvaketta hiiren oikealla painikkeella</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Avaa tai sulje Meldin ikkuna napsauttamalla ilmoitusalueen kuvaketta hiiren oikealla painikkeella</string>
     <string name="about_play_favorite_song">Haluatko toistaa hänen lempikappaleensa?</string>
     <string name="download_filter_not_in_playlist">Ei soittolistalla</string>
     <string name="mini_player_artwork_playback">Toista tai keskeytä napauttamalla kansikuvaa</string>
@@ -2403,11 +2402,11 @@
     <string name="recognize">Tunnista</string>
     <string name="ai_setup_browser_failed">Selaimen avaaminen epäonnistui. Yritä uudelleen.</string>
     <string name="ai_setup_verify_description">Kun valitset Valmis, valitsemallesi maksuttomalle mallille lähetetään lyhyt näyte. Käännös otetaan käyttöön vasta, kun testi onnistuu.</string>
-    <string name="account_keyring_required">Metrolist tarvitsee pääsyn järjestelmän avainnippuun tilisi palauttamista varten. Avaa avainnipun lukitus. Metrolist yrittää automaattisesti uudelleen.</string>
+    <string name="account_keyring_required">Meld tarvitsee pääsyn järjestelmän avainnippuun tilisi palauttamista varten. Avaa avainnipun lukitus. Meld yrittää automaattisesti uudelleen.</string>
     <string name="lyrics_editor_import">Tuo tai liitä JSON- tai LRC-muodossa</string>
     <string name="settings_cast_title">Striimaus</string>
     <string name="no_bio_title">Esittelyä ei ole saatavilla</string>
-    <string name="account_linux_keyring_required">Metrolist tarvitsee järjestelmän avainnipun tilisi palauttamista varten. Asenna libsecret-tools tai jakelusi paketti, joka sisältää komennon secret-tool. Varmista, että avainnippu on käynnissä ja sen lukitus on avattu. Metrolist yrittää automaattisesti uudelleen.</string>
+    <string name="account_linux_keyring_required">Meld tarvitsee järjestelmän avainnipun tilisi palauttamista varten. Asenna libsecret-tools tai jakelusi paketti, joka sisältää komennon secret-tool. Varmista, että avainnippu on käynnissä ja sen lukitus on avattu. Meld yrittää automaattisesti uudelleen.</string>
     <string name="statistics_choose_dates">Valitse päivämäärät</string>
     <string name="reconnect">Yhdistä uudelleen</string>
     <string name="ai_translation_failed_daily">Maksuttomien käännösten päiväkohtainen raja tuli vastaan. Yritä huomenna uudelleen tai lisää saldoa OpenRouteriin.</string>
@@ -2452,7 +2451,7 @@
     <string name="settings_storage_summary">%1$s käytetty • %2$s vapaana</string>
     <string name="lyrics_editor_shift_all_earlier">Aikaista kaikkia rivejä 0,5 s</string>
     <string name="device_connect_account_unresolved">Tilin tunnistetietoja ei ole saatavilla. Kirjaudu uudelleen sisään molemmilla laitteilla ja valitse sama YouTube-kanava.</string>
-    <string name="ai_setup_account_description">OpenRouter yhdistää Metrolistin sanoituksia kääntäviin tekoälymalleihin.</string>
+    <string name="ai_setup_account_description">OpenRouter yhdistää Meldin sanoituksia kääntäviin tekoälymalleihin.</string>
     <string name="ai_setup_key_hint">Korvaa virheellinen tai vanhentunut avain kirjautumalla uudelleen OpenRouteriin ja yritä sitten uudelleen.</string>
     <string name="tempo_pitch_decrease">Pienennä arvoa %1$s</string>
     <string name="lyrics_provider_user_description">Omat muokkauksesi ovat aina etusijalla. Voit palauttaa palveluntarjoajan sanoitukset sanoituseditorissa.</string>
@@ -2470,7 +2469,7 @@
     <string name="window_title_now_playing">%1$s • %2$s</string>
     <string name="play_oldest_first">Aloita vanhimmasta</string>
     <string name="updates_share_apk">Jaa sovelluksen APK</string>
-    <string name="desktop_omarchy_unsupported">Metrolist ei toimi Omarchyssa. Käytä toista Linux-jakelua, Windows 10:tä tai uudempaa Windows-versiota tai macOS:ää.</string>
+    <string name="desktop_omarchy_unsupported">Meld ei toimi Omarchyssa. Käytä toista Linux-jakelua, Windows 10:tä tai uudempaa Windows-versiota tai macOS:ää.</string>
     <string name="ai_setup_rate_hint">Odota ja yritä uudelleen tai valitse toinen maksuton malli. OpenRouter rajoittaa maksuttomien pyyntöjen määrää minuutissa ja päivässä. Mallin vaihtaminen ei välttämättä auta, jos raja on tilikohtainen.</string>
     <string name="login">Kirjaudu sisään</string>
     <string name="listen_together_suggestion_auto_approved">Kappale-ehdotus hyväksyttiin automaattisesti</string>
@@ -2553,7 +2552,7 @@
     <string name="automatic_backup_daily">Päivittäin</string>
     <string name="automatic_backup_weekly">Viikoittain</string>
     <string name="automatic_backup_monthly">Kuukausittain</string>
-    <string name="automatic_backup_location">Varmuuskopiot säilyvät tällä laitteella. Mobiilikäyttöjärjestelmät voivat lykätä varmuuskopiointia. Tietokoneella varmuuskopiot luodaan, kun Metrolist on auki.</string>
+    <string name="automatic_backup_location">Varmuuskopiot säilyvät tällä laitteella. Mobiilikäyttöjärjestelmät voivat lykätä varmuuskopiointia. Tietokoneella varmuuskopiot luodaan, kun Meld on auki.</string>
     <string name="automatic_backup_restore">Palauta automaattinen varmuuskopio</string>
     <string name="automatic_backup_restore_empty">Automaattisia varmuuskopioita ei ole.</string>
     <string name="automatic_backup_restore_desc">Valitse palautettava automaattinen varmuuskopio.</string>
@@ -2623,10 +2622,10 @@
     <string name="appearance_swipe_song_gesture_queue_description">Pyyhkäise kappaletta aloitusreunaa kohti poistaaksesi sen jonosta myös lukittuna</string>
     <string name="hide_playlist_recommendations">Piilota soittolistojen suositukset</string>
     <string name="hide_playlist_recommendations_desc">Piilota soittolistojen pohjalla olevat suositellut kappaleet</string>
-    <string name="webview_runtime_unavailable">Upotettua selainta ei kyetty käynnistämään. Asenna tai korjaa Microsoft Edge WebView2 Runtime ja käynnistä sitten Metrolist uudelleen.</string>
+    <string name="webview_runtime_unavailable">Upotettua selainta ei kyetty käynnistämään. Asenna tai korjaa Microsoft Edge WebView2 Runtime ja käynnistä sitten Meld uudelleen.</string>
     <string name="application_failure_log_raw_empty">Tapahtumia ei vielä ole tallennettu.</string>
     <string name="clipboard_copy_failed">Leikepöydälle kopioiminen epäonnistui</string>
-    <string name="playlist_cover_local">Vain Metrolistissä</string>
+    <string name="playlist_cover_local">Vain Meldissä</string>
     <string name="playlist_cover_local_description">Vaihda soittolistan kuva vain tällä laitteella. Kuva ei muutu YouTube Musicissa.</string>
     <string name="playlist_cover_youtube">Synkronoi YouTube Musicin kanssa</string>
     <string name="external_activity_unavailable">Mikään sovellus ei pysty avaamaan tätä toimintoa tai pääsy on evätty.</string>
@@ -2713,11 +2712,11 @@
     <string name="monochrome_player_controls_description">Käytä teemavärien sijaan tummassa tilassa valkoisia ja vaaleassa tilassa mustia painikkeita</string>
     <string name="player_actions_at_bottom">Soittimen toiminnot alareunassa</string>
     <string name="player_actions_at_bottom_description">Siirrä pienennys-, striimaus- ja videopainikkeet alareunaan peukalon ulottuville</string>
-    <string name="updates_installing_prompt_description">Vahvista päivitys, jos järjestelmä pyytää sitä. Metrolist sulkeutuu hetkeksi, kun Android asentaa päivityksen.</string>
+    <string name="updates_installing_prompt_description">Vahvista päivitys, jos järjestelmä pyytää sitä. Meld sulkeutuu hetkeksi, kun Android asentaa päivityksen.</string>
     <string name="updates_install_prompt_notification_title">Päivitys on valmis asennettavaksi</string>
     <string name="updates_install_prompt_notification_text">Napauta ja vahvista päivitys Androidin kehotteessa</string>
     <string name="updates_install_failed_title">Päivityksen asennus epäonnistui</string>
-    <string name="updates_install_failed_notification_title">Metrolistin päivitys epäonnistui</string>
+    <string name="updates_install_failed_notification_title">Meldin päivitys epäonnistui</string>
     <string name="updates_install_failed_notification_text">Katso päivityksen tiedot ja yritä uudelleen napauttamalla</string>
     <string name="updates_install_status_blocked">Järjestelmä tai laitteen suojausasetukset estivät asennuksen.</string>
     <string name="updates_install_status_conflict">Ladattu paketti on ristiriidassa asennetun sovelluksen kanssa.</string>
@@ -2808,7 +2807,7 @@
     <string name="discord_preview_edit_hint">Muokkaa riviä napauttamalla sitä esikatselussa</string>
     <string name="discord_time_left">%1$s jäljellä</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Painoit toistopainiketta.</string>
     <string name="wrapped_time_heading">Hyvin käytettyä aikaa</string>
@@ -2847,8 +2846,8 @@
     <string name="car_lights_enable">Ota auton valot käyttöön</string>
     <string name="car_lights_enable_description">Lähetä teemavärit auton valoihin Bluetoothin kautta</string>
     <string name="car_lights_auto_connect">Yhdistä automaattisesti</string>
-    <string name="car_lights_auto_connect_description">Yhdistä kantaman sisällä oleviin tallennettuihin valoihin, kun Metrolist on käynnissä</string>
-    <string name="car_lights_auto_connect_description_legacy">Yhdistä, kun Metrolist on auki tai toistaa musiikkia. Android 10 ja 11 rajoittavat laitehakua taustalla.</string>
+    <string name="car_lights_auto_connect_description">Yhdistä kantaman sisällä oleviin tallennettuihin valoihin, kun Meld on käynnissä</string>
+    <string name="car_lights_auto_connect_description_legacy">Yhdistä, kun Meld on auki tai toistaa musiikkia. Android 10 ja 11 rajoittavat laitehakua taustalla.</string>
     <string name="car_lights_zone_all">Valon väri</string>
     <string name="car_lights_status">Tila</string>
     <string name="car_lights_status_off">Ei yhteyttä</string>
@@ -2883,5 +2882,5 @@
     <string name="car_lights_vivid_description">Lisää vaaleiden teemavärien kylläisyyttä LED-valoissa</string>
     <string name="car_lights_send_now">Lähetä värit nyt</string>
     <string name="car_lights_send_now_description">Lähetä nykyiset teemavärit uudelleen</string>
-    <string name="linux_audio_legacy_fallback">Metrolist käyttää Linuxissa äänentoistoon PipeWirea. PipeWire ei ole käytettävissä, joten toisto käyttää vanhaa äänilähtöä. PulseAudion käyttäjät voivat jatkaa kuuntelua tai siirtyä PipeWireen.</string>
+    <string name="linux_audio_legacy_fallback">Meld käyttää Linuxissa äänentoistoon PipeWirea. PipeWire ei ole käytettävissä, joten toisto käyttää vanhaa äänilähtöä. PulseAudion käyttäjät voivat jatkaa kuuntelua tai siirtyä PipeWireen.</string>
 </resources>

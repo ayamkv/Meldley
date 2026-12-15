@@ -321,7 +321,6 @@
     <string name="appearance_theme">Motyw</string>
     <string name="appearance_style">Styl</string>
     <string name="appearance_app_icon">Ikona aplikacji</string>
-    <string name="appearance_app_icon_credit">Alternatywne ikony aplikacji zostały stworzone przez Kayé (@thy_k) oraz Tenzor (@tenzor_kaelith)</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Użyj wygenerowanego schematu kolorów Material</string>
     <string name="song_artwork_colors">Kolory z okładki utworu</string>
@@ -333,8 +332,6 @@
     <string name="theme_palette_fruit_salad">Owocowa</string>
     <string name="theme_palette_monochrome">Monochromatyczna</string>
     <string name="theme_palette_neutral">Neutralna</string>
-    <string name="app_icon_original">Oryginalna</string>
-    <string name="app_icon_static">Static</string>
     <string name="app_font_choose">Wybierz plik z czcionką</string>
     <string name="app_font_picker_desc">Wybierz plik TTF lub OTF. Meld skopiuje go do prywatnej pamięci aplikacji.</string>
     <string name="app_font_system">Domyślna systemu</string>
@@ -2577,9 +2574,9 @@
     <string name="switch_to_audio">Przełącz na dźwięk</string>
     <string name="appearance_floating_top_bar">Pływający górny pasek</string>
     <string name="density_huge">Gigantyczna (175%)</string>
-    <string name="desktop_minimize_to_tray_desc">Zamknięcie okna zminimalizuje aplikację Metrolist do zasobnika systemowego</string>
+    <string name="desktop_minimize_to_tray_desc">Zamknięcie okna zminimalizuje aplikację Meld do zasobnika systemowego</string>
     <string name="learn_more">Dowiedz się więcej</string>
-    <string name="desktop_tray_toggle_on_click_desc">Kliknięcie lewym przyciskiem myszy ikony w zasobniku otworzy lub zamknie okno aplikacji Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc">Kliknięcie lewym przyciskiem myszy ikony w zasobniku otworzy lub zamknie okno aplikacji Meld</string>
     <string name="unblock_artist_message">Ponownie uwzględniać wykonawcę „%1$s” w kolejkach, rekomendacjach i statystykach?</string>
     <string name="listen_together_server_name">Nazwa serwera</string>
     <string name="blocked_songs_empty">Brak zablokowanych utworów</string>
@@ -2594,19 +2591,19 @@
     <string name="ai_translation_failed_invalid">Tłumaczenie przez AI nie powiodło się: nieprawidłowa odpowiedź</string>
     <string name="auto_download_saved_collections">Automatycznie pobieraj zapisane albumy i playlisty</string>
     <string name="show_again">Pokaż ponownie</string>
-    <string name="discord_continue_in_browser">Dokończ logowanie do Discorda w przeglądarce. Po zakończeniu wróć do aplikacji Metrolist.</string>
+    <string name="discord_continue_in_browser">Dokończ logowanie do Discorda w przeglądarce. Po zakończeniu wróć do aplikacji Meld.</string>
     <string name="ai_translation_failed_network">Tłumaczenie przez AI nie powiodło się: utracono połączenie lub przekroczono limit czasu</string>
     <string name="theme_palette_content">Zawartość</string>
     <string name="lyrics_romanization_larger_text_description">Wybierz, czy większy ma być tekst utworu, czy romanizacja, gdy wyświetlane są obie wersje.</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Kliknięcie prawym przyciskiem myszy ikony na pasku menu otworzy lub zamknie okno aplikacji Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Kliknięcie prawym przyciskiem myszy ikony na pasku menu otworzy lub zamknie okno aplikacji Meld</string>
     <string name="channel_switch_sign_in_again">Zaloguj się ponownie</string>
     <string name="ai_setup_configure">Wybierz model i język</string>
     <string name="listen_together_custom_server_name">Własny serwer</string>
     <string name="ai_translation_failed_busy">Tłumaczenie przez AI nie powiodło się: bezpłatne modele są zajęte</string>
     <string name="ai_setup_browser_failed">Nie udało się otworzyć przeglądarki. Spróbuj ponownie.</string>
     <string name="ai_setup_verify_description">Po wybraniu opcji „Gotowe” aplikacja wyśle krótką próbkę tekstu do wybranego bezpłatnego modelu. Tłumaczenie włączy się dopiero po pomyślnym zakończeniu testu.</string>
-    <string name="account_keyring_required">Aplikacja Metrolist potrzebuje dostępu do systemowego pęku kluczy, aby przywrócić Twoje konto. Odblokuj pęk kluczy – Metrolist ponowi próbę automatycznie.</string>
-    <string name="account_linux_keyring_required">Aplikacja Metrolist wymaga systemowego pęku kluczy, aby przywrócić Twoje konto. Zainstaluj pakiet libsecret-tools lub odpowiedni pakiet swojej dystrybucji zapewniający narzędzie secret-tool i upewnij się, że pęk kluczy jest uruchomiony oraz odblokowany. Metrolist ponowi próbę automatycznie.</string>
+    <string name="account_keyring_required">Aplikacja Meld potrzebuje dostępu do systemowego pęku kluczy, aby przywrócić Twoje konto. Odblokuj pęk kluczy – Meld ponowi próbę automatycznie.</string>
+    <string name="account_linux_keyring_required">Aplikacja Meld wymaga systemowego pęku kluczy, aby przywrócić Twoje konto. Zainstaluj pakiet libsecret-tools lub odpowiedni pakiet swojej dystrybucji zapewniający narzędzie secret-tool i upewnij się, że pęk kluczy jest uruchomiony oraz odblokowany. Meld ponowi próbę automatycznie.</string>
     <string name="ai_translation_failed_daily">Osiągnięto dzienny limit bezpłatnych tłumaczeń. Spróbuj jutro lub doładuj konto OpenRouter.</string>
     <string name="density_massive">Masywna (200%)</string>
     <string name="content_undo_path">%1$s &gt; %2$s &gt; %3$s</string>
@@ -2618,7 +2615,7 @@
     <string name="ai_setup_view_limits">Sprawdź aktualne limity</string>
     <string name="ai_setup_create_account">Utwórz konto</string>
     <string name="hidden_home_items">Ukryte na stronie głównej</string>
-    <string name="ai_setup_account_description">OpenRouter łączy Metrolist z modelami AI, które tłumaczą teksty utworów.</string>
+    <string name="ai_setup_account_description">OpenRouter łączy Meld z modelami AI, które tłumaczą teksty utworów.</string>
     <string name="ai_setup_key_hint">Zaloguj się ponownie do OpenRouter, aby zastąpić nieprawidłowy lub wygasły klucz, i spróbuj ponownie.</string>
     <string name="ai_setup_sign_in_again">Zaloguj się ponownie</string>
     <string name="ai_setup_verifying">Testowanie tłumaczenia…</string>
@@ -2629,7 +2626,7 @@
     <string name="hidden_home_items_desc">Wyświetla wykonawców i podcasty ukryte na ekranie głównym oraz pozwala przywrócić ich widoczność. Ręcznie przypięte pozycje w sekcji Szybkie wybieranie pozostają widoczne.</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
     <string name="play_oldest_first">Odtwarzaj od najstarszego</string>
-    <string name="desktop_omarchy_unsupported">Metrolist nie działa w systemie Omarchy. Użyj innej dystrybucji Linuksa, systemu Windows 10 lub nowszego albo systemu macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld nie działa w systemie Omarchy. Użyj innej dystrybucji Linuksa, systemu Windows 10 lub nowszego albo systemu macOS.</string>
     <string name="ai_setup_rate_hint">Poczekaj i spróbuj ponownie lub wybierz inny bezpłatny model. OpenRouter ogranicza liczbę bezpłatnych żądań na minutę i na dzień. Zmiana modelu może nie wystarczyć do ominięcia limitu konta.</string>
     <string name="discord_browser_open_failed">Przeglądarka nie została otwarta. Spróbuj otworzyć ją ponownie.</string>
     <string name="listen_together_custom_server_maintainer">Użytkownik</string>
@@ -2686,11 +2683,11 @@
     <string name="android_auto_play_queue">Kolejka wyników wyszukiwania</string>
     <string name="android_auto_play_single_song">Tylko wybrany utwór</string>
     <string name="android_auto_play_radio">Miks radiowy wybranego utworu</string>
-    <string name="automatic_backup_location">Kopie zapasowe pozostają na tym urządzeniu. Mobilne systemy operacyjne mogą opóźniać ich tworzenie. Na komputerach kopie zapasowe są tworzone, gdy aplikacja Metrolist jest otwarta.</string>
+    <string name="automatic_backup_location">Kopie zapasowe pozostają na tym urządzeniu. Mobilne systemy operacyjne mogą opóźniać ich tworzenie. Na komputerach kopie zapasowe są tworzone, gdy aplikacja Meld jest otwarta.</string>
     <string name="automatic_backup_restore">Przywróć automatyczną kopię zapasową</string>
     <string name="automatic_backup_restore_empty">Brak dostępnych automatycznych kopii zapasowych.</string>
     <string name="automatic_backup_restore_desc">Wybierz zapisaną automatyczną kopię zapasową do przywrócenia.</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_cover_heading">Zaczęło się od „Odtwórz”.</string>
     <string name="wrapped_time_heading">Dobrze spędzony czas</string>
     <string name="wrapped_measured_time">Zmierzony czas słuchania</string>
@@ -2726,7 +2723,7 @@
     <string name="wrapped_listening_age_detail">Średni rok wydania słuchanych przez Ciebie utworów to %1$d. Dominuje muzyka z dekady rozpoczynającej się w roku %2$d.</string>
     <string name="view_artists">Wyświetl wykonawców</string>
     <string name="clipboard_copy_failed">Nie udało się skopiować do schowka</string>
-    <string name="playlist_cover_local">Tylko w Metrolist</string>
+    <string name="playlist_cover_local">Tylko w Meld</string>
     <string name="playlist_cover_local_description">Zmień okładkę playlisty na tym urządzeniu bez wprowadzania zmian w YouTube Music.</string>
     <string name="playlist_cover_youtube">Synchronizuj z YouTube Music</string>
     <string name="app_icon_aurum_dark">Aurum Dark</string>
@@ -2777,11 +2774,11 @@
     <string name="slider_standard_buffered">Standardowy z buforem</string>
     <string name="player_actions_at_bottom">Przyciski odtwarzacza na dole</string>
     <string name="player_actions_at_bottom_description">Przenosi przyciski zwijania odtwarzacza, przesyłania na inne urządzenia i odtwarzania teledysków do dolnych elementów sterowania, w zasięg kciuka</string>
-    <string name="updates_installing_prompt_description">Potwierdź systemowy monit aktualizacji, jeśli się pojawi. Aplikacja Metrolist zostanie na chwilę zamknięta, gdy Android będzie instalować aktualizację.</string>
+    <string name="updates_installing_prompt_description">Potwierdź systemowy monit aktualizacji, jeśli się pojawi. Aplikacja Meld zostanie na chwilę zamknięta, gdy Android będzie instalować aktualizację.</string>
     <string name="updates_install_prompt_notification_title">Aktualizacja gotowa do zainstalowania</string>
     <string name="updates_install_prompt_notification_text">Stuknij, aby potwierdzić aktualizację w oknie systemu Android</string>
     <string name="updates_install_failed_title">Nie udało się zainstalować aktualizacji</string>
-    <string name="updates_install_failed_notification_title">Aktualizacja aplikacji Metrolist nie powiodła się</string>
+    <string name="updates_install_failed_notification_title">Aktualizacja aplikacji Meld nie powiodła się</string>
     <string name="updates_install_failed_notification_text">Stuknij, aby wyświetlić szczegóły aktualizacji i spróbować ponownie</string>
     <string name="updates_install_status_blocked">Instalacja została zablokowana przez system lub ustawienia zabezpieczeń urządzenia.</string>
     <string name="updates_install_status_conflict">Pobrany pakiet powoduje konflikt z aktualnie zainstalowaną aplikacją.</string>
@@ -2813,7 +2810,7 @@
     <string name="account_logout_message">Nastąpi wylogowanie z Twojego konta YouTube Music na tym urządzeniu. Pobrane i lokalne treści pozostaną dostępne.</string>
     <string name="account_downloading_nightly_update">Pobieranie aktualizacji Nightly</string>
     <string name="account_nightly_update_available">Nowa aktualizacja Nightly jest dostępna</string>
-    <string name="webview_runtime_unavailable">Nie udało się uruchomić wbudowanej przeglądarki. Zainstaluj lub napraw środowisko Microsoft Edge WebView2 Runtime, a następnie uruchom ponownie aplikację Metrolist.</string>
+    <string name="webview_runtime_unavailable">Nie udało się uruchomić wbudowanej przeglądarki. Zainstaluj lub napraw środowisko Microsoft Edge WebView2 Runtime, a następnie uruchom ponownie aplikację Meld.</string>
     <string name="go_forward">Przejdź dalej</string>
     <string name="lastfm_session_expired_title">Sesja logowania Last.fm wygasła</string>
     <string name="lastfm_session_expired">Zaloguj się ponownie do Last.fm</string>
@@ -2952,8 +2949,8 @@
     <string name="car_lights_enable">Włącz oświetlenie samochodu</string>
     <string name="car_lights_enable_description">Przesyłaj kolory motywu do oświetlenia samochodu przez Bluetooth</string>
     <string name="car_lights_auto_connect">Łącz automatycznie</string>
-    <string name="car_lights_auto_connect_description">Łącz się z zapisanym oświetleniem w zasięgu, gdy Metrolist jest uruchomiony</string>
-    <string name="car_lights_auto_connect_description_legacy">Łącz się, gdy aplikacja Metrolist jest otwarta lub odtwarza muzykę. Android 10 i 11 ograniczają skanowanie w tle.</string>
+    <string name="car_lights_auto_connect_description">Łącz się z zapisanym oświetleniem w zasięgu, gdy Meld jest uruchomiony</string>
+    <string name="car_lights_auto_connect_description_legacy">Łącz się, gdy aplikacja Meld jest otwarta lub odtwarza muzykę. Android 10 i 11 ograniczają skanowanie w tle.</string>
     <string name="car_lights_zone_all">Kolor światła</string>
     <string name="car_lights_status">Stan</string>
     <string name="car_lights_status_off">Brak połączenia</string>
@@ -2988,5 +2985,5 @@
     <string name="car_lights_vivid_description">Zwiększ nasycenie bladych kolorów motywu na diodach LED</string>
     <string name="car_lights_send_now">Wyślij kolory teraz</string>
     <string name="car_lights_send_now_description">Wyślij ponownie bieżące kolory motywu</string>
-    <string name="linux_audio_legacy_fallback">Metrolist używa systemu PipeWire do odtwarzania dźwięku w Linuksie. PipeWire jest niedostępny, więc odtwarzanie korzysta ze starszego wyjścia audio. Użytkownicy PulseAudio mogą dalej słuchać lub przejść na PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld używa systemu PipeWire do odtwarzania dźwięku w Linuksie. PipeWire jest niedostępny, więc odtwarzanie korzysta ze starszego wyjścia audio. Użytkownicy PulseAudio mogą dalej słuchać lub przejść na PipeWire.</string>
 </resources>

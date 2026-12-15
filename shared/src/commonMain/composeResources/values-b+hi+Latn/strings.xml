@@ -305,7 +305,6 @@
     <string name="appearance_theme">Theme</string>
     <string name="appearance_style">Shaili</string>
     <string name="appearance_app_icon">App ka icon</string>
-    <string name="appearance_app_icon_credit">Doosre icons Kayé (@thy_k) aur Tenzor (@tenzor_kaelith) ne banaye hain</string>
     <string name="material_you" translatable="false">Material You</string>
     <string name="material_you_description">Apne aap bani Material color scheme istemal karein</string>
     <string name="song_artwork_colors">Gaane ke artwork ke rang</string>
@@ -1095,7 +1094,7 @@
     <string name="menu_download">Download karein</string>
     <string name="podcast">Podcast</string>
     <string name="play_next_desc">Apni kataar mein sabse upar jodein</string>
-    <string name="restoring_backup">Aapka backup restore ho raha hai…\nMetrolist apne aap phir se shuru hoga.</string>
+    <string name="restoring_backup">Aapka backup restore ho raha hai…\nMeld apne aap phir se shuru hoga.</string>
     <string name="settings_library_grid_columns">Library grid mein columns</string>
     <string name="spotify_import_alert_title">Spotify se import</string>
     <string name="ai_provider">Provider</string>
@@ -1191,7 +1190,7 @@
     <string name="listen_together">Saath sunein</string>
     <string name="restore_hidden_item_title">Phir dikhayein?</string>
     <string name="csv_first_row_header">Pehli row mein headings hain</string>
-    <string name="backup_picker_title">Metrolist ka backup vapas layein</string>
+    <string name="backup_picker_title">Meld ka backup vapas layein</string>
     <string name="cache_size_warning_message">Cache ki nayi seema abhi istemal ho rahi jagah (%1$s) se kam hai. Is seema mein rehne ke liye app %2$s se kuch files hata sakta hai. Aage badhein?</string>
     <string name="downloading">Download ho raha hai</string>
     <string name="device_connect_device_type_desktop">Desktop</string>
@@ -1277,7 +1276,7 @@
     <string name="device_connect_direct_address">IP address aur port</string>
     <string name="listen_together_how_it_works_bullets">• Mezbaan banne ke liye room banayein\n• Room ka code doston ke saath share karein\n• Mehmaan room ke code se shaamil ho sakte hain\n• Sirf mezbaan playback control kar sakta hai</string>
     <string name="density_very_compact">Bahut chhota (65%)</string>
-    <string name="desktop_minimize_to_tray_desc">Window band karne par Metrolist tray mein minimize ho jayega</string>
+    <string name="desktop_minimize_to_tray_desc">Window band karne par Meld tray mein minimize ho jayega</string>
     <string name="learn_more">Aur jaanein</string>
     <string name="lastfm_login_session_invalid">Session ka jawaab valid nahi hai</string>
     <string name="account_user_icon">User</string>
@@ -1292,7 +1291,7 @@
     <string name="language_punjabi">Punjabi</string>
     <string name="menu_pause">Rokein</string>
     <string name="lastfm_invalid_credentials">Username ya password galat hai. Last.fm ki login jaankari check karein.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Tray icon par left-click karne se Metrolist ki window khulegi ya band hogi</string>
+    <string name="desktop_tray_toggle_on_click_desc">Tray icon par left-click karne se Meld ki window khulegi ya band hogi</string>
     <string name="update_downloading_manager">Update manager download ho raha hai</string>
     <string name="liked_songs_subtitle">Aapke pasandida gaane</string>
     <string name="choose_from_library">Library se chunein</string>
@@ -1456,7 +1455,7 @@
     <string name="import_notification_partial">“%2$s” mein %1$d gaane import hue (%3$d nahi mile)</string>
     <string name="big">Bada</string>
     <string name="video_stats_mv_source">Music video ka srot</string>
-    <string name="tap_to_play">Metrolist kholne ke liye tap karein</string>
+    <string name="tap_to_play">Meld kholne ke liye tap karein</string>
     <string name="audio_boost">Preamp</string>
     <string name="ai_setup_daily_hint">Kal phir koshish karein ya roz ki muft seema badhane ke liye OpenRouter mein credits jodein. Model badalne par bhi yeh seema lagu rahegi.</string>
     <string name="statistics_calendar_mode">Calendar</string>
@@ -1520,7 +1519,7 @@
     <string name="settings_layouts">Layouts</string>
     <string name="unlock_queue">Kataar unlock karein</string>
     <string name="add_to_top_of_queue">Apni kataar mein sabse upar jodein</string>
-    <string name="discord_continue_in_browser">Browser mein Discord ka sign-in poora karein. Phir Metrolist mein wapas aayein.</string>
+    <string name="discord_continue_in_browser">Browser mein Discord ka sign-in poora karein. Phir Meld mein wapas aayein.</string>
     <string name="device_connect_pair_code_message">%1$s par bhi yahi code hai, yeh dekhkar dono devices par manzoori dein.</string>
     <string name="enable_song_cache_desc">Gaane chalte waqt unhe apne aap cache karein</string>
     <string name="start">Shuru karein</string>
@@ -1578,13 +1577,13 @@
     <string name="ai_provider_group_services">Anuvaad ki services</string>
     <string name="page_load_failed_with_error">Page load nahi ho paya: %1$s</string>
     <string name="song_already_in_playlist">%1$s is playlist mein pehle se hai.</string>
-    <string name="tray_quit_metrolist">Metrolist band karein</string>
+    <string name="tray_quit_metrolist">Meld band karein</string>
     <string name="device_connect_pair_same_account_message">%1$s par bhi yahi account hai. Is device ko manzoori dein?</string>
     <string name="tv_sign_in_warning">Remote se Google ke sign-in pages istemal karna mushkil ho sakta hai. Agar D-pad se kisi field tak nahi pahunch pa rahe hain, to keyboard ya mouse jodein.</string>
     <string name="artist_monthly_audience">Har mahine sunne wale</string>
     <string name="playback_error_unknown">Playback mein anjaan error aaya.</string>
     <string name="lyrics_romanization_larger_text_description">Jab dono dikhein, to chunein ki asli bol bade dikhein ya Latin lipi mein likhe bol.</string>
-    <string name="equalizer_usage_warning">Aap MetroEQ kaise istemal karte hain, iski zimmedari Metrolist team nahi leti.</string>
+    <string name="equalizer_usage_warning">Aap MetroEQ kaise istemal karte hain, iski zimmedari Meld team nahi leti.</string>
     <string name="duplicate_song">Dohraya gaya gaana</string>
     <string name="no_track_playing">Kuch nahi chal raha</string>
     <string name="no_shortcuts_matching">%1$s se milta koi shortcut nahi hai</string>
@@ -1596,12 +1595,12 @@
     <string name="choose_cover_image">Tasveer chunein</string>
     <string name="settings_floating_search_description">Search ko Spotlight popup mein kholein</string>
     <string name="could_not_add_to_playlist">%1$s mein jod nahi paye: %2$s</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Tray icon par right-click karne se Metrolist ki window khulegi ya band hogi</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Tray icon par right-click karne se Meld ki window khulegi ya band hogi</string>
     <string name="mute">Awaaz band karein</string>
     <string name="ai_test_connection">Connection check karein</string>
     <string name="listen_together_log_server_error">Server mein dikkat aayi</string>
     <string name="clearing_signin_session">Adhoora sign-in session saaf ho raha hai…</string>
-    <string name="menu_about_metrolist">Metrolist ke baare mein</string>
+    <string name="menu_about_metrolist">Meld ke baare mein</string>
     <string name="about_play_favorite_song">Kya aap unka pasandida gaana chalana chahte hain?</string>
     <string name="download_not_found">Download nahi mila</string>
     <string name="playback_error_unable_to_play_link">Diya gaya link nahi chal paya.</string>
@@ -1766,7 +1765,7 @@
     <string name="density_slightly_large">Thoda bada (115%)</string>
     <string name="ai_setup_browser_failed">Browser nahi khul paya. Phir koshish karein.</string>
     <string name="ai_setup_verify_description">“Ho gaya” chunne par aapke chune hue muft model ko ek chhota sa namoona bheja jayega. Jaanch safal hone par hi anuvaad chalu hoga.</string>
-    <string name="account_keyring_required">Aapka account restore karne ke liye Metrolist ko system keyring ka access chahiye. Keyring unlock karein. Metrolist apne aap phir koshish karega.</string>
+    <string name="account_keyring_required">Aapka account restore karne ke liye Meld ko system keyring ka access chahiye. Keyring unlock karein. Meld apne aap phir koshish karega.</string>
     <string name="language_chinese">Cheeni</string>
     <string name="ai_provider_group_custom">Apne endpoints</string>
     <string name="menu_repeat">Dohrayein</string>
@@ -1801,7 +1800,7 @@
     <string name="integration_on_account">Chalu · %1$s</string>
     <string name="saved_to_library">Library mein save ho gaya</string>
     <string name="no_bio_title">Parichay uplabdh nahi hai</string>
-    <string name="account_linux_keyring_required">Aapka account restore karne ke liye Metrolist ko system keyring chahiye. libsecret-tools ya apne distribution ka woh package install karein jismein secret-tool milta hai. Dekhein ki keyring chal rahi hai aur unlocked hai. Metrolist apne aap phir koshish karega.</string>
+    <string name="account_linux_keyring_required">Aapka account restore karne ke liye Meld ko system keyring chahiye. libsecret-tools ya apne distribution ka woh package install karein jismein secret-tool milta hai. Dekhein ki keyring chal rahi hai aur unlocked hai. Meld apne aap phir koshish karega.</string>
     <string name="widget_recognizer_name">Gaana pehchaanne wala tool</string>
     <string name="compact_rounded">Chhota aur gol</string>
     <string name="show_queue">Kataar dikhayein</string>
@@ -1905,7 +1904,7 @@
     <string name="share_lyrics">Lyrics share karein</string>
     <string name="ai_setup_view_limits">Maujooda seemayein dekhein</string>
     <string name="lyrics_romanization_syllable_description">Har shabd se sync hue lyrics mein uske neeche Latin lipi mein uchchaaran dikhayein (Apple Music ki tarah)</string>
-    <string name="restore_replaces_data">Isse aapki maujooda settings, login ki jaankari, accounts aur library ka data badal jayega. Metrolist apne aap phir se shuru hoga.</string>
+    <string name="restore_replaces_data">Isse aapki maujooda settings, login ki jaankari, accounts aur library ka data badal jayega. Meld apne aap phir se shuru hoga.</string>
     <string name="settings_disable_wayland_fix_description">Wayland sessions mein scaling ka apne aap pata lagana band karein. Restart zaroori hai.</string>
     <string name="history_deleting_title">History ki entry delete ho rahi hai</string>
     <string name="auto_playlist_downloaded_title">Download kiye gaye</string>
@@ -1990,7 +1989,7 @@
     <string name="settings_color_hex">Rang ka hex code</string>
     <string name="menu_shuffle_off">Band</string>
     <string name="device_connect_account_unresolved">Account ki pehchaan nahi ho payi. Dono devices par phir sign in karein aur wahi YouTube channel chunein.</string>
-    <string name="ai_setup_account_description">OpenRouter Metrolist ko lyrics ka anuvaad karne wale AI models se jodta hai.</string>
+    <string name="ai_setup_account_description">OpenRouter Meld ko lyrics ka anuvaad karne wale AI models se jodta hai.</string>
     <string name="menu_copy_link">Link copy karein</string>
     <string name="device_connect_pair_code_accessibility">Pairing code: %1$s</string>
     <string name="deselect_all">Sabka chunaav hatayein</string>
@@ -2061,7 +2060,7 @@
     <string name="updates_share_apk">App ka APK share karein</string>
     <string name="rename_playlist">Playlist ka naam badlein</string>
     <string name="refresh_home">Home refresh karein</string>
-    <string name="desktop_omarchy_unsupported">Metrolist Omarchy par nahi chalta. Koi doosra Linux distribution, Windows 10 ya naya version, ya macOS istemal karein.</string>
+    <string name="desktop_omarchy_unsupported">Meld Omarchy par nahi chalta. Koi doosra Linux distribution, Windows 10 ya naya version, ya macOS istemal karein.</string>
     <string name="ai_setup_rate_hint">Thoda rukkar phir koshish karein ya doosra muft model chunein. OpenRouter muft requests ki har minute aur har din ki seema tay karta hai. Model badalne par bhi account ki seema lagu reh sakti hai.</string>
     <string name="lyrics_romanization_display">Display</string>
     <string name="menu_unlove_song">Pasand kiye gaye gaanon se hatayein</string>
@@ -2195,7 +2194,7 @@
     <string name="album_save_to_account">YouTube Music mein save karein</string>
     <string name="channel_switch_browse_hint">YouTube Music page par profile tasveer ka menu kholkar apna channel chunein, phir %1$s chunein.</string>
     <string name="restore_hidden_item_message">“%1$s” ko phir dikhayein?</string>
-    <string name="play_on_app">Metrolist mein chalayein</string>
+    <string name="play_on_app">Meld mein chalayein</string>
     <string name="devtools_render_backend">Rendering ka backend</string>
     <string name="video_stats_current_fps">Abhi ka FPS</string>
     <string name="drag_to_reorder_x">%1$s ka kram badalne ke liye kheenchein</string>
@@ -2261,7 +2260,7 @@
     <string name="removed_from_library">Library se hata diya</string>
     <string name="top_playlist_subtitle">Aapki sunne ki history ke hisaab se</string>
     <string name="listen_together_host_action">Mezbaani karein</string>
-    <string name="restore_backup_desc">Android ya desktop ka Metrolist backup import karke app phir shuru karein</string>
+    <string name="restore_backup_desc">Android ya desktop ka Meld backup import karke app phir shuru karein</string>
     <string name="spotify_login_waiting">Spotify mein sign-in ka intezaar hai…</string>
     <string name="no_episode_description">Is episode ka vivaran uplabdh nahi hai.</string>
     <string name="album_order_original">Album ka kram</string>
@@ -2382,7 +2381,7 @@
     <string name="credits">Shrey</string>
     <string name="switch_youtube_channel">YouTube channel badlein</string>
     <string name="done">Ho gaya</string>
-    <string name="create_backup_dialog_title">Metrolist ka backup banayein</string>
+    <string name="create_backup_dialog_title">Meld ka backup banayein</string>
     <string name="menu_back">Vapas</string>
     <string name="spotify_session_read_failed">Spotify session padha nahi ja saka.</string>
     <string name="unknown_artist">Anjaan kalakar</string>
@@ -2410,7 +2409,7 @@
     <string name="search_online_short">Online</string>
     <string name="clipboard_copy_failed">Clipboard par copy nahi ho paya</string>
     <string name="lyrics_search_online_query">%1$s %2$s ke lyrics</string>
-    <string name="playlist_cover_local">Sirf Metrolist mein</string>
+    <string name="playlist_cover_local">Sirf Meld mein</string>
     <string name="playlist_cover_local_description">YouTube Music ka cover badle bina is device par cover badlein.</string>
     <string name="playlist_cover_youtube">YouTube Music ke saath sync karein</string>
     <string name="edit_playlist_cover_note">Playlist ka cover YouTube Music se sync karne ke liye aisa Google account chahiye jo phone number se verify hua ho.</string>
@@ -2493,7 +2492,7 @@
     <string name="automatic_backup_daily">Roz</string>
     <string name="automatic_backup_weekly">Har hafte</string>
     <string name="automatic_backup_monthly">Har mahine</string>
-    <string name="automatic_backup_location">Backup isi device par rehte hain. Mobile ka operating system backup lene mein deri kar sakta hai. Desktop par Metrolist khula hone par backup liya jaata hai.</string>
+    <string name="automatic_backup_location">Backup isi device par rehte hain. Mobile ka operating system backup lene mein deri kar sakta hai. Desktop par Meld khula hone par backup liya jaata hai.</string>
     <string name="automatic_backup_restore">Automatic backup restore karein</string>
     <string name="automatic_backup_restore_empty">Koi automatic backup uplabdh nahi hai.</string>
     <string name="automatic_backup_restore_desc">Restore karne ke liye save kiya hua automatic backup chunein.</string>
@@ -2549,11 +2548,11 @@
     <string name="monochrome_player_controls_description">Theme ke rangon ki jagah dark mode mein safed aur light mode mein kaale buttons istemal karein</string>
     <string name="player_actions_at_bottom">Player ke controls neeche</string>
     <string name="player_actions_at_bottom_description">Player chhota karne, cast karne aur video ke buttons neeche rakhein taaki angoothe se aasani se dab sakein</string>
-    <string name="updates_installing_prompt_description">Agar system update ki anumati maange to de dein. Android jab update lagu karega tab Metrolist thodi der ke liye band hoga.</string>
+    <string name="updates_installing_prompt_description">Agar system update ki anumati maange to de dein. Android jab update lagu karega tab Meld thodi der ke liye band hoga.</string>
     <string name="updates_install_prompt_notification_title">Update install karne ke liye taiyaar hai</string>
     <string name="updates_install_prompt_notification_text">Android ke update prompt par pushti karne ke liye tap karein</string>
     <string name="updates_install_failed_title">Update install nahi ho paya</string>
-    <string name="updates_install_failed_notification_title">Metrolist update nahi ho paya</string>
+    <string name="updates_install_failed_notification_title">Meld update nahi ho paya</string>
     <string name="updates_install_failed_notification_text">Update ki jaankari dekhne aur phir koshish karne ke liye tap karein</string>
     <string name="updates_install_status_blocked">System ya device ki suraksha settings ne installation rok diya.</string>
     <string name="updates_install_status_conflict">Download kiya hua package pehle se install app se takra raha hai.</string>
@@ -2702,7 +2701,7 @@
     <string name="account_logout_message">Is device par aap YouTube Music account se sign out ho jayenge. Download kiya hua aur local content uplabdh rahega.</string>
     <string name="account_downloading_nightly_update">Nightly update download ho raha hai</string>
     <string name="account_nightly_update_available">Naya nightly build uplabdh hai</string>
-    <string name="webview_runtime_unavailable">App ka browser shuru nahi ho paya. Microsoft Edge WebView2 Runtime install ya repair karke Metrolist dobara shuru karein.</string>
+    <string name="webview_runtime_unavailable">App ka browser shuru nahi ho paya. Microsoft Edge WebView2 Runtime install ya repair karke Meld dobara shuru karein.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">Spotify ki %1$d playlist chhod di kyunki usmein import karne layak koi gaana nahi tha.</item>
         <item quantity="other">Spotify ki %1$d playlists chhod di gayin kyunki unmein import karne layak koi gaana nahi tha.</item>
@@ -2804,7 +2803,7 @@
     <string name="discord_preview_edit_hint">Preview mein jis line ko edit karna hai, us par tap karein</string>
     <string name="discord_time_left">%1$s baaki</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Aapne Play dabaya.</string>
     <string name="wrapped_time_heading">Achha beeta waqt</string>
@@ -2843,8 +2842,8 @@
     <string name="car_lights_enable">Car ki lights chalu karein</string>
     <string name="car_lights_enable_description">Bluetooth se car ki lights ko theme ke rang bhejein</string>
     <string name="car_lights_auto_connect">Apne aap connect karein</string>
-    <string name="car_lights_auto_connect_description">Metrolist chalte waqt range mein aane wali save ki hui lights se connect karein</string>
-    <string name="car_lights_auto_connect_description_legacy">Metrolist khula ho ya gaana chal raha ho tab connect karein. Android 10 aur 11 mein background scan par pabandiyan hain.</string>
+    <string name="car_lights_auto_connect_description">Meld chalte waqt range mein aane wali save ki hui lights se connect karein</string>
+    <string name="car_lights_auto_connect_description_legacy">Meld khula ho ya gaana chal raha ho tab connect karein. Android 10 aur 11 mein background scan par pabandiyan hain.</string>
     <string name="car_lights_zone_all">Light ka rang</string>
     <string name="car_lights_status">Sthiti</string>
     <string name="car_lights_status_off">Connected nahi hai</string>
@@ -2879,7 +2878,7 @@
     <string name="car_lights_vivid_description">LED par theme ke pheeke rangon ka saturation badhayein</string>
     <string name="car_lights_send_now">Abhi rang bhejein</string>
     <string name="car_lights_send_now_description">Maujooda theme ke rang phir bhejein</string>
-    <string name="linux_audio_legacy_fallback">Metrolist Linux par audio ke liye PipeWire istemal karta hai. PipeWire uplabdh nahi hai, isliye playback purane audio output se ho raha hai. PulseAudio istemal karne wale sunte reh sakte hain ya PipeWire par ja sakte hain.</string>
+    <string name="linux_audio_legacy_fallback">Meld Linux par audio ke liye PipeWire istemal karta hai. PipeWire uplabdh nahi hai, isliye playback purane audio output se ho raha hai. PulseAudio istemal karne wale sunte reh sakte hain ya PipeWire par ja sakte hain.</string>
     <plurals name="import_playlists_notice">
         <item quantity="one">%2$d playlist se %1$s ka import jaari hai. Import background mein chalega aur poora hone par aapko notification milegi.</item>
         <item quantity="other">%2$d playlists se %1$s ka import jaari hai. Import background mein chalega aur poora hone par aapko notification milegi.</item>

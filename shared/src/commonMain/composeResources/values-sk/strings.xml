@@ -298,11 +298,9 @@
     <string name="appearance_theme">Motív</string>
     <string name="appearance_style">Štýl</string>
     <string name="appearance_app_icon">Ikona aplikácie</string>
-    <string name="appearance_app_icon_credit">Alternatívne ikony vytvorili Kayé (@thy_k) a Tenzor (@tenzor_kaelith)</string>
     <string name="material_you_description">Použiť vygenerovanú farebnú schému Material</string>
     <string name="song_artwork_colors">Farby z obalu skladby</string>
     <string name="song_artwork_colors_description">Nahradiť farby aplikácie farbami z obalu aktuálnej skladby, ak je k dispozícii</string>
-    <string name="app_icon_original">Originál</string>
     <string name="app_font_system">Predvolené systémom</string>
     <string name="app_font_invalid">Toto písmo sa nepodarilo použiť. Vyberte platný súbor TTF alebo OTF menší ako 20 MB.</string>
     <string name="app_font_downloads">Rýchle sťahovanie písiem</string>
@@ -922,7 +920,7 @@
     <string name="recognition_history_earlier">Skôr</string>
     <string name="no_recognized_songs_hint">Skladby, ktoré rozpoznáte, sa zobrazia tu.</string>
     <string name="recognition_listening_hint">Podržte telefón blízko zdroja hudby</string>
-    <string name="play_on_app">Prehrať v aplikácii Metrolist</string>
+    <string name="play_on_app">Prehrať v aplikácii Meld</string>
     <string name="try_again">Skúste to znova</string>
     <string name="playlist_order_original">Poradie playlistu</string>
     <string name="lyrics_share_content_scale">Mierka obsahu: %1$d %</string>
@@ -1317,7 +1315,7 @@
     <string name="ai_translation_failed">Preklad pomocou AI zlyhal</string>
     <string name="follow_agent_positioning_hints">Riadiť sa pokynmi na umiestnenie podľa speváka</string>
     <string name="play_next_desc">Pridať na začiatok poradia</string>
-    <string name="restoring_backup">Obnovujú sa údaje zo zálohy…\nMetrolist sa automaticky reštartuje.</string>
+    <string name="restoring_backup">Obnovujú sa údaje zo zálohy…\nMeld sa automaticky reštartuje.</string>
     <string name="settings_library_grid_columns">Počet stĺpcov mriežky knižnice</string>
     <string name="spotify_import_alert_title">Import zo Spotify</string>
     <string name="ai_provider">Poskytovateľ</string>
@@ -1395,7 +1393,7 @@
     <string name="updates_digest_failed">Kontrolný súčet stiahnutej aktualizácie sa nezhoduje s kontrolným súčtom na GitHube.</string>
     <string name="restore_hidden_item_title">Znova zobraziť?</string>
     <string name="csv_first_row_header">Prvý riadok je hlavička</string>
-    <string name="backup_picker_title">Obnoviť zálohu aplikácie Metrolist</string>
+    <string name="backup_picker_title">Obnoviť zálohu aplikácie Meld</string>
     <string name="cache_size_warning_message">Nový limit medzipamäte je nižší ako aktuálne využitie (%1$s). Aplikácia môže odstrániť niektoré súbory z %2$s, aby dodržala nový limit. Pokračovať?</string>
     <string name="blocked_songs_desc">Obnoviť skladby, ktoré ste zablokovali alebo označili ako Nepáči sa mi</string>
     <string name="ai_translation_new_desc">Vytvoriť nový preklad</string>
@@ -1464,7 +1462,7 @@
     <string name="device_connect_direct_address">Adresa IP a port</string>
     <string name="listen_together_how_it_works_bullets">• Vytvorením miestnosti sa stanete hostiteľom\n• Zdieľajte kód miestnosti s priateľmi\n• Hostia sa môžu pripojiť pomocou kódu miestnosti\n• Prehrávanie môže ovládať iba hostiteľ</string>
     <string name="density_very_compact">Veľmi kompaktné (65 %)</string>
-    <string name="desktop_minimize_to_tray_desc">Pri zatvorení okna sa Metrolist minimalizuje do oblasti oznámení</string>
+    <string name="desktop_minimize_to_tray_desc">Pri zatvorení okna sa Meld minimalizuje do oblasti oznámení</string>
     <string name="learn_more">Ďalšie informácie</string>
     <string name="lastfm_login_session_invalid">Neplatná odpoveď s údajmi o relácii</string>
     <string name="shortcut_toggle_device_connect">Zobraziť alebo skryť panel Pripojenie zariadenia</string>
@@ -1475,7 +1473,7 @@
     <string name="listenbrainz_connect_failed">Pripojenie zlyhalo</string>
     <string name="menu_pause">Pozastaviť</string>
     <string name="lastfm_invalid_credentials">Neplatné používateľské meno alebo heslo. Skontrolujte prihlasovacie údaje do Last.fm.</string>
-    <string name="desktop_tray_toggle_on_click_desc">Kliknutím ľavým tlačidlom na ikonu v oblasti oznámení otvoríte alebo zatvoríte okno aplikácie Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc">Kliknutím ľavým tlačidlom na ikonu v oblasti oznámení otvoríte alebo zatvoríte okno aplikácie Meld</string>
     <string name="update_downloading_manager">Sťahuje sa správca aktualizácií</string>
     <string name="liked_songs_subtitle">Vaše obľúbené skladby</string>
     <string name="spotify_import_review">Skontrolovať (%1$d)</string>
@@ -1607,7 +1605,7 @@
     <string name="clear_recent_from_searches_question">Vymazať skladby z nedávnych vyhľadávaní?</string>
     <string name="import_notification_partial">Počet skladieb importovaných do playlistu „%2$s“: %1$d (nenašlo sa: %3$d)</string>
     <string name="video_stats_mv_source">Zdroj videoklipu</string>
-    <string name="tap_to_play">Ťuknutím otvoríte Metrolist</string>
+    <string name="tap_to_play">Ťuknutím otvoríte Meld</string>
     <string name="audio_boost">Predzosilňovač</string>
     <string name="ai_setup_daily_hint">Skúste to zajtra alebo si doplňte kredity v službe OpenRouter a zvýšte tak denný limit bezplatných požiadaviek. Zmenou modelu tento limit neobídete.</string>
     <string name="statistics_calendar_mode">Kalendár</string>
@@ -1661,7 +1659,7 @@
     <string name="settings_layouts">Rozloženia</string>
     <string name="unlock_queue">Odomknúť poradie</string>
     <string name="add_to_top_of_queue">Pridať na začiatok poradia</string>
-    <string name="discord_continue_in_browser">Pokračujte v prihlasovaní do Discordu v prehliadači. Po dokončení sa vráťte do aplikácie Metrolist.</string>
+    <string name="discord_continue_in_browser">Pokračujte v prihlasovaní do Discordu v prehliadači. Po dokončení sa vráťte do aplikácie Meld.</string>
     <string name="start">Spustiť</string>
     <string name="cd_playback_position">Pozícia prehrávania</string>
     <string name="playback_unable_to_play_queued_track">Túto skladbu v poradí sa nedá prehrať.</string>
@@ -1710,12 +1708,12 @@
     <string name="ai_provider_group_services">Prekladateľské služby</string>
     <string name="page_load_failed_with_error">Stránku sa nepodarilo načítať: %1$s</string>
     <string name="song_already_in_playlist">%1$s už je v tomto playliste.</string>
-    <string name="tray_quit_metrolist">Ukončiť Metrolist</string>
+    <string name="tray_quit_metrolist">Ukončiť Meld</string>
     <string name="artwork">Obal</string>
     <string name="tv_sign_in_warning">Ovládanie prihlasovacích stránok Googlu diaľkovým ovládačom môže byť náročné. Ak sa smerovými tlačidlami nedostanete k niektorému poľu, pripojte klávesnicu alebo myš.</string>
     <string name="playback_error_unknown">Neznáma chyba prehrávania.</string>
     <string name="lyrics_romanization_larger_text_description">Vyberte, či sa pri súčasnom zobrazení zväčší text piesne alebo prepis do latinky.</string>
-    <string name="equalizer_usage_warning">Tím Metrolist nenesie žiadnu zodpovednosť za vaše používanie MetroEQ.</string>
+    <string name="equalizer_usage_warning">Tím Meld nenesie žiadnu zodpovednosť za vaše používanie MetroEQ.</string>
     <string name="duplicate_song">Duplicitná skladba</string>
     <string name="no_track_playing">Nič sa neprehráva</string>
     <string name="no_shortcuts_matching">Výrazu %1$s nezodpovedajú žiadne skratky</string>
@@ -1726,11 +1724,11 @@
     <string name="shortcuts_navigation_interface">Navigácia a rozhranie</string>
     <string name="settings_floating_search_description">Otvoriť vyhľadávanie vo vyskakovacom okne uprostred obrazovky</string>
     <string name="could_not_add_to_playlist">Nepodarilo sa pridať do %1$s: %2$s</string>
-    <string name="desktop_tray_toggle_on_click_desc_mac">Kliknutím pravým tlačidlom na ikonu v oblasti oznámení otvoríte alebo zatvoríte okno aplikácie Metrolist</string>
+    <string name="desktop_tray_toggle_on_click_desc_mac">Kliknutím pravým tlačidlom na ikonu v oblasti oznámení otvoríte alebo zatvoríte okno aplikácie Meld</string>
     <string name="ai_test_connection">Otestovať pripojenie</string>
     <string name="listen_together_log_server_error">Chyba servera</string>
     <string name="clearing_signin_session">Odstraňuje sa nedokončená prihlasovacia relácia…</string>
-    <string name="menu_about_metrolist">O aplikácii Metrolist</string>
+    <string name="menu_about_metrolist">O aplikácii Meld</string>
     <string name="about_play_favorite_song">Chcete prehrať obľúbenú skladbu tejto osoby?</string>
     <string name="download_not_found">Sťahovanie sa nenašlo</string>
     <string name="playback_error_unable_to_play_link">Požadovaný odkaz sa nedá prehrať.</string>
@@ -1855,7 +1853,7 @@
     <string name="density_slightly_large">Mierne zväčšené (115 %)</string>
     <string name="ai_setup_browser_failed">Prehliadač sa nepodarilo otvoriť. Skúste to znova.</string>
     <string name="ai_setup_verify_description">Tlačidlom Hotovo odošlete krátku ukážku vybratému bezplatnému modelu. Preklad sa zapne až po úspešnom teste.</string>
-    <string name="account_keyring_required">Na obnovenie účtu potrebuje Metrolist prístup k systémovému zväzku kľúčov. Odomknite ho. Metrolist to automaticky skúsi znova.</string>
+    <string name="account_keyring_required">Na obnovenie účtu potrebuje Meld prístup k systémovému zväzku kľúčov. Odomknite ho. Meld to automaticky skúsi znova.</string>
     <string name="ai_provider_group_custom">Vlastné koncové body</string>
     <string name="lyrics_editor_import">Importovať alebo vložiť JSON alebo LRC</string>
     <string name="ai_test_connection_success">Pripojenie bolo úspešné.</string>
@@ -1879,7 +1877,7 @@
     <string name="integration_on_account">Zapnuté · %1$s</string>
     <string name="saved_to_library">Uložené do knižnice</string>
     <string name="no_bio_title">Životopis nie je dostupný</string>
-    <string name="account_linux_keyring_required">Na obnovenie účtu potrebuje Metrolist systémový zväzok kľúčov. Nainštalujte libsecret-tools alebo balík vašej distribúcie, ktorý obsahuje secret-tool. Uistite sa, že zväzok kľúčov je spustený a odomknutý. Metrolist to automaticky skúsi znova.</string>
+    <string name="account_linux_keyring_required">Na obnovenie účtu potrebuje Meld systémový zväzok kľúčov. Nainštalujte libsecret-tools alebo balík vašej distribúcie, ktorý obsahuje secret-tool. Uistite sa, že zväzok kľúčov je spustený a odomknutý. Meld to automaticky skúsi znova.</string>
     <string name="widget_recognizer_name">Rozpoznávač hudby</string>
     <string name="compact_rounded">Kompaktný zaoblený</string>
     <string name="show_queue">Zobraziť poradie</string>
@@ -1951,7 +1949,7 @@
     <string name="settings_ai_lyrics_translation">Preklad textov piesní pomocou AI</string>
     <string name="ai_setup_view_limits">Skontrolovať aktuálne limity</string>
     <string name="lyrics_romanization_syllable_description">Pri textoch synchronizovaných po slovách zobraziť prepis do latinky pod každým slovom (štýl Apple Music)</string>
-    <string name="restore_replaces_data">Týmto sa nahradia vaše aktuálne nastavenia, prihlasovacie údaje, účty a údaje knižnice. Metrolist sa automaticky reštartuje.</string>
+    <string name="restore_replaces_data">Týmto sa nahradia vaše aktuálne nastavenia, prihlasovacie údaje, účty a údaje knižnice. Meld sa automaticky reštartuje.</string>
     <string name="settings_disable_wayland_fix_description">Vypnúť automatické zisťovanie mierky v reláciách Wayland. Vyžaduje sa reštart.</string>
     <string name="history_deleting_title">Vymazáva sa položka z histórie</string>
     <string name="auto_playlist_downloaded_title">Stiahnuté</string>
@@ -2022,7 +2020,7 @@
     <string name="settings_color_hex">Šestnástkový kód farby</string>
     <string name="menu_shuffle_off">Vypnuté</string>
     <string name="device_connect_account_unresolved">Identita účtu nie je dostupná. Prihláste sa znova v oboch zariadeniach a vyberte rovnaký kanál YouTube.</string>
-    <string name="ai_setup_account_description">OpenRouter prepája Metrolist s modelmi AI, ktoré prekladajú texty piesní.</string>
+    <string name="ai_setup_account_description">OpenRouter prepája Meld s modelmi AI, ktoré prekladajú texty piesní.</string>
     <string name="menu_copy_link">Kopírovať odkaz</string>
     <string name="deselect_all">Zrušiť výber všetkých</string>
     <string name="updates_available_message">Ťuknutím na Aktualizovať stiahnete aktualizáciu a prejdete do inštalátora systému Android.</string>
@@ -2082,7 +2080,7 @@
     <string name="updates_share_apk">Zdieľať súbor APK aplikácie</string>
     <string name="rename_playlist">Premenovať playlist</string>
     <string name="refresh_home">Obnoviť domovskú stránku</string>
-    <string name="desktop_omarchy_unsupported">Metrolist nefunguje na Omarchy. Použite inú distribúciu Linuxu, Windows 10 alebo novší, prípadne macOS.</string>
+    <string name="desktop_omarchy_unsupported">Meld nefunguje na Omarchy. Použite inú distribúciu Linuxu, Windows 10 alebo novší, prípadne macOS.</string>
     <string name="ai_setup_rate_hint">Počkajte a skúste to znova alebo vyberte iný bezplatný model. OpenRouter obmedzuje počet bezplatných požiadaviek za minútu aj za deň. Zmena modelu nemusí pomôcť pri limite účtu.</string>
     <string name="lyrics_romanization_display">Zobrazenie</string>
     <string name="menu_unlove_song">Odstrániť z obľúbených skladieb</string>
@@ -2240,7 +2238,7 @@
     <string name="removed_from_library">Odstránené z knižnice</string>
     <string name="top_playlist_subtitle">Podľa vašej histórie prehrávania</string>
     <string name="listen_together_host_action">Vytvoriť miestnosť</string>
-    <string name="restore_backup_desc">Importovať zálohu aplikácie Metrolist z Androidu alebo počítača a reštartovať aplikáciu</string>
+    <string name="restore_backup_desc">Importovať zálohu aplikácie Meld z Androidu alebo počítača a reštartovať aplikáciu</string>
     <string name="spotify_login_waiting">Čaká sa na prihlásenie do Spotify…</string>
     <string name="no_episode_description">Táto epizóda nemá opis.</string>
     <string name="album_order_original">Poradie na albume</string>
@@ -2339,7 +2337,7 @@
     <string name="ai_translation_failed_privacy">Nastavenia súkromia zablokovali preklad pomocou AI</string>
     <string name="lyrics_provider_lyrics_plus_description">Zdroj využívajúci viacero služieb s časovaním slov alebo riadkov, rozlíšením spevákov, sprievodnými vokálmi a transliteráciami</string>
     <string name="switch_youtube_channel">Prepnúť kanál YouTube</string>
-    <string name="create_backup_dialog_title">Vytvoriť zálohu aplikácie Metrolist</string>
+    <string name="create_backup_dialog_title">Vytvoriť zálohu aplikácie Meld</string>
     <string name="menu_back">Späť</string>
     <string name="spotify_session_read_failed">Údaje o relácii Spotify sa nepodarilo prečítať.</string>
     <string name="unknown_artist">Neznámy interpret</string>
@@ -2407,7 +2405,7 @@
     <string name="search_online_short">Online</string>
     <string name="clipboard_copy_failed">Nepodarilo sa skopírovať do schránky</string>
     <string name="lyrics_search_online_query">%1$s %2$s text piesne</string>
-    <string name="playlist_cover_local">Len v aplikácii Metrolist</string>
+    <string name="playlist_cover_local">Len v aplikácii Meld</string>
     <string name="playlist_cover_local_description">Zmeniť obal v tomto zariadení bez zmeny v službe YouTube Music.</string>
     <string name="playlist_cover_youtube">Synchronizovať s YouTube Music</string>
     <string name="edit_playlist_cover_note">Na synchronizáciu obalu playlistu so službou YouTube Music potrebujete účet Google overený telefónnym číslom.</string>
@@ -2526,7 +2524,7 @@
     <string name="automatic_backup_daily">Denne</string>
     <string name="automatic_backup_weekly">Týždenne</string>
     <string name="automatic_backup_monthly">Mesačne</string>
-    <string name="automatic_backup_location">Zálohy zostávajú v tomto zariadení. Mobilné operačné systémy môžu zálohovanie odložiť. Na počítači sa zálohy vytvárajú, keď je Metrolist otvorený.</string>
+    <string name="automatic_backup_location">Zálohy zostávajú v tomto zariadení. Mobilné operačné systémy môžu zálohovanie odložiť. Na počítači sa zálohy vytvárajú, keď je Meld otvorený.</string>
     <string name="automatic_backup_restore">Obnoviť z automatickej zálohy</string>
     <string name="automatic_backup_restore_empty">Nie sú k dispozícii žiadne automatické zálohy.</string>
     <string name="automatic_backup_restore_desc">Vyberte uloženú automatickú zálohu, z ktorej chcete obnoviť údaje.</string>
@@ -2585,11 +2583,11 @@
     <string name="monochrome_player_controls_description">Namiesto farieb motívu použiť biele tlačidlá v tmavom režime a čierne vo svetlom</string>
     <string name="player_actions_at_bottom">Akcie prehrávača naspodku</string>
     <string name="player_actions_at_bottom_description">Presunúť tlačidlá na zbalenie, prenášanie a video medzi spodné ovládacie prvky na dosah palca</string>
-    <string name="updates_installing_prompt_description">Ak sa zobrazí systémová výzva na aktualizáciu, potvrďte ju. Kým Android nainštaluje aktualizáciu, Metrolist sa nakrátko zatvorí.</string>
+    <string name="updates_installing_prompt_description">Ak sa zobrazí systémová výzva na aktualizáciu, potvrďte ju. Kým Android nainštaluje aktualizáciu, Meld sa nakrátko zatvorí.</string>
     <string name="updates_install_prompt_notification_title">Aktualizácia je pripravená na inštaláciu</string>
     <string name="updates_install_prompt_notification_text">Ťuknutím potvrďte výzvu systému Android na aktualizáciu</string>
     <string name="updates_install_failed_title">Aktualizáciu sa nepodarilo nainštalovať</string>
-    <string name="updates_install_failed_notification_title">Aktualizácia aplikácie Metrolist zlyhala</string>
+    <string name="updates_install_failed_notification_title">Aktualizácia aplikácie Meld zlyhala</string>
     <string name="updates_install_failed_notification_text">Ťuknutím zobrazíte podrobnosti o aktualizácii a môžete to skúsiť znova</string>
     <string name="updates_install_status_blocked">Inštaláciu zablokoval systém alebo bezpečnostné nastavenia zariadenia.</string>
     <string name="updates_install_status_conflict">Stiahnutý balík je v konflikte s nainštalovanou aplikáciou.</string>
@@ -2782,7 +2780,7 @@
     <string name="account_logout_message">V tomto zariadení sa odhlásite z účtu YouTube Music. Stiahnutý a lokálny obsah zostane dostupný.</string>
     <string name="account_downloading_nightly_update">Sťahuje sa aktualizácia nočnej zostavy</string>
     <string name="account_nightly_update_available">K dispozícii je nová nočná zostava</string>
-    <string name="webview_runtime_unavailable">Vstavaný prehliadač sa nepodarilo spustiť. Nainštalujte alebo opravte Microsoft Edge WebView2 Runtime a potom reštartujte Metrolist.</string>
+    <string name="webview_runtime_unavailable">Vstavaný prehliadač sa nepodarilo spustiť. Nainštalujte alebo opravte Microsoft Edge WebView2 Runtime a potom reštartujte Meld.</string>
     <plurals name="spotify_import_skipped_playlists">
         <item quantity="one">Preskočil sa %1$d playlist zo Spotify bez skladieb vhodných na import.</item>
         <item quantity="few">Preskočili sa %1$d playlisty zo Spotify bez skladieb vhodných na import.</item>
@@ -2905,7 +2903,7 @@
     <string name="discord_preview_edit_hint">Ťuknutím na riadok v ukážke ho upravíte</string>
     <string name="discord_time_left">Zostáva %1$s</string>
     <string name="discord_position_duration">%1$s / %2$s</string>
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">Meld Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">Stlačili ste tlačidlo prehrávania.</string>
     <string name="wrapped_time_heading">Dobre strávený čas</string>
@@ -2944,8 +2942,8 @@
     <string name="car_lights_enable">Zapnúť osvetlenie auta</string>
     <string name="car_lights_enable_description">Odosielať farby motívu do osvetlenia auta cez Bluetooth</string>
     <string name="car_lights_auto_connect">Automatické pripojenie</string>
-    <string name="car_lights_auto_connect_description">Pripájať sa k uloženým svetlám v dosahu, keď je Metrolist spustený</string>
-    <string name="car_lights_auto_connect_description_legacy">Pripájať sa, keď je Metrolist otvorený alebo prehráva hudbu. Android 10 a 11 obmedzujú vyhľadávanie na pozadí.</string>
+    <string name="car_lights_auto_connect_description">Pripájať sa k uloženým svetlám v dosahu, keď je Meld spustený</string>
+    <string name="car_lights_auto_connect_description_legacy">Pripájať sa, keď je Meld otvorený alebo prehráva hudbu. Android 10 a 11 obmedzujú vyhľadávanie na pozadí.</string>
     <string name="car_lights_zone_all">Farba svetla</string>
     <string name="car_lights_status">Stav</string>
     <string name="car_lights_status_off">Nepripojené</string>
@@ -2980,5 +2978,5 @@
     <string name="car_lights_vivid_description">Zvýšiť sýtosť bledých farieb motívu na LED diódach</string>
     <string name="car_lights_send_now">Odoslať farby teraz</string>
     <string name="car_lights_send_now_description">Znova odoslať aktuálne farby motívu</string>
-    <string name="linux_audio_legacy_fallback">Metrolist používa na prehrávanie zvuku v Linuxe PipeWire. Keďže PipeWire nie je dostupný, prehrávanie používa pôvodný zvukový výstup. Používatelia PulseAudio môžu pokračovať v počúvaní alebo prejsť na PipeWire.</string>
+    <string name="linux_audio_legacy_fallback">Meld používa na prehrávanie zvuku v Linuxe PipeWire. Keďže PipeWire nie je dostupný, prehrávanie používa pôvodný zvukový výstup. Používatelia PulseAudio môžu pokračovať v počúvaní alebo prejsť na PipeWire.</string>
 </resources>
