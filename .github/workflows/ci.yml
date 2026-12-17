@@ -64,7 +64,7 @@ jobs:
         run: >-
           ./gradlew :shared:desktopTest --tests "com.meld.*"
           -x :shared:testServerWithoutReflection
-          --no-daemon -Pmetrolist.sourceRevision=
+          --no-daemon --no-configuration-cache -Pmetrolist.sourceRevision=
 
       - name: Print failed tests
         if: failure()
