@@ -41,6 +41,7 @@ import com.metrolist.shared.constants.AppIconKey
 import com.metrolist.shared.constants.AppLanguageKey
 import com.metrolist.shared.constants.AppleMusicArtistCacheJsonKey
 import com.metrolist.shared.constants.AppleMusicArtistImagesKey
+import com.metrolist.shared.constants.AppleMusicArtistLogosKey
 import com.metrolist.shared.constants.AppleMusicArtistVideoResolutionKey
 import com.metrolist.shared.constants.AppleMusicArtistVideosKey
 import com.metrolist.shared.constants.ArtistNameAliasesJsonKey
@@ -906,6 +907,7 @@ class Settings(
 
     var enableAppleMusicArtistImages by preference(AppleMusicArtistImagesKey, false)
     var enableAppleMusicArtistVideos by preference(AppleMusicArtistVideosKey, enableAppleMusicArtistImages)
+    var enableAppleMusicArtistLogos by preference(AppleMusicArtistLogosKey, true)
     var animatedCoverResolution by preference(AnimatedCoverResolutionKey, AnimatedCoverResolution.MEDIUM_720)
     var appleMusicArtistVideoResolution by preference(AppleMusicArtistVideoResolutionKey, AnimatedCoverResolution.MEDIUM_720)
     var animatedCoverCacheJson by preference(AnimatedCoverCacheJsonKey, "{}")

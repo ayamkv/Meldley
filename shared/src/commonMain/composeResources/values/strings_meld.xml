@@ -193,4 +193,6 @@
     <string name="meld_drive_no_folders">No folders found</string>
     <string name="meld_drive_folder_up">Up</string>
     <string name="meld_drive_done">Done</string>
+    <string name="meld_apple_music_artist_logos_title">Apple Music artist logos</string>
+    <string name="meld_apple_music_artist_logos_description">Show the artist wordmark logo in place of the text title when available</string>
 </resources>

@@ -5,6 +5,7 @@ package com.metrolist.shared.ui.screens
 import androidx.compose.animation.ExperimentalSharedTransitionApi
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
@@ -66,6 +67,7 @@ import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -93,6 +95,8 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import coil3.compose.AsyncImagePainter
+import coil3.compose.rememberAsyncImagePainter
 import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
@@ -217,6 +221,7 @@ import org.jetbrains.compose.resources.stringResource
 fun ArtistScreen(
     artist: ArtistItem?,
     artistId: String,
+    artistLogoUrl: String? = null,
     initialArtistName: String? = null,
     currentSongId: String? = null,
     isPlaying: Boolean = false,
@@ -533,6 +538,7 @@ private fun ArtistScreenContent(
             item(key = "artist_header", contentType = "header") {
                 ArtistHeader(
                     artist = artist,
+                    artistLogoUrl = artistLogoUrl,
                     isPlaceholder = isPlaceholder,
                     imageHeight = headerImageHeight,
                     isWide = isWide,
@@ -856,6 +862,7 @@ private fun LazyListScope.renderArtistSections(
 @Composable
 private fun ArtistHeader(
     artist: ArtistItem,
+    artistLogoUrl: String?,
     isPlaceholder: Boolean,
     imageHeight: Dp,
     isWide: Boolean,
@@ -882,6 +889,7 @@ private fun ArtistHeader(
         Column(Modifier.widthIn(max = ContentMaxWidth).fillMaxWidth()) {
             ArtistHeaderDetails(
                 artist = artist,
+                artistLogoUrl = artistLogoUrl,
                 isPlaceholder = isPlaceholder,
                 isWide = isWide,
                 isMedium = isMedium,
@@ -1017,6 +1025,7 @@ private fun Modifier.bannerEdgeMask(): Modifier =
 @Composable
 private fun ArtistHeaderDetails(
     artist: ArtistItem,
+    artistLogoUrl: String?,
     isPlaceholder: Boolean,
     isWide: Boolean,
     isMedium: Boolean,
@@ -1049,12 +1058,28 @@ private fun ArtistHeaderDetails(
         if (isPlaceholder && artist.title.isBlank()) {
             ArtistPlaceholderText(titleStyle, titleModifier.loadingShimmer(), 0.6f)
         } else {
-            Text(
-                text = artist.displayTitle,
-                modifier = titleModifier.then(if (isPlaceholder) Modifier.clearAndSetSemantics {} else Modifier),
-                style = titleStyle,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
+            val logoPainter = artistLogoUrl?.takeIf(String::isNotBlank)?.let { rememberAsyncImagePainter(model = it) }
+            val logoState = logoPainter?.state?.collectAsState()?.value
+            if (logoPainter != null && logoState is AsyncImagePainter.State.Success) {
+                Image(
+                    painter = logoPainter,
+                    contentDescription = artist.displayTitle,
+                    contentScale = ContentScale.Fit,
+                    alignment = Alignment.CenterStart,
+                    modifier =
+                        titleModifier
+                            .heightIn(max = if (isWide) 84.dp else if (isMedium) 68.dp else 56.dp)
+                            .widthIn(max = if (isWide) 420.dp else 280.dp)
+                            .padding(bottom = 4.dp),
+                )
+            } else {
+                Text(
+                    text = artist.displayTitle,
+                    modifier = titleModifier.then(if (isPlaceholder) Modifier.clearAndSetSemantics {} else Modifier),
+                    style = titleStyle,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+            }
         }
         if (isPlaceholder) {
             Column(Modifier.loadingShimmer().clearAndSetSemantics {}) {

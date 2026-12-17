@@ -169,4 +169,6 @@
     <string name="meld_drive_no_folders">未找到文件夹</string>
     <string name="meld_drive_folder_up">上一级</string>
     <string name="meld_drive_done">完成</string>
+    <string name="meld_apple_music_artist_logos_title">Apple Music 艺人标志</string>
+    <string name="meld_apple_music_artist_logos_description">可用时在艺人页面标题处显示艺人文字标志</string>
 </resources>

@@ -204,6 +204,7 @@ val AnimatedCoverCacheSizeKey = "animatedCoverCacheSize"
 val AnimatedArtworkCacheSizeKey = "animatedArtworkCacheSize"
 val AppleMusicArtistImagesKey = "enableAppleMusicArtistArtwork"
 val AppleMusicArtistVideosKey = "enableAppleMusicArtistVideos"
+val AppleMusicArtistLogosKey = "enableAppleMusicArtistLogos"
 val AppleMusicArtistVideoResolutionKey = "appleMusicArtistVideoResolution"
 val AppleMusicArtistCacheJsonKey = "appleMusicArtistCacheJson"
 

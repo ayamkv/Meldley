@@ -179,4 +179,6 @@
     <string name="meld_drive_no_folders">Nessuna cartella trovata</string>
     <string name="meld_drive_folder_up">Su</string>
     <string name="meld_drive_done">Fine</string>
+    <string name="meld_apple_music_artist_logos_title">Loghi artista Apple Music</string>
+    <string name="meld_apple_music_artist_logos_description">Mostra il logo dell'artista al posto del titolo testuale quando disponibile</string>
 </resources>

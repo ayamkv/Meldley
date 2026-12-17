@@ -125,6 +125,7 @@ fun ArtistScreenHost() {
         artist?.title,
         Settings.shared.enableAppleMusicArtistImages,
         Settings.shared.enableAppleMusicArtistVideos,
+        Settings.shared.enableAppleMusicArtistLogos,
         Settings.shared.appleMusicArtistVideoResolution,
         Settings.shared.lastResolvedContentCountry,
         Settings.shared.lastResolvedContentLanguage,
@@ -139,6 +140,7 @@ fun ArtistScreenHost() {
     ArtistScreen(
         artist = displayArtist,
         artistId = artistId,
+        artistLogoUrl = ArtistState.appleMusicLogoUrl,
         currentSongId = PlayerState.currentTrack?.id,
         isPlaying = PlayerState.isPlaying,
         sections = ArtistState.artistData,

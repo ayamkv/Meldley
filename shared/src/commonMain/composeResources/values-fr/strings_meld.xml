@@ -179,4 +179,6 @@
     <string name="meld_drive_no_folders">Aucun dossier trouvé</string>
     <string name="meld_drive_folder_up">Parent</string>
     <string name="meld_drive_done">Terminé</string>
+    <string name="meld_apple_music_artist_logos_title">Logos d'artistes Apple Music</string>
+    <string name="meld_apple_music_artist_logos_description">Affiche le logo de l'artiste à la place du titre texte lorsqu'il est disponible</string>
 </resources>

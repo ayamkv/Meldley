@@ -362,7 +362,8 @@ class AnimatedArtworkService internal constructor(
     suspend fun fetchArtistArtwork(artist: String): ArtistArtworkFetchResult {
         val includeImage = Settings.shared.enableAppleMusicArtistImages
         val includeVideo = Settings.shared.enableAppleMusicArtistVideos && Settings.shared.isAnimatedArtworkAllowedOnNetwork()
-        if (!includeImage && !includeVideo) return ArtistArtworkFetchResult.Unavailable
+        val includeLogo = Settings.shared.enableAppleMusicArtistLogos
+        if (!includeImage && !includeVideo && !includeLogo) return ArtistArtworkFetchResult.Unavailable
 
         cacheLoadJob.join()
 
@@ -376,7 +377,8 @@ class AnimatedArtworkService internal constructor(
                 .takeIf(String::isNotBlank)
                 .orEmpty()
         val videoResolution = Settings.shared.appleMusicArtistVideoResolution
-        val cacheKey = "$country|$language|${normalizeArtistProfileName(artist)}|$includeImage|$includeVideo|${videoResolution.name}"
+        val cacheKey =
+            "$country|$language|${normalizeArtistProfileName(artist)}|$includeImage|$includeVideo|$includeLogo|${videoResolution.name}"
         val generation =
             cacheMutex.withLock {
                 artistCache[cacheKey]?.let { entry ->
@@ -398,7 +400,7 @@ class AnimatedArtworkService internal constructor(
                 } else {
                     val token = withContext(Dispatchers.Default) { getDevToken(country) } ?: return ArtistArtworkFetchResult.Unavailable
                     withContext(Dispatchers.Default) {
-                        fetchArtistAssets(artistId, token, country, language, includeImage, includeVideo, videoResolution)
+                        fetchArtistAssets(artistId, token, country, language, includeImage, includeVideo, includeLogo, videoResolution)
                     }
                 }
             } catch (e: TimeoutCancellationException) {
@@ -419,6 +421,7 @@ class AnimatedArtworkService internal constructor(
                     ArtistCacheEntry(
                         imageUrl = result?.imageUrl,
                         videoUrl = result?.videoUrl,
+                        logoUrl = result?.logoUrl,
                         cachedAt = currentTimeSeconds(),
                         isMissing = result == null,
                         shortLived = result == null || (includeVideo && result.videoUrl == null),
@@ -1086,8 +1089,14 @@ class AnimatedArtworkService internal constructor(
         language: String,
         includeImage: Boolean,
         includeVideo: Boolean,
+        includeLogo: Boolean,
         videoResolution: AnimatedCoverResolution,
     ): ArtistArtworkResult? {
+        val extendParams =
+            listOfNotNull(
+                "editorialArtwork".takeIf { includeLogo },
+                "editorialVideo".takeIf { includeVideo },
+            )
         val response =
             withTimeout(15_000.milliseconds) {
                 httpClient
@@ -1096,7 +1105,7 @@ class AnimatedArtworkService internal constructor(
                         header("Origin", "https://music.apple.com")
                         header("Accept", "application/json")
                         parameter("art[url]", "c,f")
-                        if (includeVideo) parameter("extend", "editorialVideo")
+                        if (extendParams.isNotEmpty()) parameter("extend", extendParams.joinToString(","))
                         parameter("format[resources]", "map")
                         language.takeIf(String::isNotBlank)?.let { parameter("l", "$it-$country") }
                         parameter("platform", "web")
@@ -1127,6 +1136,8 @@ class AnimatedArtworkService internal constructor(
 
         val artwork = attributes["artwork"] as? JsonObject
         val imageUrl = if (includeImage) artwork?.let(::resolveArtistImageUrl) else null
+        val editorialArtwork = if (includeLogo) attributes["editorialArtwork"] as? JsonObject else null
+        val logoUrl = editorialArtwork?.let(::resolveArtistLogoUrl)
         val editorialVideo = if (includeVideo) attributes["editorialVideo"] as? JsonObject else null
         val videoAsset =
             listOf("motionArtistWide16x9", "motionArtistFullscreen16x9", "motionArtistSquare1x1")
@@ -1137,8 +1148,15 @@ class AnimatedArtworkService internal constructor(
                 }
         val masterUrl = (videoAsset?.get("video") as? JsonPrimitive)?.content
         val videoUrl = masterUrl?.let { resolveBestVariant(it, videoResolution) }
-        return if (imageUrl != null || videoUrl != null) ArtistArtworkResult(imageUrl, videoUrl) else null
+        return if (imageUrl != null || videoUrl != null || logoUrl != null) {
+            ArtistArtworkResult(imageUrl, videoUrl, logoUrl)
+        } else {
+            null
+        }
     }
+
+    internal fun resolveArtistLogoUrl(editorialArtwork: JsonObject): String? =
+        resolveAppleMusicArtistLogoUrl(editorialArtwork)?.takeIf { isTrustedArtworkUrl(it) }
 
     private fun resolveArtistImageUrl(artwork: JsonObject): String? {
         val template = (artwork["url"] as? JsonPrimitive)?.content ?: return null
@@ -1462,7 +1480,28 @@ private class MotionVideos(
 data class ArtistArtworkResult(
     val imageUrl: String?,
     val videoUrl: String?,
+    val logoUrl: String? = null,
 )
+
+internal fun resolveAppleMusicArtistLogoUrl(editorialArtwork: JsonObject): String? {
+    val raw = editorialArtwork["artistLogo"] as? JsonObject ?: return null
+    val entry = (raw["dictionary"] as? JsonObject) ?: raw
+    val template = (entry["url"] as? JsonPrimitive)?.content ?: return null
+    val rawWidth = (entry["width"] as? JsonPrimitive)?.content?.toIntOrNull()?.takeIf { it > 0 } ?: 900
+    val rawHeight = (entry["height"] as? JsonPrimitive)?.content?.toIntOrNull()?.takeIf { it > 0 } ?: 360
+    val maxWidth = 900
+    val (targetW, targetH) =
+        if (rawWidth > maxWidth) {
+            maxWidth to ((rawHeight.toLong() * maxWidth) / rawWidth).toInt().coerceAtLeast(1)
+        } else {
+            rawWidth to rawHeight
+        }
+    return template
+        .replace("{w}", targetW.toString())
+        .replace("{h}", targetH.toString())
+        .replace("{c}", "bb")
+        .replace("{f}", "webp")
+}
 
 sealed interface ArtistArtworkFetchResult {
     data class Found(
@@ -1482,15 +1521,16 @@ private class ArtistArtworkFetchException(
 private data class ArtistCacheEntry(
     val imageUrl: String? = null,
     val videoUrl: String? = null,
+    val logoUrl: String? = null,
     val cachedAt: Long = 0L,
-    val isMissing: Boolean = imageUrl == null && videoUrl == null,
+    val isMissing: Boolean = imageUrl == null && videoUrl == null && logoUrl == null,
     val shortLived: Boolean = videoUrl == null,
 ) {
     fun toFetchResult(): ArtistArtworkFetchResult =
         if (isMissing) {
             ArtistArtworkFetchResult.Missing
         } else {
-            ArtistArtworkFetchResult.Found(ArtistArtworkResult(imageUrl, videoUrl))
+            ArtistArtworkFetchResult.Found(ArtistArtworkResult(imageUrl, videoUrl, logoUrl))
         }
 }
 

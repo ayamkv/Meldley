@@ -869,6 +869,12 @@ internal fun SettingsUiRegistryBuilder.registerAppearanceSettings(host: SharedSe
                         checked = settings.enableAppleMusicArtistImages,
                     ) { settings.enableAppleMusicArtistImages = it }
                     switch(
+                        id = "appleMusicArtistLogos",
+                        title = stringResource(Res.string.meld_apple_music_artist_logos_title),
+                        description = stringResource(Res.string.meld_apple_music_artist_logos_description),
+                        checked = settings.enableAppleMusicArtistLogos,
+                    ) { settings.enableAppleMusicArtistLogos = it }
+                    switch(
                         id = "appleMusicArtistVideos",
                         title = stringResource(Res.string.apple_music_artist_videos_title),
                         description = stringResource(Res.string.apple_music_artist_videos_description),
