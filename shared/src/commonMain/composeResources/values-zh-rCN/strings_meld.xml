@@ -179,4 +179,6 @@
     <string name="meld_drive_no_folders">未找到文件夹</string>
     <string name="meld_drive_folder_up">上一级</string>
     <string name="meld_drive_done">完成</string>
+    <string name="meld_hide_artist_action_labels_title">仅图标艺人按钮</string>
+    <string name="meld_hide_artist_action_labels_description">在艺人页面上隐藏订阅、播放和随机播放按钮上的文字标签</string>
 </resources>

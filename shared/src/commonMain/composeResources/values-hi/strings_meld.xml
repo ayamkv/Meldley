@@ -185,4 +185,6 @@
     <string name="meld_drive_no_folders">कोई फ़ोल्डर नहीं मिला</string>
     <string name="meld_drive_folder_up">ऊपर</string>
     <string name="meld_drive_done">हो गया</string>
+    <string name="meld_hide_artist_action_labels_title">केवल-आइकन कलाकार बटन</string>
+    <string name="meld_hide_artist_action_labels_description">कलाकार पेजों पर सदस्यता लें, चलाएं और शफ़ल बटनों के टेक्स्ट लेबल छिपाएं</string>
 </resources>

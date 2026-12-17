@@ -191,4 +191,6 @@
     <string name="meld_drive_no_folders">Aucun dossier trouvé</string>
     <string name="meld_drive_folder_up">Parent</string>
     <string name="meld_drive_done">Terminé</string>
+    <string name="meld_hide_artist_action_labels_title">Boutons d\'artiste avec icône uniquement</string>
+    <string name="meld_hide_artist_action_labels_description">Masquer le texte sur les boutons S\'abonner, Lire et Aléatoire sur les pages d\'artiste</string>
 </resources>

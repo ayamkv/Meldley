@@ -1074,7 +1074,14 @@ private fun ArtistHeader(
                         enabled = actionsEnabled && onUnblockClick != null,
                     )
                 } else {
-                    val pillPadding = if (useCompactControls) PaddingValues(horizontal = 12.dp) else ButtonDefaults.ContentPadding
+                    val hideActionLabels = Settings.shared.hideArtistActionLabels
+                    val pillPadding =
+                        when {
+                            hideActionLabels && useCompactControls -> PaddingValues(horizontal = 14.dp)
+                            hideActionLabels -> PaddingValues(horizontal = 16.dp)
+                            useCompactControls -> PaddingValues(horizontal = 12.dp)
+                            else -> ButtonDefaults.ContentPadding
+                        }
                     val leadingToggleShapes = ButtonGroupDefaults.connectedLeadingButtonShapes()
                     val middleToggleShapes = ButtonGroupDefaults.connectedMiddleButtonShapes()
                     val trailingToggleShapes = ButtonGroupDefaults.connectedTrailingButtonShapes()
@@ -1135,16 +1142,18 @@ private fun ArtistHeader(
                                         ) {
                                             Icon(
                                                 imageVector = if (isSubscribed) MetrolistIcons.Filled.Check else MetrolistIcons.Filled.Add,
-                                                contentDescription = null,
-                                                modifier = Modifier.size(20.dp),
+                                                contentDescription = if (hideActionLabels) subscribeLabel else null,
+                                                modifier = Modifier.size(if (hideActionLabels) 22.dp else 20.dp),
                                             )
-                                            Spacer(Modifier.width(6.dp))
-                                            Text(
-                                                subscribeLabel,
-                                                fontSize = 16.sp,
-                                                fontWeight = FontWeight.SemiBold,
-                                                maxLines = 1,
-                                            )
+                                            if (!hideActionLabels) {
+                                                Spacer(Modifier.width(6.dp))
+                                                Text(
+                                                    subscribeLabel,
+                                                    fontSize = 16.sp,
+                                                    fontWeight = FontWeight.SemiBold,
+                                                    maxLines = 1,
+                                                )
+                                            }
                                         }
                                         SubscribeConfetti(subscribeSuccessCount, Modifier.matchParentSize())
                                     }
@@ -1177,16 +1186,18 @@ private fun ArtistHeader(
                                 ) {
                                     Icon(
                                         imageVector = MetrolistIcons.Filled.PlayArrow,
-                                        contentDescription = null,
+                                        contentDescription = if (hideActionLabels) playLabel else null,
                                         modifier = Modifier.size(24.dp),
                                     )
-                                    Spacer(Modifier.width(6.dp))
-                                    Text(
-                                        playLabel,
-                                        fontSize = 16.sp,
-                                        fontWeight = FontWeight.Bold,
-                                        maxLines = 1,
-                                    )
+                                    if (!hideActionLabels) {
+                                        Spacer(Modifier.width(6.dp))
+                                        Text(
+                                            playLabel,
+                                            fontSize = 16.sp,
+                                            fontWeight = FontWeight.Bold,
+                                            maxLines = 1,
+                                        )
+                                    }
                                 }
                             },
                             menuContent = {
@@ -1220,11 +1231,13 @@ private fun ArtistHeader(
                                             ) {
                                                 Icon(
                                                     imageVector = MetrolistIcons.Rounded.Shuffle,
-                                                    contentDescription = null,
-                                                    modifier = Modifier.size(20.dp),
+                                                    contentDescription = if (hideActionLabels) shuffleLabel else null,
+                                                    modifier = Modifier.size(if (hideActionLabels) 22.dp else 20.dp),
                                                 )
-                                                Spacer(Modifier.width(6.dp))
-                                                Text(shuffleLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                                if (!hideActionLabels) {
+                                                    Spacer(Modifier.width(6.dp))
+                                                    Text(shuffleLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                                }
                                             }
                                         },
                                         trailingButton = {
@@ -1280,11 +1293,13 @@ private fun ArtistHeader(
                                     ) {
                                         Icon(
                                             imageVector = MetrolistIcons.Rounded.Shuffle,
-                                            contentDescription = null,
-                                            modifier = Modifier.size(20.dp),
+                                            contentDescription = if (hideActionLabels) shuffleLabel else null,
+                                            modifier = Modifier.size(if (hideActionLabels) 22.dp else 20.dp),
                                         )
-                                        Spacer(Modifier.width(6.dp))
-                                        Text(shuffleLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                        if (!hideActionLabels) {
+                                            Spacer(Modifier.width(6.dp))
+                                            Text(shuffleLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                        }
                                     }
                                 },
                                 menuContent = {
@@ -1314,11 +1329,13 @@ private fun ArtistHeader(
                                     ) {
                                         Icon(
                                             imageVector = MetrolistIcons.Outlined.Radio,
-                                            contentDescription = null,
-                                            modifier = Modifier.size(20.dp),
+                                            contentDescription = if (hideActionLabels) radioLabel else null,
+                                            modifier = Modifier.size(if (hideActionLabels) 22.dp else 20.dp),
                                         )
-                                        Spacer(Modifier.width(6.dp))
-                                        Text(radioLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                        if (!hideActionLabels) {
+                                            Spacer(Modifier.width(6.dp))
+                                            Text(radioLabel, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                        }
                                     }
                                 },
                                 menuContent = {

@@ -191,4 +191,6 @@
     <string name="meld_drive_no_folders">Nessuna cartella trovata</string>
     <string name="meld_drive_folder_up">Su</string>
     <string name="meld_drive_done">Fine</string>
+    <string name="meld_hide_artist_action_labels_title">Pulsanti artista solo icona</string>
+    <string name="meld_hide_artist_action_labels_description">Nascondi le etichette di testo sui pulsanti Iscriviti, Riproduci e Casuale nelle pagine degli artisti</string>
 </resources>

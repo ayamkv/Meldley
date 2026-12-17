@@ -212,4 +212,6 @@
     <string name="meld_drive_no_folders">No folders found</string>
     <string name="meld_drive_folder_up">Up</string>
     <string name="meld_drive_done">Done</string>
+    <string name="meld_hide_artist_action_labels_title">Icon-only artist buttons</string>
+    <string name="meld_hide_artist_action_labels_description">Hide text labels on Subscribe, Play, and Shuffle buttons on artist pages</string>
 </resources>

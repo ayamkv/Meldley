@@ -191,4 +191,6 @@
     <string name="meld_drive_no_folders">No se encontraron carpetas</string>
     <string name="meld_drive_folder_up">Subir</string>
     <string name="meld_drive_done">Listo</string>
+    <string name="meld_hide_artist_action_labels_title">Botones de artista solo con icono</string>
+    <string name="meld_hide_artist_action_labels_description">Oculta las etiquetas de texto en los botones Suscribirse, Reproducir y Aleatorio en las páginas de artistas</string>
 </resources>

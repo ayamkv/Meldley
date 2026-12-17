@@ -194,6 +194,12 @@ internal fun SettingsUiRegistryBuilder.registerAppearanceSettings(host: SharedSe
                 description = stringResource(Res.string.multiline_song_titles_description),
                 checked = settings.multilineSongTitles,
             ) { settings.multilineSongTitles = it }
+            switch(
+                id = "hideArtistActionLabels",
+                title = stringResource(Res.string.meld_hide_artist_action_labels_title),
+                description = stringResource(Res.string.meld_hide_artist_action_labels_description),
+                checked = settings.hideArtistActionLabels,
+            ) { settings.hideArtistActionLabels = it }
         }
         if (host.platform == SettingsPlatform.DESKTOP) {
             group("libraryGrid", stringResource(Res.string.library)) {
