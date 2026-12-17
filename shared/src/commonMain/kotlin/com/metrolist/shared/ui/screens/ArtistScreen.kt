@@ -280,6 +280,7 @@ fun ArtistScreen(
         ) {
             ArtistScreenContent(
                 artist = artist ?: initialArtist,
+                artistLogoUrl = artistLogoUrl,
                 isPlaceholder = artist == null,
                 currentSongId = currentSongId,
                 isPlaying = isPlaying,
@@ -416,6 +417,7 @@ private fun ArtistScreenContent(
     isPlaying: Boolean,
     onItemsVisible: ((List<YTItem>) -> Unit)?,
     artist: ArtistItem,
+    artistLogoUrl: String? = null,
     isPlaceholder: Boolean,
     sections: Map<String, List<YTItem>>,
     sectionBrowseIds: Map<String, Pair<String?, String?>>,
