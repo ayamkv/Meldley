@@ -334,7 +334,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            signingConfig = if (hasReleaseSigning) signingConfigs["release"] else null
+            signingConfig =
+                when {
+                    hasReleaseSigning -> signingConfigs["release"]
+                    providers.gradleProperty("signReleaseWithDebug").isPresent -> signingConfigs.getByName("debug")
+                    else -> null
+                }
         }
         create("benchmark") {
             initWith(getByName("release"))
