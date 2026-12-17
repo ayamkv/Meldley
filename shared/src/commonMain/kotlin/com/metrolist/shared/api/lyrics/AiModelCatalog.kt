@@ -173,7 +173,7 @@ class AiModelCatalog(
                     .prepareGet(url) {
                         timeout { requestTimeoutMillis = 20_000 }
                         if (preset.id == "OpenRouter" || url.contains("openrouter.ai")) {
-                            header("HTTP-Referer", "https://github.com/ayamkv/Meldley")
+                            header("HTTP-Referer", "https://github.com/freq-lab/Meldley")
                             header("X-Title", "Meldley")
                         }
                         if (apiKey.isNotBlank()) {

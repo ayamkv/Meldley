@@ -728,7 +728,7 @@ fun FrameWindowScope.DesktopMenuBar(
                 text = stringResource(Res.string.menu_report_issue),
                 onClick = {
                     try {
-                        Desktop.getDesktop().browse(URI("https://github.com/ayamkv/Meldley/issues"))
+                        Desktop.getDesktop().browse(URI("https://github.com/freq-lab/Meldley/issues"))
                     } catch (_: Exception) {
                     }
                 },
