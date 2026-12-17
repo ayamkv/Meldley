@@ -207,6 +207,7 @@ fun PlayerMenu(
                 },
                 onStart = playerSession::startSleepTimer,
                 onStopAfterCurrentSong = playerSession::stopAfterCurrentSong,
+                onStopAtEndOfPlaylist = playerSession::stopAtEndOfPlaylist,
                 onCancelTimer = playerSession::cancelSleepTimer,
             )
         }
@@ -260,7 +261,7 @@ fun PlayerMenu(
             if (songId == null) {
                 false
             } else {
-                audioCacheManager.isDownloaded(songId)
+                audioCacheManager.isDownloaded(songId, readSpanProbe = true)
             }
     }
 

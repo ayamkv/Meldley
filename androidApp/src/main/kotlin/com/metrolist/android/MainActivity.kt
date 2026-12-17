@@ -28,8 +28,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -52,6 +55,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.currentStateAsState
 import androidx.lifecycle.lifecycleScope
 import com.metrolist.android.deviceconnect.AndroidDeviceConnect
+import com.metrolist.android.display.applyRefreshRatePreference
 import com.metrolist.android.listentogether.AndroidListenTogetherManager
 import com.metrolist.android.locale.AppLocale
 import com.metrolist.android.onboarding.OnboardingDestination
@@ -76,7 +80,6 @@ import com.metrolist.shared.settings.defaultOpenTabRoot
 import com.metrolist.shared.state.GlobalYouTube
 import com.metrolist.shared.state.GlobalYouTubeRepository
 import com.metrolist.shared.state.applyContentRegion
-import com.metrolist.shared.ui.LocalIsInPipMode
 import com.metrolist.shared.ui.LocalIsTv
 import com.metrolist.shared.ui.components.LocalDecorativeAnimationInterval
 import com.metrolist.shared.ui.components.LocalVisualWorkActive
@@ -115,6 +118,7 @@ class MainActivity : ComponentActivity() {
         const val ACTION_PLAYLIST_IMPORT = "com.metrolist.music.action.PLAYLIST_IMPORT"
         const val EXTRA_IMPORT_RESULT_MESSAGE = "import_result_message"
         const val ACTION_DOWNLOADS = "com.metrolist.music.action.DOWNLOADS"
+        const val ACTION_DOWNLOADS_CANCEL_ALL = "com.metrolist.music.action.DOWNLOADS_CANCEL_ALL"
         const val ACTION_LISTEN_TOGETHER = "com.metrolist.music.action.LISTEN_TOGETHER"
         const val ACTION_LIBRARY = "com.meldley.app.action.LIBRARY"
         const val ACTION_UPDATES = "com.metrolist.music.action.UPDATES"
@@ -138,7 +142,6 @@ class MainActivity : ComponentActivity() {
 
     private val incomingIntentState = mutableStateOf<Intent?>(null)
     private var incomingPlaybackSong: Deferred<SongItem>? = null
-    private val isInPipModeState = mutableStateOf(false)
     private val navigationRestoration: NavigationRestorationViewModel by viewModels()
     private lateinit var startupPresentation: StartupPresentation
     private var startupTraceOpen = false
@@ -205,7 +208,6 @@ class MainActivity : ComponentActivity() {
             }
         incomingIntentState.value = pendingIntent
         setIntent(pendingIntent ?: Intent(this, MainActivity::class.java))
-        isInPipModeState.value = isInPictureInPictureMode
         WindowCompat.enableEdgeToEdge(window)
         val lightSystemBars = resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK != Configuration.UI_MODE_NIGHT_YES
         WindowCompat.getInsetsController(window, window.decorView).apply {
@@ -289,6 +291,10 @@ class MainActivity : ComponentActivity() {
             Settings.shared.libraryFilter = LibraryFilterType.DEFAULT
         }
         setContent {
+            val refreshRateMode = Settings.shared.androidRefreshRateMode
+            LaunchedEffect(refreshRateMode) {
+                this@MainActivity.applyRefreshRatePreference(refreshRateMode)
+            }
             val systemDensity = LocalDensity.current
             val windowSize = LocalWindowInfo.current.containerDpSize
             val safeInsets = WindowInsets.navigationBars.union(WindowInsets.displayCutout)
@@ -322,13 +328,16 @@ class MainActivity : ComponentActivity() {
                 LocalStartupPresentation provides startupPresentation,
                 LocalViewConfiguration provides viewConfiguration,
                 LocalMinimumInteractiveComponentSize provides LocalMinimumInteractiveComponentSize.current * touchTargetScale,
-                LocalIsInPipMode provides isInPipModeState.value,
                 LocalDensity provides density,
                 LocalVisualWorkActive provides visualWorkActive,
                 LocalDecorativeAnimationInterval provides if (windowFocused) 50.milliseconds else 200.milliseconds,
             ) {
                 val app = application as App
                 var onboardingComplete by remember { mutableStateOf(app.onboardingManager.isComplete) }
+                // Meld: whether a library of the old app is there to convert, and the times the onboarding had to
+                // start over because one turned up, see below.
+                var legacyLibraryFound by remember { mutableStateOf(app.hadLegacyInstallationAtStartup) }
+                var onboardingRun by remember { mutableIntStateOf(0) }
                 Box(Modifier.fillMaxSize().onGloballyPositioned { startupPresentation.contentLaidOut = true }) {
                     if (onboardingComplete) {
                         MetrolistApp(
@@ -347,21 +356,34 @@ class MainActivity : ComponentActivity() {
                         val tvDevice = remember { isAndroidTv() }
                         CompositionLocalProvider(LocalIsTv provides tvDevice) {
                             MetrolistTheme {
-                                OnboardingScreen(
-                                    migration = app.legacyInstallMigration,
-                                    hasLegacyInstallationOverride = app.hadLegacyInstallationAtStartup,
-                                    onComplete = { sendCrashReports, destination ->
-                                        app.completeOnboarding(sendCrashReports)
-                                        incomingIntentState.value =
-                                            when (destination) {
-                                                OnboardingDestination.HOME -> incomingIntentState.value
-                                                OnboardingDestination.LOGIN -> Intent(ACTION_LOGIN)
-                                                OnboardingDestination.BACKUP_RESTORE -> Intent(ACTION_BACKUP_RESTORE)
+                                // Meld: a new run of the onboarding forgets what the one before kept of itself.
+                                key(onboardingRun) {
+                                    OnboardingScreen(
+                                        migration = app.legacyInstallMigration,
+                                        hasLegacyInstallationOverride = legacyLibraryFound,
+                                        onComplete = { sendCrashReports, destination ->
+                                            // Meld: the old app's library can come to be there after this screen began: Android
+                                            // puts the app's saved data back after an install and restarts the app, and the screen,
+                                            // which keeps what it knew, never offers to convert it. Metrolist's own upgrade cannot
+                                            // read an old Meld library and crashed on it (Sentry MELD-V). The onboarding starts
+                                            // over instead, and this time offers the conversion.
+                                            if (app.legacyInstallMigration.hasLegacyInstallation()) {
+                                                legacyLibraryFound = true
+                                                onboardingRun++
+                                            } else {
+                                                app.completeOnboarding(sendCrashReports)
+                                                incomingIntentState.value =
+                                                    when (destination) {
+                                                        OnboardingDestination.HOME -> incomingIntentState.value
+                                                        OnboardingDestination.LOGIN -> Intent(ACTION_LOGIN)
+                                                        OnboardingDestination.BACKUP_RESTORE -> Intent(ACTION_BACKUP_RESTORE)
+                                                    }
+                                                prepareIncomingPlayback()
+                                                onboardingComplete = true
                                             }
-                                        prepareIncomingPlayback()
-                                        onboardingComplete = true
-                                    },
-                                )
+                                        },
+                                    )
+                                }
                             }
                         }
                     }
@@ -380,14 +402,6 @@ class MainActivity : ComponentActivity() {
     override fun onDestroy() {
         endStartupTrace()
         super.onDestroy()
-    }
-
-    override fun onPictureInPictureModeChanged(
-        isInPictureInPictureMode: Boolean,
-        newConfig: Configuration,
-    ) {
-        super.onPictureInPictureModeChanged(isInPictureInPictureMode, newConfig)
-        isInPipModeState.value = isInPictureInPictureMode
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

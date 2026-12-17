@@ -137,6 +137,7 @@ import com.metrolist.shared.model.PlaylistItem
 import com.metrolist.shared.model.PodcastItem
 import com.metrolist.shared.model.SongItem
 import com.metrolist.shared.model.YTItem
+import com.metrolist.shared.playback.fromPlaylist
 import com.metrolist.shared.settings.BlockedContent
 import com.metrolist.shared.settings.HiddenLibraryItem
 import com.metrolist.shared.settings.HiddenLibraryItems
@@ -262,6 +263,14 @@ fun LibraryScreen(
                     LibraryFilterType.PODCASTS -> {
                         LibraryFilter.PODCASTS
                     }
+
+                    LibraryFilterType.DOWNLOADED -> {
+                        LibraryFilter.DOWNLOADED
+                    }
+
+                    LibraryFilterType.LIKED -> {
+                        LibraryFilter.LIKED
+                    }
                 },
             )
         }
@@ -323,6 +332,7 @@ fun LibraryScreen(
                 .playlistSongs(item.id)
                 .first()
                 .map { it.song.toSongItem() }
+                .fromPlaylist(item.id)
         }
         return loadMediaItemSongs(item)
     }
@@ -474,6 +484,8 @@ fun LibraryScreen(
                 LibraryFilter.ARTISTS -> LibraryFilterType.ARTISTS
                 LibraryFilter.ALBUMS -> LibraryFilterType.ALBUMS
                 LibraryFilter.PODCASTS -> LibraryFilterType.PODCASTS
+                LibraryFilter.DOWNLOADED -> LibraryFilterType.DOWNLOADED
+                LibraryFilter.LIKED -> LibraryFilterType.LIKED
             }
     }
 
@@ -522,6 +534,9 @@ fun LibraryScreen(
                     text = libraryContentText(),
                     items = uiState.items,
                     albumItems = uiState.albums,
+                    downloadedItems = uiState.downloadedSongs,
+                    downloadedAlbums = uiState.downloadedAlbums,
+                    downloadedAlbumSongIds = uiState.downloadedAlbumSongIds,
                     autoPlaylists = autoPlaylists,
                     hiddenItemKeys = hiddenItemKeys,
                     isLoading = uiState.isLoading,

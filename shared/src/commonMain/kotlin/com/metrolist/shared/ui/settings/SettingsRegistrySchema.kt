@@ -113,6 +113,7 @@ data class SharedSettingsHost(
     val externalPages: Set<SettingsPageId> = emptySet(),
     val initialPage: SettingsPageId? = null,
     val singlePane: Boolean = false,
+    val supportsHyprlandMiniplayerPin: Boolean = false,
     val onPageChanged: (SettingsPageId?) -> Unit = {},
     val onOpenPage: (SettingsPageId) -> Unit = {},
     val onSettingChanged: (SettingsChangeEffect, Boolean?) -> Unit = { _, _ -> },
@@ -183,6 +184,7 @@ data class SettingsItemRegistration(
     val sliderPreview: (@Composable (Float) -> Unit)? = null,
     val textValue: String? = null,
     val textPlaceholder: String? = null,
+    val textError: ((String) -> String?)? = null,
     val secret: Boolean = false,
     val multiline: Boolean = false,
     val confirmationMessage: String? = null,
@@ -386,6 +388,7 @@ class SettingsGroupRegistryBuilder internal constructor(
         enabled: Boolean = true,
         secret: Boolean = false,
         multiline: Boolean = false,
+        textError: ((String) -> String?)? = null,
         onValueChange: (String) -> Unit,
     ) {
         items +=
@@ -397,6 +400,7 @@ class SettingsGroupRegistryBuilder internal constructor(
                 enabled = enabled,
                 textValue = value,
                 textPlaceholder = placeholder,
+                textError = textError,
                 secret = secret,
                 multiline = multiline,
                 onTextChanged = onValueChange,

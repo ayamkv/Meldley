@@ -1,5 +1,6 @@
 package com.metrolist.shared.model
 
+import androidx.compose.runtime.Immutable
 import com.metrolist.shared.api.PlaylistPage
 import com.metrolist.shared.settings.Settings
 import com.metrolist.shared.state.SongMetadataState
@@ -8,6 +9,7 @@ import com.metrolist.shared.utils.normalizeForSearch
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.Transient
 
+@Immutable
 @Serializable
 sealed class YTItem {
     abstract val id: String
@@ -18,6 +20,7 @@ sealed class YTItem {
     open val isUnavailable: Boolean get() = false
 }
 
+@Immutable
 @Serializable
 data class SongItem(
     override val id: String,
@@ -58,6 +61,8 @@ data class SongItem(
     val playbackProgressPercent: Int? = null,
     override val isUnavailable: Boolean = false,
     val downloadedAt: Long? = null,
+    // Only the local queue snapshot persists playback origin. It stays out of shared song payloads.
+    @Transient val queuePlaylistId: String? = null,
 ) : YTItem()
 
 val SongItem.artworkExplicitness: Boolean?
@@ -74,6 +79,7 @@ fun SongItem.matchesNormalizedSongQuery(normalizedTerm: String): Boolean {
         album?.name?.containsNormalized(normalizedTerm) == true
 }
 
+@Immutable
 @Serializable
 data class AlbumItem(
     override val id: String,
@@ -102,6 +108,7 @@ fun albumTotalDuration(
         ?.takeIf { it.all { song -> song.duration != null && song.duration > 0 } }
         ?.sumOf { requireNotNull(it.duration) }
 
+@Immutable
 @Serializable
 data class ArtistItem(
     override val id: String,
@@ -124,6 +131,7 @@ data class ArtistItem(
 
 fun ArtistItem.forArtistScreenMenu(): ArtistItem = copy(thumbnail = banner ?: thumbnail)
 
+@Immutable
 @Serializable
 data class PlaylistItem(
     override val id: String,
@@ -167,6 +175,7 @@ fun PlaylistItem.withLocalArtwork(songs: List<SongItem>): PlaylistItem =
         this
     }
 
+@Immutable
 @Serializable
 data class PodcastItem(
     override val id: String,
@@ -179,6 +188,7 @@ data class PodcastItem(
     override val libraryUpdatedAt: Long? = null,
 ) : YTItem()
 
+@Immutable
 @Serializable
 data class EpisodeItem(
     override val id: String,
@@ -230,6 +240,7 @@ fun EpisodeItem.toSongItem(podcastTitle: String? = null): SongItem =
         isUnavailable = isUnavailable,
     )
 
+@Immutable
 @Serializable
 data class BrowseItem(
     override val id: String,
@@ -239,6 +250,7 @@ data class BrowseItem(
     val subtitle: String? = null,
 ) : YTItem()
 
+@Immutable
 @Serializable
 data class ArtistTiny(
     val id: String?,
@@ -246,12 +258,14 @@ data class ArtistTiny(
     val thumbnail: String? = null,
 )
 
+@Immutable
 @Serializable
 data class AlbumTiny(
     val id: String?,
     val name: String,
 )
 
+@Immutable
 @Serializable
 data class HomeSection(
     val title: String,
@@ -328,6 +342,7 @@ data class ArtistPageResult(
                 }?.key
 }
 
+@Immutable
 @Serializable
 data class Chip(
     val title: String,
@@ -356,6 +371,8 @@ data class BrowsePageData(
     val title: String? = null,
     val sections: List<HomeSection> = emptyList(),
     val continuation: String? = null,
+    /** Visitor that served the page. Some continuation tokens only resolve for that visitor. */
+    val visitorData: String? = null,
 )
 
 @Serializable
@@ -521,6 +538,7 @@ enum class LyricsProvider {
     LRCLIB,
     KUGOU,
     PAXSENIX,
+    LIMUSIC,
     YOUTUBESUBTITLE,
     YOUTUBE,
     ;
@@ -529,7 +547,7 @@ enum class LyricsProvider {
         val alwaysLastFallbacks: List<LyricsProvider> = listOf(YOUTUBESUBTITLE, YOUTUBE)
 
         val userConfigurable: List<LyricsProvider> =
-            listOf(LYPRIO, BETTERLYRICS, LRCRED, UNISON, LRCLIB, KUGOU, PAXSENIX)
+            listOf(LYPRIO, BETTERLYRICS, LRCRED, UNISON, LRCLIB, KUGOU, PAXSENIX, LIMUSIC)
 
         private val legacyDefaultUserOrders =
             listOf(
@@ -555,6 +573,7 @@ enum class LyricsProvider {
                 "BetterLyrics" -> BETTERLYRICS
                 "lrc.red" -> LRCRED
                 "Unison" -> UNISON
+                "Limusic" -> LIMUSIC
                 "LrcLib" -> LRCLIB
                 "KuGou" -> KUGOU
                 "Paxsenix" -> PAXSENIX
