@@ -2,9 +2,9 @@
 <img src="fastlane/metadata/android/en-US/images/icon.png" width="160" height="160" style="display: block; margin: 0 auto"/>
 <h1>Meldley</h1>
 
-[![Latest release](https://img.shields.io/github/v/release/ayamkv/Meldley?style=for-the-badge)](https://github.com/ayamkv/Meldley/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/ayamkv/Meldley?style=for-the-badge)](https://github.com/ayamkv/Meldley/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/ayamkv/Meldley/total?style=for-the-badge)](https://github.com/ayamkv/Meldley/releases)
+[![Latest release](https://img.shields.io/github/v/release/freq-lab/Meldley?style=for-the-badge)](https://github.com/freq-lab/Meldley/releases/latest)
+[![GitHub license](https://img.shields.io/github/license/freq-lab/Meldley?style=for-the-badge)](https://github.com/freq-lab/Meldley/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/freq-lab/Meldley/total?style=for-the-badge)](https://github.com/freq-lab/Meldley/releases)
 
 </div>
 
@@ -28,7 +28,7 @@ it uses its own package id (`com.meldley.app`) so it can be installed alongside 
 
 ## download
 
-grab the latest apk from the [releases page](https://github.com/ayamkv/Meldley/releases) or build from source.
+grab the latest apk from the [releases page](https://github.com/freq-lab/Meldley/releases) or build from source.
 
 ## building from source
 
